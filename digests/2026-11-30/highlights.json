@@ -1,0 +1,84 @@
+{
+  "en": {
+    "ai-cli": [
+      "OpenCode v2.4.3 published with significant activity",
+      "Copilot CLI maintains stable status with no new versions",
+      "OpenAI Codex leads with 10 new issues and 10 closed PRs",
+      "Gemini CLI stable with 10 new issues and 10 closed PRs",
+      "Claude Code stable with 10 new issues and 1 maintenance PR",
+      "DeepSeek TUI and Pi focus on TUI stability and developer ergonomics"
+    ],
+    "ai-agents": [
+      "OpenClaw v2026.12.1-beta.2 released focusing on email security",
+      "Critical crash-loop bug persists with doctor --fix command",
+      "Database corruption events involving SQLite WAL files reported",
+      "270 PRs merged/closed, 230 remain open in OpenClaw",
+      "Project in high velocity with significant stabilization push",
+      "Beta release warns of potential interface shifts in stable build"
+    ],
+    "ai-trending": [
+      "Qwen3.8-27B family dominates Hugging Face leaderboard with top 5 positions",
+      "Ternary-Bonsai-2.5-27B-GGUF and Inkling-2-Mini-GGUF drive download spikes",
+      "LTX-2.5 generative video model maintains high engagement",
+      "minimind claims 64M parameter LLM trainable from scratch in two hours",
+      "Agent frameworks evolve with elementalsouls/Claude-BugHunter leading",
+      "Qwen ecosystem shows sustained momentum with frequent quantized variants"
+    ],
+    "ai-web": [
+      "Anthropic pivots toward developer tooling and ecosystem expansion",
+      "New article 'Writing effective tools for AI agents' published', signals shift to production-grade engineering",
+      "OpenAI maintains pattern of tight-controlled incremental updates only",
+      "Competition shifting from raw model capability to agent deployment infrastructure",
+      "Article addresses tool integration as first-class concern for LLM agents",
+      "Model Context Protocol (MCP) emerging as key standard for tool design"
+    ],
+    "ai-hn": [
+      "Matrix multiplication exponent improved to 2.25, sparking mathematical debate",
+      "Anthropic claims breakthrough in theoretical cryptanalysis, generating skepticism",
+      "Google DeepMind chief attributes AI leaps to self-improvement capabilities",
+      "Debate intensifies on mathematical limits of linear algebra acceleration",
+      "Skepticism high regarding Anthropic's cryptography claims",
+      "Discussion fuels conversation on AI self-improvement and capability leaps"
+    ],
+    "ai-hf": [
+      "Qwen3.8-27B leads Hugging Face weekly likes with 22,083 likes",
+      "Ternary-Bonsai-2.5-27B-GGUF overtakes base model in downloads",
+      "Inkling-2-Mini-GGUF derivatives surpass base model download counts",
+      "LTX-2.5 maintains high engagement among generative video models",
+      "Qwen ecosystem shows strong multilingual performance trend",
+      "Quantization formats driving massive download spikes across model family"
+    ],
+    "ai-community": [
+      "Violation logs explored as practical necessity to police AI agent behavior",
+      "Formal methods like model checking used to verify LLM-generated code",
+      "Resilience and fallback UX discussed for mobile LLM interaction",
+      "Focus on bridging LLM-generated code with verifiable software engineering",
+      "Discussions center on building trust in AI outputs through rule-checking",
+      "Strong push toward addressing security concerns like poisoned model files"
+    ],
+    "fin-macro": [
+      "Fed Funds rate holds at 3.88% maintaining restrictive bias",
+      "Balance sheet continues gradual drawdown to $6.73T",
+      "Core PCE at 3.3% YoY and CPI at 4.1% YoY above 2.0% target",
+      "10Y-2Y spread narrowly positive at 0.25% signaling no recession risk",
+      "VIX at 26.80 showing elevated fear but moderating from 28.29",
+      "FINRA Margin Debt down 2.1% MoM indicating dealer deleveraging"
+    ],
+    "fin-vnmacro": [
+      "VN-Index rebounded 1.50% on November 27, testing 1,654 level",
+      "Foreign net inflow data unavailable but YTD FDI reaches $21.99B",
+      "Dong holds at 26,030/25,650 with YTD depreciation of 1.37%",
+      "Equities benefit from stable FX environment amid valuation uncertainty",
+      "P/E recovery contingent on support for sustained upside",
+      "Year-to-date FDI net inflows $21.99B sustaining USD liquidity backdrop"
+    ],
+    "fin-vnrates": [
+      "SBV maintains neutral policy stance with refinancing rate at 4.50%",
+      "3.55pp spread between overnight rate (6.05%) and SBV ceiling forces market funding",
+      "Interbank turnover 1,005.5 trillion VND with liquidity balanced",
+      "Overnight rate up 25 basis points indicating system seeking marginal funding",
+      "1-week rate steady showing heavy turnover indicating liquidity preference",
+      "Sharp weekly increase in 1-month rate indicating curve steepening"
+    ]
+  }
+}

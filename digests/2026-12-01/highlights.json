@@ -1,0 +1,84 @@
+{
+  "en": {
+    "ai-cli": [
+      "OpenAI Codex launches alpha.15 build with 10 PRs merged this week",
+      "Claude Code v2.1.333 released focusing on session management fixes",
+      "Gemini CLI v0.73.0-nightly released with security patches and agent fixes",
+      "Pi-mono v2.0 released emphasizing cross-platform stability and security",
+      "Qwen Code highlights cross-platform stability and security hardening",
+      "DeepSeek TUI gains traction with community-driven TUI improvements"
+    ],
+    "ai-agents": [
+      "OpenClaw v2026.12.1-beta.3 released with webhook delivery recovery",
+      "Gateway Recovery enables webhook deliveries during crash-loop safe mode",
+      "Conversation Isolation keeps Claude forks separate from other agents",
+      "OpenClaw sees 500 PRs and 148 issues updated in last 24h",
+      "v2026.11.13 release contains 706 commits across 54 contributors",
+      "Project in stabilization phase focusing on critical path items"
+    ],
+    "ai-trending": [
+      "Agent Skills paradigm dominates withobra/superpowers gaining +1,020 daily stars",
+      "jingyaogong/minimind guides training a 64M parameter model in two hours",
+      "Lightricks/LTX-2.5 leads all models with 14,191 likes for video generation",
+      "Qwen/Qwen3.8-27B maintains position as most-liked pure language model",
+      "google-labs-code/stitch-skills sees +622 daily star gains",
+      "RAG optimization projects see strong community momentum"
+    ],
+    "ai-web": [
+      "Anthropic releases 12 articles focused on Economic Index and education analytics",
+      "OpenAI publishes single metadata article 'People Must Remain In Control'",
+      "Anthropic Economic Index details adoption of 'extended thinking' mode",
+      "Reports quantify AI's role in workforce and software development",
+      "Anthropic content signifies move toward industry benchmarks for AI labor",
+      "OpenAI's silence suggests potential strategic pivot or backend processing day"
+    ],
+    "ai-hn": [
+      "Anthropic's Lattice Cryptography research sparks AI safety debate",
+      "DoorDash reveals 98% LLM search cost reduction highlighting efficiency push",
+      "Community discusses AI's role in theoretical security and cryptanalysis",
+      "Quantum algorithms for lattices seen as bridge to quantum supremacy",
+      "Users report Claude refusing ML tasks and blocking security camera code",
+      "Growing distrust in agent behavior and model reliability concerns"
+    ],
+    "ai-arxiv": [
+      "Muon vs SGD separation establishes complexity-theoretic foundation for LLM training",
+      "Millie 2 enables 177B parameter LLM with million-token context on 12GB phone",
+      "Linear probes trained on one LLM cannot reliably transfer to others",
+      "Multi-modal jailbreak detection shows significant progress",
+      "Self-supervised anomaly modeling advances robust AI systems",
+      "Novel frameworks for safe planning and tool-use evaluation introduced"
+    ],
+    "ai-hf": [
+      "Inkling-2-Mini family spans multiple quantization formats and adapters",
+      "Lightricks/LTX-2.5 leads all models with 14,191 likes for video generation",
+      "Qwen/Qwen3.8-27B maintains position as most-liked pure language model",
+      "unsloth/Inkling-2-Mini-GGUF enables efficient local inference with high downloads",
+      "facebook/sam3 highlights diversification into 3D reconstruction",
+      "apple/DepthPro2 highlights ongoing work in metric depth estimation"
+    ],
+    "ai-community": [
+      "Developers debate building 'brakes' for autonomous agents and prompt injection protection",
+      "Lobste.rs shows strong technical interest in formal verification of AI models",
+      "Shift from 'vibecoding' to practical engineering addressing cost and latency",
+      "VS Code extension bridges AI chatbots and local development workflows",
+      "Deep-dive into browser fingerprinting and account abuse across Google accounts",
+      "Proposal for developers to bring their own AI models to IDE-like tools"
+    ],
+    "fin-macro": [
+      "Federal Reserve maintains steady monetary policy at 3.88% with balance sheet contracting",
+      "Core PCE at 3.3% YoY and CPI at 4.1% YoY indicating sticky price pressures",
+      "10Y-2Y spread flattens to 0.19% implying transition phase of disinflation",
+      "FINRA Margin Debt decreases 2.1% MoM showing retail deleveraging",
+      "10Y Treasury Yield rises to 4.94% reflecting restrictive financial conditions",
+      "High-Yield Credit Spread improves to 3.68% indicating better credit conditions"
+    ],
+    "fin-vnmacro": [
+      "VN-Index rises 1.40% daily and 4.07% monthly supported by liquidity rebound",
+      "Foreign net flow data unavailable but 2026 YTD shows sustained net buying",
+      "USD/VND holds at 26,170/25,790 with YTD depreciation of -0.84%",
+      "VN30 leads large-cap gains with 1.40% daily increase",
+      "Gold pullback to 3,641.1 $/oz with 20d decline of -8.28%",
+      "ETF outperformance with VNM up 0.83% daily and -0.40% 20d"
+    ]
+  }
+}

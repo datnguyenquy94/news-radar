@@ -1,0 +1,68 @@
+{
+  "en": {
+    "ai-cli": [
+      "GitHub Copilot CLI v1.0.120-0 released with security fixes and session resume",
+      "OpenAI Codex rust-v0.173.0 stable; 0.175.0-alpha series active",
+      "Gemini CLI v0.73.0-preview.2 & nightly released with OAuth/session fixes",
+      "Claude Code v2.1.334 released with Windows fixes and model search improvements",
+      "Kimi Code CLI listed as a leading AI CLI tool in the 2026 ecosystem",
+      "DeepSeek TUI highlighted for terminal-focused AI development workflow"
+    ],
+    "ai-agents": [
+      "OpenClaw v2026.12.1 and beta 2026.12.1-beta.4 released with stability fixes",
+      "OpenClaw processed 500 PR merges in last 24 hours with major codebase cleanup",
+      "Moltis project mentioned in OpenClaw ecosystem as cross-platform compatibility focus",
+      "PicoClaw and ZeptoClaw projects featured in OpenClaw's 12-agent collection",
+      "Community focus on gateway stability and plugin management in OpenClaw",
+      "NanoBot and NanoClaw highlighted for lightweight agent development"
+    ],
+    "ai-trending": [
+      "Firecrawl topped trending list with over 1,000 new stars as AI knowledge infrastructure",
+      "minimind claims a 64M parameter LLM can be trained from scratch in two hours",
+      "Projects like claude-mem and siyuan gaining traction for agent memory and persistence",
+      "Agentic infrastructure and training efficiency dominate today's open-source trends",
+      "Community momentum shifting toward long-term AI context management",
+      "Compact model training and efficient deployment highlighted as key trends"
+    ],
+    "ai-web": [
+      "Anthropic released 36 articles today dominating the AI content landscape",
+      "Claude Opus 5 launched as state-of-the-art model for coding and agentic benchmarks",
+      "Claude Corps fellowship program announced as $15M initiative for 1,000 AI fellows",
+      "Anthropic Cyber Mission committed to securing critical infrastructure open-source",
+      "OpenAI published four metadata-only entries with no substantive content",
+      "New model positioning Claude Opus 5 as default on Claude Max and strongest on Pro"
+    ],
+    "ai-hn": [
+      "The end of freelance web development documented as AI agents mature and displace labor",
+      "DeepMind researchers demonstrate AI agents discovering faster quantum algorithms",
+      "Community deeply divided on AI's impact on creative labor and freelance markets",
+      "Thread serves as barometer for public sentiment on AI's economic impact",
+      "AI agents assisted with formal verification in quantum algorithm discovery",
+      "Growing pains and ethical concerns discussed alongside technical breakthroughs"
+    ],
+    "ai-arxiv": [
+      "Research consolidates around robust evaluation and architectural efficiency in agent systems",
+      "Institute-Bench and Soft Evasive Refusal papers diagnose agent failure modes",
+      "Sequence-Level Score Centering proposed to stabilize off-policy LLM reinforcement learning",
+      "Papers address token efficiency and multimodal retrieval for practical model deployment",
+      "Security and alignment featured with AETHON defenses against prompt injection",
+      "Lumine 2 analyzed for computational costs of long-horizon reasoning"
+    ],
+    "ai-hf": [
+      "Qwen3.8-27B leads all models with 20,801 likes on Hugging Face leaderboard",
+      "Lightricks' LTX-2.5 dominates image-to-video space with over 13,700 likes",
+      "Sulphur-3 and Ternary-Bonsai highlight growing interest in compact low-bit architectures",
+      "Inkling-2-Mini ecosystem fragments into numerous quantized and adapted variants",
+      "Community trend toward efficient deployment on resource-constrained environments",
+      "Qwen family models showing continued momentum with massive download counts"
+    ],
+    "ai-community": [
+      "Developers focusing on optimizing existing models for lower hardware constraints",
+      "Strong emphasis on security and reliability with prompt injection prevention discussions",
+      "AI agents trading value on-chain and community discussions around cost of AI development",
+      "Gemma 4 as an Agent on 8GB GPU compared with E2B, E4B, and 12B variants",
+      "Technical deep-dive comparing model variants for tool-calling success rates",
+      "Read-only AI agent found 3 AWS root causes in seconds, highlighting reliability"
+    ]
+  }
+}

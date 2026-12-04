@@ -41,8 +41,8 @@
       "lastReported": "2026-11-13"
     },
     "affaan-m/ECC": {
-      "stars": 315242,
-      "lastReported": "2026-12-03"
+      "stars": 315944,
+      "lastReported": "2026-12-04"
     },
     "ag-ui-protocol/ag-ui": {
       "stars": 20156,
@@ -325,28 +325,28 @@
       "lastReported": "2026-09-14"
     },
     "can1357/oh-my-pi": {
-      "stars": 39923,
-      "lastReported": "2026-11-26"
+      "stars": 40466,
+      "lastReported": "2026-12-04"
     },
     "career-ops-hq/career-ops": {
       "stars": 85890,
       "lastReported": "2026-12-01"
     },
     "cathrynlavery/diagram-design": {
-      "stars": 77813,
-      "lastReported": "2026-12-03"
+      "stars": 78580,
+      "lastReported": "2026-12-04"
     },
     "ccch1mneyyy/dsh-Go": {
-      "stars": 36919,
-      "lastReported": "2026-12-03"
+      "stars": 37591,
+      "lastReported": "2026-12-04"
     },
     "checkstyle/checkstyle": {
       "stars": 9445,
       "lastReported": "2026-09-01"
     },
     "CherryHQ/cherry-studio": {
-      "stars": 53585,
-      "lastReported": "2026-11-17"
+      "stars": 54097,
+      "lastReported": "2026-12-04"
     },
     "chrislgarry/Apollo-11": {
       "stars": 74374,
@@ -441,8 +441,8 @@
       "lastReported": "2026-09-30"
     },
     "cursor/plugins": {
-      "stars": 20773,
-      "lastReported": "2026-12-01"
+      "stars": 21372,
+      "lastReported": "2026-12-04"
     },
     "D4Vinci/Scrapling": {
       "stars": 98271,
@@ -465,8 +465,8 @@
       "lastReported": "2026-11-05"
     },
     "datawhalechina/hello-agents": {
-      "stars": 87277,
-      "lastReported": "2026-11-18"
+      "stars": 88641,
+      "lastReported": "2026-12-04"
     },
     "davila7/claude-code-templates": {
       "stars": 31191,
@@ -557,8 +557,8 @@
       "lastReported": "2026-10-30"
     },
     "elementalsouls/Claude-BugHunter": {
-      "stars": 33014,
-      "lastReported": "2026-12-03"
+      "stars": 34461,
+      "lastReported": "2026-12-04"
     },
     "EpicGames/raddebugger": {
       "stars": 7932,
@@ -605,8 +605,8 @@
       "lastReported": "2026-10-01"
     },
     "firecrawl/firecrawl": {
-      "stars": 215287,
-      "lastReported": "2026-12-03"
+      "stars": 216260,
+      "lastReported": "2026-12-04"
     },
     "firecrawl/pdf-inspector": {
       "stars": 18586,
@@ -761,12 +761,12 @@
       "lastReported": "2026-08-26"
     },
     "HKUDS/CLI-Anything": {
-      "stars": 69904,
-      "lastReported": "2026-12-03"
+      "stars": 70550,
+      "lastReported": "2026-12-04"
     },
     "HKUDS/DeepTutor": {
-      "stars": 64817,
-      "lastReported": "2026-12-01"
+      "stars": 65424,
+      "lastReported": "2026-12-04"
     },
     "HKUDS/LightRAG": {
       "stars": 40474,
@@ -805,8 +805,8 @@
       "lastReported": "2026-11-23"
     },
     "hugohe3/ppt-master": {
-      "stars": 81689,
-      "lastReported": "2026-12-01"
+      "stars": 82204,
+      "lastReported": "2026-12-04"
     },
     "humanlayer/skills": {
       "stars": 2778,
@@ -833,8 +833,8 @@
       "lastReported": "2026-09-03"
     },
     "infiniflow/ragflow": {
-      "stars": 94569,
-      "lastReported": "2026-11-23"
+      "stars": 95117,
+      "lastReported": "2026-12-04"
     },
     "InfinityLoop1308/PipePipe": {
       "stars": 6656,
@@ -885,8 +885,8 @@
       "lastReported": "2026-09-14"
     },
     "jingyaogong/minimind": {
-      "stars": 74763,
-      "lastReported": "2026-12-03"
+      "stars": 75281,
+      "lastReported": "2026-12-04"
     },
     "jo-inc/camofox-browser": {
       "stars": 10614,
@@ -1141,8 +1141,8 @@
       "lastReported": "2026-11-05"
     },
     "microsoft/AI-For-Beginners": {
-      "stars": 70596,
-      "lastReported": "2026-11-06"
+      "stars": 71543,
+      "lastReported": "2026-12-04"
     },
     "microsoft/BitNet": {
       "stars": 41017,
@@ -1185,8 +1185,8 @@
       "lastReported": "2026-11-09"
     },
     "milvus-io/milvus": {
-      "stars": 46293,
-      "lastReported": "2026-10-01"
+      "stars": 46803,
+      "lastReported": "2026-12-04"
     },
     "Mintplex-Labs/anything-llm": {
       "stars": 68354,
@@ -1197,8 +1197,8 @@
       "lastReported": "2026-09-06"
     },
     "mjmirza/app-store-compliance": {
-      "stars": 10065,
-      "lastReported": "2026-12-01"
+      "stars": 10963,
+      "lastReported": "2026-12-04"
     },
     "mksglu/context-mode": {
       "stars": 29870,
@@ -1236,13 +1236,17 @@
       "stars": 224816,
       "lastReported": "2026-10-27"
     },
+    "multimindlab/multimind-sdk": {
+      "stars": 98,
+      "lastReported": "2026-12-04"
+    },
     "multimodal-art-projection/YuE": {
       "stars": 9443,
       "lastReported": "2026-09-17"
     },
     "mvanhorn/last30days-skill": {
-      "stars": 79502,
-      "lastReported": "2026-12-03"
+      "stars": 80226,
+      "lastReported": "2026-12-04"
     },
     "mvschwarz/openrig": {
       "stars": 4422,
@@ -1341,8 +1345,8 @@
       "lastReported": "2026-09-30"
     },
     "obra/superpowers": {
-      "stars": 331448,
-      "lastReported": "2026-12-01"
+      "stars": 332257,
+      "lastReported": "2026-12-04"
     },
     "oceanbase/oceanbase": {
       "stars": 10255,
@@ -1361,8 +1365,8 @@
       "lastReported": "2026-09-24"
     },
     "open-webui/open-webui": {
-      "stars": 159664,
-      "lastReported": "2026-11-27"
+      "stars": 160172,
+      "lastReported": "2026-12-04"
     },
     "openai/codex": {
       "stars": 118150,
@@ -1449,8 +1453,8 @@
       "lastReported": "2026-09-16"
     },
     "PaddlePaddle/PaddleOCR": {
-      "stars": 89610,
-      "lastReported": "2026-09-16"
+      "stars": 93713,
+      "lastReported": "2026-12-04"
     },
     "Panniantong/Agent-Reach": {
       "stars": 115729,
@@ -1809,8 +1813,8 @@
       "lastReported": "2026-08-29"
     },
     "TauricResearch/TradingAgents": {
-      "stars": 123965,
-      "lastReported": "2026-11-28"
+      "stars": 124620,
+      "lastReported": "2026-12-04"
     },
     "tech-leads-club/agent-skills": {
       "stars": 5752,
@@ -1841,8 +1845,8 @@
       "lastReported": "2026-11-13"
     },
     "tesseract-ocr/tesseract": {
-      "stars": 77260,
-      "lastReported": "2026-10-31"
+      "stars": 77773,
+      "lastReported": "2026-12-04"
     },
     "tester-army/e2e": {
       "stars": 7745,
@@ -2077,8 +2081,8 @@
       "lastReported": "2026-10-29"
     },
     "XiaoYouChR/Ghost-Downloader-3": {
-      "stars": 23451,
-      "lastReported": "2026-12-03"
+      "stars": 24272,
+      "lastReported": "2026-12-04"
     },
     "xtool-org/xtool": {
       "stars": 11035,
@@ -2117,12 +2121,12 @@
       "lastReported": "2026-09-27"
     },
     "zhayujie/CowAgent": {
-      "stars": 47683,
-      "lastReported": "2026-10-30"
+      "stars": 48207,
+      "lastReported": "2026-12-04"
     },
     "zhouxiaoka/autoclip": {
-      "stars": 20922,
-      "lastReported": "2026-12-03"
+      "stars": 21573,
+      "lastReported": "2026-12-04"
     },
     "ZhuLinsen/daily_stock_analysis": {
       "stars": 75590,

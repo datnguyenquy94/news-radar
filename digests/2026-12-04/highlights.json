@@ -1,0 +1,92 @@
+{
+  "en": {
+    "ai-cli": [
+      "OpenAI Codex merges 10 PRs in one day for alpha series refinements",
+      "Claude Code v2.1.336 released with Org hooks and Bedrock base URLs",
+      "Grok Build and Pi highlighted as lightweight protocol-focused runtimes",
+      "Cross-tool comparison shows tension between rapid iteration and reliability",
+      "Qwen Code and Claude Code lead heavyweight orchestration framework updates",
+      "Persistent stale bug patterns plague the mature yet volatile ecosystem"
+    ],
+    "ai-agents": [
+      "OpenClaw v2026.12.2 released with disk update logic and plugin advisory fixes",
+      "500 PRs updated in last 24 hours, 244 merged or closed",
+      "Rapid release cadence focusing on in-place updates and state migration",
+      "Cross-component integration issues growing around plugin management",
+      "Project health robust but burdened by backlog of critical path blockers",
+      "v2026.12.2 addresses safe ownership guidance for service-account installs"
+    ],
+    "ai-trending": [
+      "MiniMax-M4 released as open-weight natively multimodal Mixture-of-Experts model",
+      "Multiple LLM systems exhibit robust semantic collapse in extended contexts",
+      "Community discusses performance and potential for localized specialized applications",
+      "Debate ongoing about long-term reliability and scaling properties of architectures",
+      "Open-weight model challenges closed ecosystems of major labs",
+      "Technical finding sparks discussion about model reliability over time"
+    ],
+    "ai-web": [
+      "Anthropic announces Claude Science AI workbench for life scientists",
+      "OpenAI publishes technical index on measuring model alignment",
+      "Joint industry statement on post-quantum cryptography migration co-signed by OpenAI and Anthropic",
+      "Anthropic pivots toward scientific productivity with vertical-specific tools",
+      "OpenAI prioritizes robust measurement frameworks for AI safety",
+      "Both companies address collective industry urgency regarding quantum-resistant security"
+    ],
+    "ai-hn": [
+      "MiniMax-M4 dominates research conversation as open-weight multimodal MoE model",
+      "Goldman Sachs report on AI's impact on American jobs sparks economic anxiety",
+      "Long-form discussions about the 'bitter lesson' and AI's economic footprint",
+      "Community grappling with both promise and peril of capable systems",
+      "MiniMax-M4 challenges closed ecosystems of major labs",
+      "Technical finding on semantic collapse sparks debate about scaling"
+    ],
+    "ai-arxiv": [
+      "Permuted Evolutionary Tuning improves protein language modeling for variant effect prediction",
+      "Neural Aerodynamics evaluation frameworks expose fundamental benchmarking flaws",
+      "Fast and Adaptive Visual Memory addresses computational costs of large models",
+      "SpatialDarwin applies evolutionary principles to spatial understanding",
+      "Crashtral brings foundation models to vehicle safety simulation",
+      "Additive write-time verification corrects decoding errors in LLM outputs"
+    ],
+    "ai-hf": [
+      "Lightricks/LTX-2.5 garners 13,934 likes and 3.03M downloads as top trending model",
+      "Qwen3.8-27B leads top three multimodal models with 20,902 likes",
+      "Amazon-FMR/Ergo trending with 2,023 likes for conversational AI and agent workflows",
+      "Inkling-2-Mini architecture proliferates with four GGUF variants in top 30",
+      "Community interest strong in efficient local inference quantized models",
+      "Top models by likes are all multimodal, signaling multimodal trend dominance"
+    ],
+    "ai-community": [
+      "Developers skeptical of autonomous agents handling security or tax calculations",
+      "Significant activity around Model Context Protocol (MCP) and permission granularity",
+      "Solo development scene exploring multimodal workflows and AI-powered products",
+      "Cometflow IDE invites community participation in shaping AI development environment",
+      "Catbot automates tedious aspects of job hunting with AI tooling",
+      "Gemini Neon integrated into full video production pipeline automation"
+    ],
+    "fin-macro": [
+      "Federal Reserve holds policy rate at 3.89% with balance sheet expanding to $6.74T",
+      "10-year Treasury yield at 5.07% with bear-steepening 10Y2Y spread of 22bps",
+      "CPI remains elevated at +4.1% YoY, core PCE at +3.3% above 2.0% mandate",
+      "VIX volatility index at 18.38, indicating calm readings",
+      "FINRA margin debt down 2.1% MoM, reflecting deleveraging trend",
+      "Equity risk premia may compress unless earnings growth accelerates"
+    ],
+    "fin-vnmacro": [
+      "VN-Index declined 1.20% on December 3rd to 1,649.74, extending five-day losing streak",
+      "USD/VND spot rate held at 26,500 with 1-month advance of +2.28% and YTD appreciation of +0.41%",
+      "VN30 futures basis at +3.86 points indicating modest carry without capitulation signal",
+      "System liquidity strained as overnight rate trades above 4.50% refinancing ceiling",
+      "Foreign net flow direction indeterminate without aggregate brokerage data",
+      "Selective selling in market where foreign flow visibility remains limited"
+    ],
+    "fin-vnrates": [
+      "State Bank of Vietnam maintains neutral policy stance with 4.50% refinancing rate",
+      "Overnight interbank rate trading consistently above 4.50% ceiling, indicating liquidity strain",
+      "Policy-reality gap: banks paying premium for short-term funds rather than accessing facility",
+      "1-month interbank rate at 6.72% firming, 3-month at 8.51% high",
+      "Turnover data shows 1-month rate at 6,650 billion VND with +207.9% increase",
+      "System facing scarcity of liquidity despite standing facility availability"
+    ]
+  }
+}

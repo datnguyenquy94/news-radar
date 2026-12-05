@@ -1,6 +1,22 @@
 {
-  "generated": "2026-12-04T00:54:33.566Z",
+  "generated": "2026-12-05T07:20:09.984Z",
   "dates": [
+    {
+      "date": "2026-12-05",
+      "reports": [
+        "ai-cli-en",
+        "ai-agents-en",
+        "ai-web-en",
+        "ai-trending-en",
+        "ai-hn-en",
+        "ai-arxiv-en",
+        "ai-hf-en",
+        "ai-community-en",
+        "fin-macro-en",
+        "fin-vnmacro-en",
+        "fin-vnrates-en"
+      ]
+    },
     {
       "date": "2026-12-04",
       "reports": [

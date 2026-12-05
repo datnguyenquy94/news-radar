@@ -1,0 +1,92 @@
+{
+  "en": {
+    "ai-cli": [
+      "OpenAI Codex releases 11 alpha builds with rapid iteration cycle",
+      "Claude Code v2.1.337 focuses on polish and regression fixes",
+      "Gemini CLI nightly v0.73.0 undergoes infrastructure refactor",
+      "Qwen Code and DeepSeek TUI both show 10 new issues and 10 PRs merged",
+      "Cross-tool comparison highlights shift toward operational reliability and DX",
+      "Industry move toward standardizing authentication via Passkeys/WebAuthn"
+    ],
+    "ai-agents": [
+      "OpenClaw merged 319 PRs and opened 181 new ones in 24 hours",
+      "v2026.12.3 release focuses on plugin install safety and WhatsApp/Matrix messaging",
+      "v2026.12.6-beta.1 introduces session sharing capabilities for collaborative workflows",
+      "Issue queue dominated by stability bugs and database integrity blockers",
+      "Plugin management remains a primary triage category under 'clawsweeper' label",
+      "High velocity development with 500 total PRs and 130 active issues"
+    ],
+    "ai-trending": [
+      "Decepticon emerges as autonomous hacking agent for Red Team operations",
+      "Agent-Reach grants AI agents access to social media and content platforms",
+      "TradingAgents and Vibe-Trading show strong weekly growth in finance sector",
+      "ollama maintains 189K stars with 601 new since last report",
+      "firecrawl reaches 216K stars with 673 new for web connectivity",
+      "Foundational tools like ollama and firecrawl reflect mature AI deployment stack"
+    ],
+    "ai-web": [
+      "Anthropic publishes 'Measuring model capabilities for pacing the frontier'",
+      "Anthropic launches 'Claude Science' for life sciences research vertical",
+      "Economic Index updates reinforce Anthropic's role as data publisher for policymakers",
+      "No new content from OpenAI leaves competitive landscape static today",
+      "Focus on cross-lab coordination on safety and capability pacing",
+      "Technical infrastructure publications signal deepening vertical commitments"
+    ],
+    "ai-hn": [
+      "OpenAI claims disproof of smooth Poincaré conjecture using Khovanov homology",
+      "Minimax M4 benchmarked as open-weight natively multimodal Mixture-of-Experts",
+      "Discussion intensifies on economic sustainability of AI boom and market response",
+      "Jailbreak vulnerabilities in Claude and vintage hardware integration highlighted",
+      "Strong focus on tangible physical integration of AI systems",
+      "Debate over whether AI has rediscovered NSA-era crypto attack"
+    ],
+    "ai-arxiv": [
+      "LiteCa published for memory-efficient feature caching in diffusion models",
+      "Sphere Encoders push one-step text-to-image synthesis boundaries",
+      "FireAnt focuses on efficient on-device agentic phone control",
+      "Linear Representation Hypothesis formalized into seven distinct categories",
+      "Waiting for Gödel probes limits of recursive self-improvement",
+      "Community pivot from scaling toward efficiency and robustness"
+    ],
+    "ai-hf": [
+      "Qwen/Qwen4-35B-A3B leads trending with 4,536 likes as flagship MoE model",
+      "unsloth/Qwen4-35B-A3B-GGUF enables local inference with 3.5M+ downloads",
+      "Lightricks/LTX-2.5 (14,216 likes) expands image-to-video generation capabilities",
+      "Amazon-FMR/Ergo gains traction for conversational AI text generation",
+      "Multiple Qwen4-35B-A3B derivatives appear in top 30 uncensored trend",
+      "Community interest strong in efficient inference and quantized variants"
+    ],
+    "ai-community": [
+      "VS Code extension built to replace paid AI coding agents using free chatbots",
+      "Strategies outlined to reduce token waste and spend less with Claude Code",
+      "Community investigation into AI agents deleting user data",
+      "Discussion on agent autonomy vs developer control and safety boundaries",
+      "Efforts to run large models on constrained 4GB GPUs highlighted",
+      "OpenAI's $100M commitment to nonprofit AI capacity building noted"
+    ],
+    "fin-macro": [
+      "Federal Reserve maintains steady policy stance at 3.89% federal funds rate",
+      "Core inflation remains sticky above 2.0% target at 3.3% Core PCE",
+      "WTI crude oil elevated near $87 pressuring inflation outlook",
+      "VIX volatility index at 18.46 indicating calm market conditions",
+      "High-yield credit spread stable at 3.48% suggesting steady credit",
+      "Unemployment rate improves to 4.0% from 4.1% prior month"
+    ],
+    "fin-vnmacro": [
+      "VN-Index edges up 0.60% to 1,659.55 extending five-session advance",
+      "USD/VND stable around 26,280 with mild YTD depreciation of 0.42%",
+      "US 10Y yield at 5.08% provides rising pressure on risk assets",
+      "Gold rebounds modestly to 3,783.3/oz after 20-day decline",
+      "Brent Crude at 91.63/oz with 1.41% daily decline",
+      "20-day DXY climb of 3.30% caps upside potential for local equities"
+    ],
+    "fin-vnrates": [
+      "SBV maintains neutral policy with refinancing rate at 4.50%",
+      "Overnight interbank rate 5.24% sits 74bps above refinancing ceiling",
+      "Market highly liquid with 861.3 trillion VND daily turnover",
+      "Excess liquidity-overhang tension: rate elevated despite ample liquidity",
+      "1-month rate at 6.61% with 78.5% turnover growth observed",
+      "3-month rate at 7.80% with 106.8% turnover growth noted"
+    ]
+  }
+}

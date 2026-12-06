@@ -1,0 +1,76 @@
+{
+  "en": {
+    "ai-cli": [
+      "OpenAI Codex reaches 13 alpha builds released in 2026",
+      "Qwen Code shows persistent CI failures despite active development",
+      "OpenCode maintains stable status with 13 PRs merged today",
+      "Gemini CLI releases nightly builds with 10 new issues daily",
+      "Anthropic Claude Code operates with 1 merged PR and stable status",
+      "GitHub Copilot CLI remains stable with only 1 PR merged today"
+    ],
+    "ai-agents": [
+      "OpenClaw merged 500 PRs in last 24 hours with 168 active issues",
+      "v2026.10.35 LTS release includes security updates and new model support",
+      "PR #213820 fixes gateway WebChat responsiveness during session rebuilds",
+      "Critical session-state and security bugs dominate top discussions",
+      "Project maintains 272 merged/closed vs 228 newly opened issue rate",
+      "Bleeding-edge development path exhibits frequent breaking changes"
+    ],
+    "ai-trending": [
+      "unslothai/unsloth surpasses +181 stars today for local LLM workflows",
+      "jundot/omlx appears first time with +81 stars for Apple Silicon inference",
+      "Strata and omlx represent shift toward hardware-optimized inference servers",
+      "cursor/plugins and free-claude-code highlight demand for agent harnesses",
+      "Momentum driven by local, high-performance LLM deployment trend",
+      "Community push for accessible model interaction tools gaining traction"
+    ],
+    "ai-web": [
+      "Anthropic and OpenAI publish joint statement on cryptography advances",
+      "Joint disclosure reveals mathematical weaknesses in current internet crypto",
+      "Statement frames AI safety within foundational trust layers of digital ecosystem",
+      "Anthropic publishes research on measuring model capabilities for pacing",
+      "Proposes pretraining loss as shared metric to coordinate frontier development",
+      "Aims to avoid recursive self-improvement pitfalls without oversight"
+    ],
+    "ai-hn": [
+      "OpenAI claims to disprove smooth four-dimensional Poincaré conjecture",
+      "Community alarmed AI may have rediscovered NSA-known cryptographic attack",
+      "Hacker News buzzes with emerging model capabilities and production failures",
+      "Severe production failures plague Google's AI services and GCP billing",
+      "Tension exists between technical breakthroughs and reliability concerns",
+      "Community dissects both capabilities and safety of current AI systems"
+    ],
+    "ai-hf": [
+      "Qwen/Qwen4-35B-A3B leads leaderboard with 5,354 likes and MoE architecture",
+      "Lightricks/LTX-2.5 surges in image-to-video generation downloads",
+      "unsloth/Inkling-2-Mini-GGUF enables low-vram inference on consumer GPUs",
+      "Specialized models in medicine and OCR gaining traction across ecosystem",
+      "GGUF quantizations for Qwen4 family enable local deployment on consumer hardware",
+      "Multimodal capabilities surging alongside general-purpose model evolution"
+    ],
+    "ai-community": [
+      "Developers focus on maintaining control as AI agents become more autonomous",
+      "Strong discussion on prompt injection and capability gating safety measures",
+      "Articles debate safe integration of untrusted data into LLM prompts",
+      "Operational challenges include model versioning instability and caching strategies",
+      "Rising need for postmortem practices when AI causes incidents",
+      "Community seeks ways to predict token costs and reduce GPU rental expenses"
+    ],
+    "fin-macro": [
+      "Federal Reserve holds Fed Funds Rate at 3.89% indicating higher-for-longer stance",
+      "Core PCE remains elevated at 3.3% while CPI decelerates to 4.1%",
+      "10-Year Treasury yields 5.08% with positive yield curve at +0.22%",
+      "VIX Volatility Index at 18.46 indicating calm market conditions",
+      "FINRA Margin Debt data unavailable in current run",
+      "Positive real yields typically dampen risk asset appeal in current environment"
+    ],
+    "fin-vnmacro": [
+      "VN-Index edges up 0.60% on December 4 supported by VN30 rise to 1,766.97",
+      "USD/VND stability with YTD -0.42% suggests lack of foreign redemption pressure",
+      "SJC gold rate unavailable but VND stability supports equity risk appetite",
+      "VanEck Vietnam ETF (VNM) gains 0.83% with 20d -5.65% performance",
+      "US 10Y Treasury Yield at 5.08% with 20d +2.63% upward trend",
+      "Brent Crude softening with 20d -6.78% performance indicating price pressure easing"
+    ]
+  }
+}

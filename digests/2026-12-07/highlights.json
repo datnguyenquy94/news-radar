@@ -1,0 +1,84 @@
+{
+  "en": {
+    "ai-cli": [
+      "Claude Code and OpenAI Codex each have 10 open issues today, indicating heavy activity",
+      "Gemini CLI released its 1st nightly build in the latest activity cycle",
+      "Kimi Code CLI shows zero open issues and zero closed PRs, suggesting N/A status",
+      "OpenCode processed 10 open issues and 10 closed PRs in today's cycle",
+      "Grok Build and DeepSeek TUI round out the 10 tools in the December 2026 snapshot",
+      "Cross-tool comparison shows varying release statuses from Alpha to stable across the ecosystem"
+    ],
+    "ai-agents": [
+      "OpenClaw processed 500 PRs in the last 24 hours with 242 merged or closed",
+      "v2026.12.4 release introduces safer restart recovery in shared chats and expanded model permissions",
+      "Migration from v2026.11.10 or earlier causes significant startup stalls and 'post-ready' freezes",
+      "Project is in post-release stabilization phase following the v2026.12.4 launch",
+      "Bugs & stability section highlights ongoing infrastructure and reliability focus",
+      "Community attention shifting toward fixing silent bugs disrupting headless and remote workflows"
+    ],
+    "ai-trending": [
+      "Niko1221/Strata leads GitHub AI trends as a C++ inference engine for consumer hardware",
+      "jesdga95/basalt is optimized specifically for NVIDIA Blackwell hardware",
+      "RinDig/icm-architect demonstrates novel workspace design agent skills",
+      "Decepticon emerges as a potent autonomous hacking tool in the security AI space",
+      "firecrawl/firecrawl leads LLM knowledge infrastructure projects",
+      "Graphify-Labs/graphify focuses on RAG and knowledge graph development"
+    ],
+    "ai-web": [
+      "Anthropic's IPO closed on December 6, pricing 1.127 billion shares at $83.00 each",
+      "Offering raised approximately $93.5 billion in aggregate gross proceeds for Anthropic",
+      "Anthropic transitioned to a publicly traded entity on Nasdaq under symbol 'ANT'",
+      "Series H round in May 2026 valued Anthropic at $965 billion post-money valuation",
+      "OpenAI released no new content today following recent organizational shifts",
+      "Anthropic's formal IPO closing marks one of the largest capital raises in tech history"
+    ],
+    "ai-hn": [
+      "Anthropic and OpenAI issued a joint statement on cryptography advances and AI risks",
+      "Tencent released MathMath, marking significant steps toward domain-specific AI assistants",
+      "Plato's Key enables LLMs to use other's representations at global scale",
+      "Community discusses urgent need for post-quantum readiness against advancing AI",
+      "Technical talks center on model reliability and memory architecture improvements",
+      "Unease regarding NSA restrictions on AI cryptography and code vulnerabilities"
+    ],
+    "ai-hf": [
+      "Qwen4-35B-A3B leads trending models with massive scale and multimodal versatility",
+      "Qwen3.8-27B serves as a massive predecessor benchmarking the new Qwen4 release",
+      "Google's MedGemma and cell Gemma highlight AI integration into biology and healthcare",
+      "Community actively experiments with quantization and uncensored MoE model variants",
+      "LTX-2.5 from Lightricks dominates image-to-video space with massive download numbers",
+      "MiniCPM5-15B-A2.5B trends for efficiency and specialized MoE architecture"
+    ],
+    "ai-community": [
+      "Developers frustrated by AI agents silently corrupting data pipelines and dropping 38% of rows",
+      "Strong move toward infrastructure optimization with discussions on faster agents and edge models",
+      "Article examines whether AI can argue small claims cases using 16 agents on BULX platform",
+      "Thought-piece suggests moving toward a 'Software Avatar Era' blurring developer-agent lines",
+      "Cautionary tale of AI agent fixing data pipeline while silently dropping 38% of rows",
+      "Discussions maturing on MCP and llms.txt standards for agent implementation"
+    ],
+    "fin-macro": [
+      "Fed Funds Rate holding steady at 3.89% signaling 'higher for longer' policy stance",
+      "Core PCE remains elevated at 3.3% YoY and Core CPI at 2.9% YoY above Fed's 2.0% target",
+      "10Y-2Y yield spread offers only a shallow positive bias of 0.22%",
+      "High-Yield credit spreads firm at 3.48% with no stress signal",
+      "WTI crude oil rebounded to $86.72/bbl adding inflation pressure to the environment",
+      "Risk assets face a 'wall of worry' with supportive liquidity offset by persistent inflation"
+    ],
+    "fin-vnmacro": [
+      "VN-Index edged up 0.60% week-on-week to 1,659.55 supported by modest liquidity recovery",
+      "USD/VND rate stable around 26,180/25,800 providing steady macro backdrop",
+      "DXY (US Dollar Index) rising 0.03% daily and 2.57% over 20 days",
+      "US 10Y Yield at 5.08% with rising pressure over 1d and 20d periods",
+      "Gold priced at $3,792.0/oz with moderate bias after -6.94% over 20 days",
+      "Brent Crude at $92.96/bbl with moderate bias after -5.45% over 20 days"
+    ],
+    "fin-vnrates": [
+      "SBV maintains neutral policy stance holding rates at 4.50% and 3.00% for 1,360 days",
+      "Interbank market trades with highly liquid conditions and overnight rates at 5.24%",
+      "Overnight rates persistently below refinancing ceiling indicating abundant system liquidity",
+      "Single most important tension is dichotomy between neutral policy corridor and deeply liquid market rates",
+      "SBV's ability to tighten further limited without causing sharp funding scramble",
+      "Policy corridor remains neutral while market rates sit deeply liquid"
+    ]
+  }
+}

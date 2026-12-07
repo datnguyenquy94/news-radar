@@ -41,8 +41,8 @@
       "lastReported": "2026-11-13"
     },
     "affaan-m/ECC": {
-      "stars": 317258,
-      "lastReported": "2026-12-06"
+      "stars": 317873,
+      "lastReported": "2026-12-07"
     },
     "ag-ui-protocol/ag-ui": {
       "stars": 20156,
@@ -113,8 +113,8 @@
       "lastReported": "2026-09-12"
     },
     "andrewyng/openworker": {
-      "stars": 20540,
-      "lastReported": "2026-12-05"
+      "stars": 21623,
+      "lastReported": "2026-12-07"
     },
     "android/skills": {
       "stars": 8850,
@@ -277,12 +277,12 @@
       "lastReported": "2026-10-14"
     },
     "bitcoin/bitcoin": {
-      "stars": 91114,
-      "lastReported": "2026-12-05"
+      "stars": 91869,
+      "lastReported": "2026-12-07"
     },
     "BitterSecurity/Decepticon": {
-      "stars": 7323,
-      "lastReported": "2026-12-05"
+      "stars": 8047,
+      "lastReported": "2026-12-07"
     },
     "blader/humanizer": {
       "stars": 44445,
@@ -353,8 +353,8 @@
       "lastReported": "2026-12-04"
     },
     "ccch1mneyyy/dsh-Go": {
-      "stars": 39124,
-      "lastReported": "2026-12-06"
+      "stars": 39816,
+      "lastReported": "2026-12-07"
     },
     "checkstyle/checkstyle": {
       "stars": 9445,
@@ -373,8 +373,8 @@
       "lastReported": "2026-10-08"
     },
     "ChromeDevTools/chrome-devtools-mcp": {
-      "stars": 60703,
-      "lastReported": "2026-12-05"
+      "stars": 61482,
+      "lastReported": "2026-12-07"
     },
     "cilium/cilium": {
       "stars": 25294,
@@ -625,8 +625,8 @@
       "lastReported": "2026-10-01"
     },
     "firecrawl/firecrawl": {
-      "stars": 216933,
-      "lastReported": "2026-12-05"
+      "stars": 217709,
+      "lastReported": "2026-12-07"
     },
     "firecrawl/pdf-inspector": {
       "stars": 18586,
@@ -749,16 +749,16 @@
       "lastReported": "2026-11-16"
     },
     "Graphify-Labs/graphify": {
-      "stars": 157190,
-      "lastReported": "2026-12-05"
+      "stars": 157937,
+      "lastReported": "2026-12-07"
     },
     "handsomestWei/patent-disclosure-skill": {
       "stars": 6356,
       "lastReported": "2026-09-01"
     },
     "harry0703/MoneyPrinterTurbo": {
-      "stars": 147592,
-      "lastReported": "2026-12-05"
+      "stars": 148104,
+      "lastReported": "2026-12-07"
     },
     "harry7557558/spirula-studio": {
       "stars": 781,
@@ -785,8 +785,8 @@
       "lastReported": "2026-12-04"
     },
     "HKUDS/DeepTutor": {
-      "stars": 65424,
-      "lastReported": "2026-12-04"
+      "stars": 66049,
+      "lastReported": "2026-12-07"
     },
     "HKUDS/LightRAG": {
       "stars": 40474,
@@ -825,8 +825,8 @@
       "lastReported": "2026-11-23"
     },
     "hugohe3/ppt-master": {
-      "stars": 82204,
-      "lastReported": "2026-12-04"
+      "stars": 82892,
+      "lastReported": "2026-12-07"
     },
     "humanlayer/skills": {
       "stars": 2778,
@@ -861,8 +861,8 @@
       "lastReported": "2026-09-28"
     },
     "Infisical/infisical": {
-      "stars": 32138,
-      "lastReported": "2026-12-06"
+      "stars": 32743,
+      "lastReported": "2026-12-07"
     },
     "iOfficeAI/AionUi": {
       "stars": 32470,
@@ -887,6 +887,10 @@
     "jeecgboot/JeecgBoot": {
       "stars": 48469,
       "lastReported": "2026-11-14"
+    },
+    "jesdga95/basalt": {
+      "stars": 3619,
+      "lastReported": "2026-12-07"
     },
     "JetBrains/go-modern-guidelines": {
       "stars": 2907,
@@ -1153,8 +1157,8 @@
       "lastReported": "2026-10-23"
     },
     "mem0ai/mem0": {
-      "stars": 69609,
-      "lastReported": "2026-11-29"
+      "stars": 70148,
+      "lastReported": "2026-12-07"
     },
     "meta/astryx": {
       "stars": 26841,
@@ -1321,8 +1325,8 @@
       "lastReported": "2026-10-30"
     },
     "Niko1221/Strata": {
-      "stars": 52310,
-      "lastReported": "2026-12-06"
+      "stars": 54904,
+      "lastReported": "2026-12-07"
     },
     "NirDiamant/RAG_Techniques": {
       "stars": 29810,
@@ -1640,6 +1644,10 @@
       "stars": 3090,
       "lastReported": "2026-09-07"
     },
+    "RinDig/icm-architect": {
+      "stars": 7679,
+      "lastReported": "2026-12-07"
+    },
     "rlaope/oh-my-hermes": {
       "stars": 2602,
       "lastReported": "2026-09-17"
@@ -1921,8 +1929,8 @@
       "lastReported": "2026-12-06"
     },
     "thesysdev/openui": {
-      "stars": 18479,
-      "lastReported": "2026-12-06"
+      "stars": 19712,
+      "lastReported": "2026-12-07"
     },
     "thinkwee/AgentsMeetRL": {
       "stars": 1799,

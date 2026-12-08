@@ -1,8 +1,8 @@
 {
   "repos": {
     "0xPlaygrounds/rig": {
-      "stars": 8906,
-      "lastReported": "2026-10-18"
+      "stars": 9408,
+      "lastReported": "2026-12-08"
     },
     "3b1b/manim": {
       "stars": 92638,
@@ -41,8 +41,8 @@
       "lastReported": "2026-11-13"
     },
     "affaan-m/ECC": {
-      "stars": 317873,
-      "lastReported": "2026-12-07"
+      "stars": 318924,
+      "lastReported": "2026-12-08"
     },
     "ag-ui-protocol/ag-ui": {
       "stars": 20156,
@@ -232,6 +232,10 @@
       "stars": 197,
       "lastReported": "2026-09-14"
     },
+    "avelino/awesome-go": {
+      "stars": 198380,
+      "lastReported": "2026-12-08"
+    },
     "averygan/reclip": {
       "stars": 10281,
       "lastReported": "2026-09-30"
@@ -281,8 +285,8 @@
       "lastReported": "2026-12-07"
     },
     "BitterSecurity/Decepticon": {
-      "stars": 8047,
-      "lastReported": "2026-12-07"
+      "stars": 8862,
+      "lastReported": "2026-12-08"
     },
     "blader/humanizer": {
       "stars": 44445,
@@ -345,16 +349,16 @@
       "lastReported": "2026-12-04"
     },
     "career-ops-hq/career-ops": {
-      "stars": 86531,
-      "lastReported": "2026-12-05"
+      "stars": 87291,
+      "lastReported": "2026-12-08"
     },
     "cathrynlavery/diagram-design": {
       "stars": 78580,
       "lastReported": "2026-12-04"
     },
     "ccch1mneyyy/dsh-Go": {
-      "stars": 39816,
-      "lastReported": "2026-12-07"
+      "stars": 40596,
+      "lastReported": "2026-12-08"
     },
     "checkstyle/checkstyle": {
       "stars": 9445,
@@ -481,8 +485,8 @@
       "lastReported": "2026-11-05"
     },
     "datawhalechina/hello-agents": {
-      "stars": 88641,
-      "lastReported": "2026-12-04"
+      "stars": 89373,
+      "lastReported": "2026-12-08"
     },
     "davila7/claude-code-templates": {
       "stars": 31191,
@@ -639,6 +643,10 @@
     "FlashML-org/FreeToken": {
       "stars": 16255,
       "lastReported": "2026-11-03"
+    },
+    "flectar/mail": {
+      "stars": 3418,
+      "lastReported": "2026-12-08"
     },
     "floci-io/floci": {
       "stars": 30565,
@@ -861,8 +869,8 @@
       "lastReported": "2026-09-28"
     },
     "Infisical/infisical": {
-      "stars": 32743,
-      "lastReported": "2026-12-07"
+      "stars": 33271,
+      "lastReported": "2026-12-08"
     },
     "iOfficeAI/AionUi": {
       "stars": 32470,
@@ -871,6 +879,10 @@
     "iv-org/invidious": {
       "stars": 23819,
       "lastReported": "2026-09-02"
+    },
+    "jackwener/OpenCLI": {
+      "stars": 32508,
+      "lastReported": "2026-12-08"
     },
     "jamiepine/voicebox": {
       "stars": 54493,
@@ -889,8 +901,8 @@
       "lastReported": "2026-11-14"
     },
     "jesdga95/basalt": {
-      "stars": 3619,
-      "lastReported": "2026-12-07"
+      "stars": 4329,
+      "lastReported": "2026-12-08"
     },
     "JetBrains/go-modern-guidelines": {
       "stars": 2907,
@@ -933,16 +945,16 @@
       "lastReported": "2026-08-25"
     },
     "JuliusBrussee/caveman": {
-      "stars": 124954,
-      "lastReported": "2026-12-05"
+      "stars": 125519,
+      "lastReported": "2026-12-08"
     },
     "julyx10/lap": {
       "stars": 2916,
       "lastReported": "2026-09-25"
     },
     "jundot/omlx": {
-      "stars": 24551,
-      "lastReported": "2026-12-06"
+      "stars": 25099,
+      "lastReported": "2026-12-08"
     },
     "JustVugg/colibri": {
       "stars": 47375,
@@ -1076,6 +1088,10 @@
       "stars": 93949,
       "lastReported": "2026-11-14"
     },
+    "lukasz-madon/awesome-remote-job": {
+      "stars": 54915,
+      "lastReported": "2026-12-08"
+    },
     "luongnv89/claude-howto": {
       "stars": 44657,
       "lastReported": "2026-10-25"
@@ -1097,8 +1113,8 @@
       "lastReported": "2026-10-21"
     },
     "magnitudedev/magnitude": {
-      "stars": 3271,
-      "lastReported": "2026-09-06"
+      "stars": 12328,
+      "lastReported": "2026-12-08"
     },
     "majd/ipatool": {
       "stars": 10610,
@@ -1325,8 +1341,8 @@
       "lastReported": "2026-10-30"
     },
     "Niko1221/Strata": {
-      "stars": 54904,
-      "lastReported": "2026-12-07"
+      "stars": 57139,
+      "lastReported": "2026-12-08"
     },
     "NirDiamant/RAG_Techniques": {
       "stars": 29810,
@@ -1337,8 +1353,8 @@
       "lastReported": "2026-11-13"
     },
     "NousResearch/hermes-agent": {
-      "stars": 268413,
-      "lastReported": "2026-12-05"
+      "stars": 269144,
+      "lastReported": "2026-12-08"
     },
     "ntdevlabs/tiny11builder": {
       "stars": 20312,
@@ -1493,8 +1509,8 @@
       "lastReported": "2026-12-04"
     },
     "Panniantong/Agent-Reach": {
-      "stars": 117253,
-      "lastReported": "2026-12-05"
+      "stars": 118522,
+      "lastReported": "2026-12-08"
     },
     "paperclipai/paperclip": {
       "stars": 113742,
@@ -1645,8 +1661,8 @@
       "lastReported": "2026-09-07"
     },
     "RinDig/icm-architect": {
-      "stars": 7679,
-      "lastReported": "2026-12-07"
+      "stars": 9523,
+      "lastReported": "2026-12-08"
     },
     "rlaope/oh-my-hermes": {
       "stars": 2602,
@@ -1661,8 +1677,8 @@
       "lastReported": "2026-12-06"
     },
     "rohitg00/ai-engineering-from-scratch": {
-      "stars": 81445,
-      "lastReported": "2026-12-03"
+      "stars": 82114,
+      "lastReported": "2026-12-08"
     },
     "ruanyf/weekly": {
       "stars": 104148,
@@ -1741,8 +1757,8 @@
       "lastReported": "2026-11-04"
     },
     "Shubhamsaboo/awesome-llm-apps": {
-      "stars": 146620,
-      "lastReported": "2026-12-03"
+      "stars": 147202,
+      "lastReported": "2026-12-08"
     },
     "shy3130/tick-stock-panel": {
       "stars": 5170,
@@ -1929,8 +1945,8 @@
       "lastReported": "2026-12-06"
     },
     "thesysdev/openui": {
-      "stars": 19712,
-      "lastReported": "2026-12-07"
+      "stars": 21121,
+      "lastReported": "2026-12-08"
     },
     "thinkwee/AgentsMeetRL": {
       "stars": 1799,
@@ -1993,8 +2009,8 @@
       "lastReported": "2026-11-19"
     },
     "tt-a1i/archify": {
-      "stars": 39508,
-      "lastReported": "2026-09-01"
+      "stars": 106075,
+      "lastReported": "2026-12-08"
     },
     "twentyhq/twenty": {
       "stars": 59292,
@@ -2021,8 +2037,8 @@
       "lastReported": "2026-12-05"
     },
     "unslothai/unsloth": {
-      "stars": 81335,
-      "lastReported": "2026-12-06"
+      "stars": 82334,
+      "lastReported": "2026-12-08"
     },
     "Usagi-org/ai-goofish-monitor": {
       "stars": 17853,
@@ -2185,8 +2201,8 @@
       "lastReported": "2026-12-04"
     },
     "ZhuLinsen/daily_stock_analysis": {
-      "stars": 76225,
-      "lastReported": "2026-12-06"
+      "stars": 76768,
+      "lastReported": "2026-12-08"
     },
     "zi-yue-1129/DATAGEN": {
       "stars": 1799,

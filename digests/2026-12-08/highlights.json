@@ -1,0 +1,84 @@
+{
+  "en": {
+    "ai-cli": [
+      "OpenAI Codex v0.176.0-alpha released with 20 new PRs for rapid fixes",
+      "Google Gemini CLI shows zero new issues, emphasizing sandbox stability",
+      "Claude Code v2.1.339 hotfix addresses 2 new issues and 2 closed PRs",
+      "Community projects Qwen Code and DeepSeek TUI focus on developer experience",
+      "Pi-mono and OpenCode competing in desktop automation and media ingestion",
+      "Cross-tool comparison shows shift toward reliability over raw capability expansion"
+    ],
+    "ai-agents": [
+      "OpenClaw processes 500 new PRs and 181 updated Issues today",
+      "Three beta releases published: v2026.12.6-beta.3, .5, and .2",
+      "Focus on stabilizing session persistence and plugin reliability",
+      "Project in rapid iteration ahead of 2026.12.x stable cycle",
+      "Maintainers merging fixes for critical session-state bugs",
+      "Massive activity with 500 PRs updated, significant stability backlog remains"
+    ],
+    "ai-trending": [
+      "Strata enables big AI models on any consumer hardware with one-click install",
+      "magnitude Rust library shows +9,057 stars since last report",
+      "Agent-Reach and Decepticon driving explosive growth in AI agents",
+      "Community focus shifting to democratizing AI access on consumer hardware",
+      "Projects aimed at running large models on consumer hardware trending",
+      "Shift from training bigger models to making existing models more usable"
+    ],
+    "ai-web": [
+      "Anthropic releases dual content: social science research and open-source tooling",
+      "Evidence coding agents increase research productivity and quality scores",
+      "Randomized controlled trial shows 40% adoption among social scientists",
+      "Early adopters see productivity gains, recent adopters more conservative",
+      "Working paper examines how coding agents transform research methodologies",
+      "Potential Matthew Effect forming in developer research community"
+    ],
+    "ai-hn": [
+      "Hacker News discusses NSA cryptographic restrictions and AI safety",
+      "HyenaMath introduced as specialized math model for theorem proving",
+      "Debate on agent memory favoring scalable computation over heuristics",
+      "Tension between capability breakthroughs and security concerns",
+      "Community divided on institutional overreach and big tech pricing",
+      "High engagement on practical engineering breakthroughs and risks"
+    ],
+    "ai-arxiv": [
+      "Test-time scaling strategies shift LLM deployment toward efficiency",
+      "The AI Efficient Market Hypothesis proves cheaper models can outperform expensive ones",
+      "Imitation learning warned against due to teacher mistake propagation",
+      "Graph research focused on BadGNN backdoor attacks on spatial reasoning",
+      "Applied AI making strides in medical coding and process mining",
+      "Tension between scale and efficiency dominating today's landscape"
+    ],
+    "ai-hf": [
+      "Qwen/Qwen4-35B-A3B leads trending with 6,652 likes and 133K downloads",
+      "unsloth GGUF quantization dramatically increases model accessibility",
+      "Lightricks/LTX-2.5 stands out with 14,660 likes for image-to-video",
+      "Specialized 'abliterated' and uncensored variants gaining massive downloads",
+      "Healthy diversification across text, biology, and efficient MoE models",
+      "Community appetite strong for new MoE architecture and boundary-pushing variants"
+    ],
+    "ai-community": [
+      "Developers shifting from AI experimentation to production stability",
+      "War stories shared about debugging unreplayable agent runs",
+      "Distinct move toward operational concerns: testing, security, cost-control",
+      "Article questions how much of daily code AI actually writes in 2026",
+      "Productivity trap: AI code generation vs. subsequent debugging overhead",
+      "Tool introduced to analyze test quality for AI-generated codebases"
+    ],
+    "fin-macro": [
+      "Federal Reserve pauses balance sheet runoff, keeps Fed Funds rate at 3.89%",
+      "10Y Treasury yield at 5.01% signaling persistent term premium",
+      "CPI decelerated to 4.1% but Core PCE remains sticky at 3.3%",
+      "Oil prices WTI at $86.72 testing psychological $100 barrier",
+      "Risk assets must compete with attractive real yields in higher for longer environment",
+      "Equity upside likely capped unless earnings growth accelerates"
+    ],
+    "fin-vnmacro": [
+      "VN-Index declined 0.90% to 1,642.96 with moderate turnover",
+      "Foreign net flow direction not explicitly provided but USD/VND stable",
+      "SBV FX reserves at $85.58B providing buffer against volatility",
+      "Gold at $3,808.2/oz and HRC at $1,417.0/t with mixed commodity cues",
+      "Currency steady but equity sentiment softening warranting monitoring",
+      "Close monitoring of foreign participation in subsequent sessions recommended"
+    ]
+  }
+}

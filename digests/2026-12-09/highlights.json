@@ -1,0 +1,71 @@
+{
+  "en": {
+    "ai-cli": [
+      "OpenAI Codex v0.177.0-alpha released with Rust 0.175.0 stable",
+      "Claude Code v2.1.340 released with 10 issues resolved",
+      "Qwen Code v0.29.7 stable with 20 PRs merged in 24h",
+      "Gemini CLI v0.73.0-nightly featuring model capacity fixes",
+      "GitHub Copilot CLI v1.0.124-3 with 10 PRs addressed",
+      "Pi stable release with no new versions since last update"
+    ],
+    "ai-agents": [
+      "OpenClaw merged 259 PRs in last 24 hours, indicating healthy pipeline",
+      "PR #216838 fixes Discord voice turn execution for command results",
+      "Project in feature-completion and stabilization phase ahead of major release",
+      "166 open issues and 500 open PRs reflect sustained contributor engagement",
+      "Recent release v2026.12.6 published with standard version bump",
+      "Merge activity shows significant operational traffic and contributor engagement"
+    ],
+    "ai-trending": [
+      "magnitude inference engine led trending with +1,580 stars since yesterday",
+      "hindsight (memory layer) and ruflo (agent harness) are first-time entrants",
+      "AI Topic Search highlights surge in knowledge infrastructure tools",
+      "Qwen4-35B-A3B family dominates Hugging Face trending models",
+      "Amazon-FMR/Ergo model debut signals expanding enterprise adoption",
+      "Lightricks/LTX-2.5 continues reign as top multimodal model"
+    ],
+    "ai-web": [
+      "Anthropic published research on AI-assisted astronomy from public telescope data",
+      "OpenAI announced enterprise partnership expansion and Deployment Gap framework",
+      "Anthropic's work signals investment in beneficial deployment use cases",
+      "OpenAI focuses on operational challenges of prototype to production",
+      "Anthropic paper documents dwarf planet candidate discovery in archival data",
+      "Strategic split: Anthropic leads research, OpenAI builds enterprise infrastructure"
+    ],
+    "ai-hn": [
+      "Nano Banana 3 release signals continued progress in efficient on-device AI",
+      "Hymath open-source model tailored for mathematical reasoning by Tencent",
+      "State of AI 2026 comprehensive annual index comparing AI models dominates discussion"
+    ],
+    "ai-arxiv": [
+      "DoZero presents 1.5M, 7.5M, 37.5M parameter Portuguese embedding models trained from scratch",
+      "Knowing or Deferring? analyzes subject-level sycophancy in LLMs",
+      "Large focus on agentic systems, tool use, and multi-agent collaboration in recent submissions"
+    ],
+    "ai-hf": [
+      "Qwen/Qwen4-35B-A3B flagship MoE release leads with 7.2k+ likes and 155k downloads",
+      "unsloth/Qwen4-35B-A3B-GGUF most-downloaded with 17M+ downloads for local inference",
+      "orcarouter/Qwen4-35B-A3B-abliterated-GGUF trends due to community interest in uncensored LLMs"
+    ],
+    "ai-community": [
+      "Developers frustrated by agents failing basic tasks, sparking guardrails discussions",
+      "Strong push toward structured tool use (MCP, Agents.md) in production environments",
+      "Article examines what developers never let AI touch in codebases"
+    ],
+    "fin-macro": [
+      "Federal Reserve maintains steady policy stance at 3.89% while balance sheet expands to $6.74T",
+      "Core PCE at 3.3% YoY and CPI at 4.1% remain above target, signaling persistent inflation",
+      "10Y-2Y spread narrowed to 0.18% indicating bullish sentiment despite credit spread widening"
+    ],
+    "fin-vnmacro": [
+      "VN-Index rebounded +1.80% to 1,671.98, extending 5-day gain after 20-day decline",
+      "FDI-linked sectors and weaker dong backdrop underpin active turnover on HOSE and HNX",
+      "USD/VND sell at 26,140 with YTD -0.95% depreciation suggesting foreign participation"
+    ],
+    "fin-vnrates": [
+      "State Bank of Vietnam maintains neutral policy with refinancing rate at 4.50%",
+      "Positive VND-USD overnight spread of +0.19pp limits SBV room to ease policy given USD carry trade attraction",
+      "Interbank rate of 4.08% sits within policy corridor, system currently balanced"
+    ]
+  }
+}

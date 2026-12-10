@@ -1,0 +1,84 @@
+{
+  "en": {
+    "ai-cli": [
+      "GitHub Copilot CLI v1.0.125-1 & v1.0.125-0 released",
+      "OpenAI Codex Alpha iterations v0.177.0 series active",
+      "Claude Code v2.1.341 released with stability regressions noted",
+      "Gemini CLI nightly v0.75.0-nightly.20261210 shipped",
+      "OpenCode v2.5.1 & cli-rs-v0.1.0-preview.5 released",
+      "Pi v1.9.0 released with Google AI Ultra support"
+    ],
+    "ai-agents": [
+      "OpenClaw 500 PRs merged in last 24 hours with 152 active issues",
+      "Two new releases: v2026.12.9-beta.2 and v2026.12.7 addressing stability",
+      "113 open P1/P0 issues flagged for core stability fixes",
+      "Project shows strong momentum with active maintainer engagement",
+      "Focus areas: doctor hangs, memory provenance, package updates",
+      "Merge rate indicates sustained maintainer activity despite high volume"
+    ],
+    "ai-trending": [
+      "magnitude gains +1,936 stars spreading models across GPU/RAM/SSD",
+      "hindsight surges +2,268 stars for persistent agent memory",
+      "hermes-agent and Agent-Reach continue gaining traction",
+      "Qwen4-35B-A3B dominates leaderboard with 7,741 weekly likes",
+      "LTX-2.5 achieves 15,000+ likes for image-to-video generation",
+      "Community focus shifts to inference optimization and local agent memory"
+    ],
+    "ai-web": [
+      "Anthropic publishes four working papers on AI economic trajectory",
+      "OpenAI update consists of two metadata-only entries on safety",
+      "Anthropic pivots toward rigorous economic modeling and policy analysis",
+      "OpenAI appears in preparatory phase for infrastructure or policy updates",
+      "Most significant signal: AI governance architecture emerging",
+      "OpenAI likely readying infrastructure or policy updates not yet public"
+    ],
+    "ai-hn": [
+      "HN community discusses AI executives and accountability",
+      "Flurry of model announcements including Claude artifacts store",
+      "Google's Nano Banana 3 demonstrates on-device efficiency",
+      "State of AI 2026 report shows 10x cost per token decrease",
+      "Environmental footprint remains persistent community worry",
+      "Technical discussions on local LLM development and math algorithms continue"
+    ],
+    "ai-arxiv": [
+      "Research focuses on optimization and quantization (FP4, Mixed-Depth Serving)",
+      "Strong push toward neurosymbolic and trustworthy AI",
+      "Real2Sim and World Models blur simulation-reality boundary",
+      "Contrastive distillation framework prioritizes reliable worse teachers",
+      "Framework trains LLMs to navigate open-ended research problems",
+      "SwitchXL-Think presents cold-start recipe for switchable reasoning languages"
+    ],
+    "ai-hf": [
+      "Qwen4-35B-A3B base model secures 7,741 weekly likes",
+      "unsloth Qwen4-35B-A3B-GGUF reaches 22M+ downloads",
+      "Lightricks LTX-2.5 achieves 15,000+ likes for image-to-video",
+      "Google MedGemma and CohereLabs show medical/ASR diversification",
+      "Quantization sector active with multiple Qwen4 variants in top 30",
+      "Community demand strong for locally runnable efficient models"
+    ],
+    "ai-community": [
+      "Developers move beyond 'vibe coding' to agent permission questions",
+      "Strong focus on operational reliability and practical patterns",
+      "Infrastructure optimization from hybrid search to model licensing",
+      "Attention to cost, security, and maintainability in AI integration",
+      "Not every decision needs the LLM: hybrid agent architecture proposed",
+      "NFC vs NFD trap causes 3x LLM token bill for identical strings"
+    ],
+    "fin-macro": [
+      "Fed Balance Sheet grows modestly to $6.74T with steady Fed Funds Rate at 3.89%",
+      "Yield curve mildly inverted at 0.14% (10Y-2Y) with headline CPI at 3.7% YoY",
+      "VIX volatility index at calm readings 21.83 with -1.43 change",
+      "High-yield credit spread stable at 3.60% with -0.03% change",
+      "WTI crude above $80 psych line at 84.21 $/bbl with +0.63 change",
+      "Brent crude above $100 pressure at 101.36 $/bbl with +6.17 change"
+    ],
+    "fin-vnmacro": [
+      "VN-Index closes flat at 1,672.03 snapping five-session advance",
+      "VN30 futures basis at -2.89 points indicating modest negative carry",
+      "USD/VND spot rate edges higher to 26,180 with Dong tracking firmer DXY",
+      "US 10Y yield at 5.01% creating mild external pressure",
+      "Equity outlook remains range-bound without clear directional catalyst",
+      "VanEck Vietnam ETF VNM at 16.18 $ with ongoing market activity"
+    ]
+  }
+}

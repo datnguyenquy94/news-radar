@@ -1,0 +1,92 @@
+{
+  "en": {
+    "ai-cli": [
+      "Claude Code and OpenAI Codex lead Western commercial tools focusing on UX resumption",
+      "Migration from auto-behavior to granular control via Model Context Protocol (MCP) connectors",
+      "Security prioritization with central platform priorities for credential hygiene",
+      "Open-source communities investing in localization and session persistence",
+      "Distinct bifurcation in platform maturity between Western and open-source tools",
+      "Token efficiency becoming a central design focus across the ecosystem"
+    ],
+    "ai-agents": [
+      "OpenClaw saw 500 PRs updated in 24 hours with 292 open and 208 merged/closed",
+      "Three new releases published, including v2026.12.9-beta.3 focusing on stability",
+      "Stable release v2026.12.8 included 150 commits from 115 pull requests",
+      "Long streaming replies and completed agent runs optimized to retain less memory",
+      "Application previews kept separate from Gateway in latest beta",
+      "Device setup code creation restricted to administrators only in new release"
+    ],
+    "ai-trending": [
+      "LangBot garnered +1,555 stars in a single day showing rapid multi-platform adoption",
+      "Hindsight AI's memory enhancement project +1,288 stars highlighting agent context focus",
+      "Firecrawl continues steady climb +786 stars as critical knowledge infrastructure",
+      "Weave-os/router notable entry in model routing for agentic systems",
+      "Qwen4 and MoE ecosystem expansion dominating Hugging Face leaderboard",
+      "Strong momentum around AI agent infrastructure and workflow automation"
+    ],
+    "ai-web": [
+      "Anthropic downgraded alignment risk from 'very low' to 'low' citing Model 7 capabilities",
+      "Four new research papers cover recursive self-improvement and coding agent productivity",
+      "OpenAI published two metadata-only entries on molecular structure reconstruction",
+      "Strategic divergence: Anthropic prioritizing risk calibration vs OpenAI scientific applications",
+      "Anthropic's risk report updates reflect substantial increased model capabilities",
+      "OpenAI's indexed output directed toward domain-specific scientific applications"
+    ],
+    "ai-hn": [
+      "Kimi K3.1 Pro closes gap with top-tier Claude on cybersecurity tasks",
+      "Gemini Transcribe 1 released as specialized speech-to-text for long-form dictation",
+      "Theta foundation model trained directly on neural network weights rather than text",
+      "Dario Amodei's TRACE Act push dominates political discourse",
+      "Community divided between regulatory capture concerns and technical breakthroughs",
+      "Tension between AI safety narratives and capabilities/benchmarks interest"
+    ],
+    "ai-arxiv": [
+      "On-Policy Self Distillation (OPSD) offers computationally cheaper route to reasoning",
+      "Benchmark landscape expanding to probe multimodal agentic search capabilities",
+      "Self-distillation methodologies shifting from resource-intensive RL toward self-teaching",
+      "Hierarchically Gated Spiking Networks focusing on interpretable architectures",
+      "PipeTempo efficient training methods highlighted in today's snapshot",
+      "Anytime-Valid LLM Evaluation focusing on robust evaluation frameworks"
+    ],
+    "ai-hf": [
+      "Qwen/Qwen4-35B-A3B leads leaderboard with over 8,300 likes",
+      "Unsloth-optimized Qwen4 quantization surpassing 24 million downloads",
+      "LTX-2.5 dominates image-to-video space with high weekly like count",
+      "Specialized medical models like MedGemma gaining biomedical traction",
+      "MoE (Mixture of Experts) architecture expansion continuing across models",
+      "Demand for quantized, locally runnable models surging significantly"
+    ],
+    "ai-community": [
+      "Agents with 47 tools consistently pick the wrong one highlighting tool overload issue",
+      "Anthropic's guidance confirms tool overload degrades reliability",
+      "Two teams independently building identical document-parsing workflows",
+      " communities moving beyond hype to tackle production maturity challenges",
+      "Leveraging smaller models with TFIDF/rule-based systems as pragmatic approach",
+      "Strict MCP standards and safeguards against agent hallucinations being implemented"
+    ],
+    "fin-macro": [
+      "Federal Reserve balance sheet flat at $6.74T with Fed Funds Rate at 3.89%",
+      "Core PCE at 3.3% YoY and CPI at 3.7% YoY well above 2.0% target",
+      "VIX spike to 26.23 and high-yield spread widening to 3.76% signal rising risk",
+      "Unemployment steady at 4.0% but initial jobless claims ticking up to 193,000",
+      "10Y Treasury Yield down to 4.92% from 5.01% indicating restrictive conditions",
+      "Combination of sticky inflation and increasing market volatility implying headwinds"
+    ],
+    "fin-vnmacro": [
+      "VN-Index declined 0.70% to 1,660.1 extending 20-day downtrend to -4.30%",
+      "US Dollar/VNRate edged higher to 26,250 up 1.59% month-on-month",
+      "Brent crude fell sharply to $82.92 weighing on energy-related counterperformance",
+      "Combination of firming dollar and softening equity breadth implies near-term caution",
+      "Foreign selling pressure amid strengthening USD impacting equity flows",
+      "US Dollar Index at 105.30 adding pressure on VND"
+    ],
+    "fin-vnrates": [
+      "State Bank of Vietnam maintains neutral policy stance with refinancing rate at 4.50%",
+      "Interbank overnight rate of 4.52% sits marginally above corridor ceiling",
+      "Narrow policy-reality gap of +0.02pp leaves limited room to ease without risk",
+      "9-month tenor at 7.95% with 0.00pp change showing stable long-term rates",
+      "3-month tenor at 8.00% with +0.15pp indicating quarter-end steepening",
+      "6-month tenor at 8.51% with +0.11pp showing high carry conditions"
+    ]
+  }
+}

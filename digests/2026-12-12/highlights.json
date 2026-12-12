@@ -1,0 +1,60 @@
+{
+  "en": {
+    "ai-cli": [
+      "OpenAI Codex v0.177.3 released with 10 PRs addressed today",
+      "GitHub Copilot CLI v1.0.126-2 patch released with hot-fix updates",
+      "Claude Code v2.1.346 released addressing 10 open issues",
+      "Qwen Code and Gemini CLI both released with 10 PR progress updates",
+      "Pi model integration focus with cross-platform stability improvements",
+      "OpenCode cli-rs v0.1.0-preview.6 preview released with key PR progress"
+    ],
+    "ai-agents": [
+      "OpenClaw merged 335 PRs and addressed 161 issues in last 24 hours",
+      "New prerelease v2026.12.12-beta.1 introduces Notion scribe capability",
+      "Stable v2026.12.10 release adds GPT-6.3 Astra integration",
+      "OpenClaw team consolidating features from 2026.11 series",
+      "Telegram, Slack, and WebChat core runtimes receiving stability fixes",
+      "Google AI Ultra subscribers granted GPT-6.3 Astra access in prerelease"
+    ],
+    "ai-trending": [
+      "ARTEX autonomous penetration testing system (+1,501 stars) bursts onto trending scene",
+      "DietrichGebert/ponytail tops trending with +1,103 stars today",
+      "LangBot application (+926 stars) integrates AI into Slack/Discord/WhatsApp",
+      "Graphify-Labs/graphify (+764 stars) highlights knowledge-graph RAG trend",
+      "AI agents becoming more autonomous and security-aware in workflows",
+      "Model efficiency and codebase intelligence gaining community momentum"
+    ],
+    "ai-web": [
+      "Anthropic launches Model Hardware Standard research preview for physical AI",
+      "OpenAI update contains only metadata with no article text",
+      "MHS enables AI agents to operate physical instruments like robotic arms",
+      "Strategic divergence: Anthropic leads hardware integration narrative",
+      "OpenAI appears preparing separate larger announcement channel",
+      "Field momentarily open for Anthropic to define hardware-integration standard"
+    ],
+    "ai-hn": [
+      "GPT-6.3 Astra release sparks massive community engagement and benchmark comparisons",
+      "Search smuggling investigation highlights AI research reliability concerns",
+      "Community analysis confirms GPT-6.3 Astra at ~4x lower cost per task",
+      "Tension between enthusiasm for new capabilities and corporate skepticism",
+      "Regulatory threats to open-source models dominate discussion",
+      "AI smuggling and model opacity concerns dominate Hacker News discourse"
+    ],
+    "ai-arxiv": [
+      "On-policy self-distillation reveals critical reasoning collapse phenomena in models",
+      "FM-Pochi-32B achieves emergent math reasoning with fully open weights",
+      "Agentic systems shifting research toward structural innovation and domain engineering",
+      "Multimodal breakthroughs bridging vision, language, and physical interactions",
+      "Large models becoming more efficient through novel training paradigms",
+      "Boundary between foundation models and applied tools blurring significantly"
+    ],
+    "ai-hf": [
+      "Qwen4-35B-A3B family dominates trending with MoE architecture and 8,767 likes",
+      "Lightricks LTX-2.5 sets new records for video generation likes",
+      "MedGemma and GGUF-quantized Qwen variants show deployment-optimized shift",
+      "Specialized medicine models gaining traction in trending landscape",
+      "Efficient inference and quantization variants leading downloads",
+      "Community fine-tuned versions gaining Strata framework compatibility"
+    ]
+  }
+}

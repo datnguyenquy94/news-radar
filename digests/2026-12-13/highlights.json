@@ -1,0 +1,52 @@
+{
+  "en": {
+    "ai-cli": [
+      "GitHub Copilot CLI reaches v1.0.126-3 with 10 merged PRs stabilizing the tool",
+      "OpenAI Codex leads with 10 merged PRs across stable and alpha releases",
+      "Claude Code shows 0 PRs merged despite 10 new issues indicating stalled development",
+      "Gemini CLI posts 10 merged PRs with 1 nightly release driving rapid iteration",
+      "OpenCode maintains activity with 10 merged PRs and 10 open issues in last 24h",
+      "Qwen Code and DeepSeek TUI round out the 10-tool ecosystem comparison"
+    ],
+    "ai-agents": [
+      "OpenClaw processes 500 PRs and 23 new issues in a single day showing intense activity",
+      "v2026.12.12-beta.2 released with GPT-6.3 Astra integration and persistent reasoning",
+      "Project merged 360 PRs and closed 3 issues in the last 24 hours indicating strong momentum",
+      "Stabilization phase underway with focus on resolving regression bugs from recent beta",
+      "IronClaw and LobsterAI featured in the 12-project OpenClaw ecosystem",
+      "OpenClaw health appears stable but intense with reactive bug-fixing pace"
+    ],
+    "ai-trending": [
+      "AlexsJones/llmfit leads AI Infrastructure with hundreds of models and providers accessible via one command",
+      "firecrawl/firecrawl makes agents smarter by connecting them to the web and Alexandria library",
+      "DietrichGebert/ponytail makes AI agents think like the laziest senior dev with LLM coding assistance",
+      "NousResearch/hermes-agent grows with you as an active agent framework for evolving capabilities",
+      "jingyaogong/minimind enables training a 64M LLM from scratch in just 2 hours",
+      "KeygraphHQ/shannon acts as an AI pentester analyzing code and executing real exploits"
+    ],
+    "ai-hn": [
+      "OpenAI's GPT-6.3 Astra released with 4x cost efficiency despite ranking just behind Claude Fable 5.2",
+      "OpenAI claims a proof of Schanuel's conjecture in number theory marking AI-math intersection",
+      "Algebraic independence of odd zeta values preprint contributes to AI system narrative",
+      "Hacker News community gripped by frontier model release anxiety and mathematical breakthroughs",
+      "GPT-6.3 Astra sparks intense comparison with Anthropic's Claude Fable 5.2 on capability rankings",
+      "TRACE Act debate dominates industry sentiment alongside model excitement"
+    ],
+    "ai-hf": [
+      "Qwen4-35B-A3B family leads trending with Qwen4-35B-A3B securing 9,072 weekly likes",
+      "unsloth/Qwen4-35B-A3B-GGUF achieves 28.5M downloads with GGUF quantization efficiency",
+      "Amazon-FMR/Ergo balances conversational abilities with safetensors format for enterprise use",
+      "Lightricks' LTX-2.5 amasses 15,000 likes in first week for image-to-video generation",
+      "Ideogram's 4.6-dev series pushes diffusion boundaries with new multimodal capabilities",
+      "CohereLabs' transcribe models attract substantial community engagement for accessibility"
+    ],
+    "ai-community": [
+      "AI discourse centers on tension between autonomous agents and developer trust in production use",
+      "Strong focus on vibecoding and build-in-public trends with LLM experimentations for specific tasks",
+      "Reliability and guardrails remain key concerns for developers deploying AI agents commercially",
+      "Communities digging into mathematical efficiencies of AI and cryptographic bootstrap verification",
+      "Arabic contract parsing and build trackers emerge as practical LLM task examples",
+      "The Determinism Report argues three model runs are insufficient for production safety"
+    ]
+  }
+}

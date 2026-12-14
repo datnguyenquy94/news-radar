@@ -1,0 +1,52 @@
+{
+  "en": {
+    "ai-cli": [
+      "OpenAI Codex maintains 10 new issues and 10 new PRs in 24h, signaling active development.",
+      "Gemini CLI v0.75.0-nightly released with recent updates.",
+      "GitHub Copilot CLI shows 0 new issues and 0 new PRs.",
+      "Qwen Code focuses on modularity and niche provider support.",
+      "Claude Code and Codewhale prioritize agentic autonomy features.",
+      "Cross-platform compatibility and session persistence bugs are the dominant resolution theme."
+    ],
+    "ai-agents": [
+      "OpenClaw projects show extremely high daily activity: 207 issues and 500 PRs updated.",
+      "Three new releases pushed today: v2026.12.12-beta.3, v2026.12.11, and v2026.11.33.",
+      "Persistent reasoning stability is a key focus in latest beta release.",
+      "Merge rate is robust with 233 PRs merged/closed despite 267 open.",
+      "Newcomer contributions steady with 5 PRs merged today alone.",
+      "Project health appears strong given the volume of contributions."
+    ],
+    "ai-trending": [
+      "NousResearch/hermes-agent and affaan-m/ECC showcase agentic workflows and infrastructure optimization.",
+      "Graphify-Labs/graphify and VectifyAI/PageIndex highlight knowledge graph and vectorless RAG solutions.",
+      "openai/openai-cookbook and openai/skills indicate focus on practical API integration.",
+      "Community focus on building robust, multi-model agent harnesses.",
+      "Shift toward reducing reliance on traditional vector stores.",
+      "Sustained momentum in practical tool usage patterns following OpenAI updates."
+    ],
+    "ai-hn": [
+      "AI agent successfully cracked HDMI's HDCP 2.x encryption using consumer monitor models.",
+      "DeepSeek-v4.1-Flash-1214 weights released on Hugging Face, pushing efficient architecture boundaries.",
+      "Hacker News discourse divides between excitement for new models and concerns over AI economic impact.",
+      "High-engagement threads cover AI security vulnerabilities and diminishing adoption returns.",
+      "Technical discussions range from OpenAI's GPT-6.3 Astra benchmark to DeepSeek Flash weights.",
+      "Growing skepticism replaces early hype as AI deployment matures."
+    ],
+    "ai-hf": [
+      "Qwen4-35B-A3B family dominates trending models with multiple GGUF quantization variants.",
+      "Lightricks' LTX-2.5 leads all models with 15,534 weekly likes for real-time video generation.",
+      "Specialized models like ideogram-ai's Ideogram-4.6-dev and Amazon-FMR's Ergo show diversification.",
+      "CohereLabs transcription models see steady adoption in the audio domain.",
+      "Base model Qwen4-35B-A3B achieves 9,412 weekly likes and 290K downloads.",
+      "Multiple GGUF variants capture significant attention alongside the base Qwen4 model."
+    ],
+    "ai-community": [
+      "Dominant theme is the gap between AI agent evaluations and real-world performance.",
+      "Developers actively testing, mutating, and tracing agent behavior to uncover failure modes.",
+      "Significant discussion around MCP (Model Context Protocol) guardrails and tool permissions.",
+      "Operational challenges of scaling parallel agents without security review bottlenecks.",
+      "LiveReview tool built using Blender, Claude, and four laptops powered by a 'farm of strangers'.",
+      "AI log summarization argued to require a new data pipeline, not just an observability feature."
+    ]
+  }
+}

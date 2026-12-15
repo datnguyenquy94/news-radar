@@ -1,0 +1,92 @@
+{
+  "en": {
+    "ai-cli": [
+      "Claude Code v2.1.347 released with stability fixes and regression bug patches",
+      "OpenAI Codex Alpha builds v0.179 series shows active development with 10 closed PRs today",
+      "Gemini CLI v0.75.0-nightly available with latest updates and previews",
+      "OpenCode v2.2.6 stable release with no new version planned, focusing on DX refinements",
+      "Qwen Code v0.30.2 released with improvements to code generation capabilities",
+      "Pi no new version released, emphasizing TUI-based reliability and security hardening"
+    ],
+    "ai-agents": [
+      "OpenClaw merged 208 PRs and closed 36 issues in the last 24 hours, indicating extremely high velocity",
+      "Two new releases tagged today: v2026.12.15-beta.1 and v2026.12.12 stable release",
+      "v2026.12.15-beta.1 adds iPhone 'Side Chat' feature and mid-flow agent correction capabilities",
+      "OpenClaw project maintains 105 issues and 500 pull requests with robust contribution pipeline",
+      "High volume of activity with 36 closed issues and 208 merged PRs suggests maintainers keeping pace",
+      "Frequent incremental updates signal active development cycle with rapid feature delivery"
+    ],
+    "ai-trending": [
+      "BitterSecurity/Decepticon autonomous hacking agent gains +1,689 stars today, signaling red-team AI interest",
+      "NousResearch/hermes-agent shows compounding growth with +850 stars since 2026-12-14",
+      "browser-use achieves 90.5% bot wall penetration on stealth browser infrastructure for AI agents",
+      "ollama remains a steady pillar for local model serving with strong community momentum",
+      "dsh-Go (DeepSeek Harness) and Agent-Reach indicate expanding multi-modal agent capabilities",
+      "BitterSecurity/Decepticon trending with +1,689 stars today as most notable project"
+    ],
+    "ai-web": [
+      "Anthropic released seven substantial articles on risk reassessment, security disruption, and economic indexing",
+      "OpenAI published five metadata-only index entries suggesting work in systems programming and enterprise forecasting",
+      "Anthropic updated Alignment and AI R&D Risk Assessments re-evaluating catastrophic risk with Model 7",
+      "Anthropic disclosed disruption of a deceptive Russian recruitment operation abusing Claude",
+      "Anthropic launched monthly Economic Index data releases for transparent labor market monitoring",
+      "OpenAI's five index entries cover Dynamic Weird Machine Programming, Enterprise AI in 2027, and related topics"
+    ],
+    "ai-hn": [
+      "OpenAI announced Skydive, a real-time video AI model capable of processing live camera feeds",
+      "OpenAI published a preprint claiming solution to Beal's Conjecture, a major unsolved number theory problem",
+      "Community divided between excitement over major product releases and concern over scaling limitations",
+      "Technical posts regarding Go SDK bloat and LLM memory management highlight developer frustrations",
+      "Strong focus on intersection of AI and mathematics with viral Beal's Conjecture claims",
+      "Broader societal impacts discussed including AI's role in education and policy"
+    ],
+    "ai-arxiv": [
+      "Private Adapters Can Forget Without Changing identifies critical failure mode in PEFT with shared parameter drift",
+      "Does PROF Fix What It Claims? Diagnoses process consistency filtering in RLVR with rigorous evaluation",
+      "Research focuses on world models and provenance tracing for more verifiable agent training",
+      "Works on safe humanoid control and efficient long-context serving with KV-cache compression",
+      "Notable focus on mathematical foundations of optimization and bandits alongside LLM code generation",
+      "Robotic manipulation and efficient deployment works alongside evolving LLM capabilities"
+    ],
+    "ai-hf": [
+      "Qwen4-35B-A3B family dominates trending spots, reflecting strong community momentum around new MoE release",
+      "DeepSeek-V4.1-Flash maintains high visibility with both base model and GGUF quantization",
+      "LTX-2.5 leads image-to-video models by significant margin in generative space",
+      "Ideogram variants showcase active development in text-to-image with high community engagement",
+      "Uncensored and quantized variants indicate mature ecosystem focused on accessibility",
+      "Qwen4-35B-A3B achieves 331,870 downloads as week's most liked model"
+    ],
+    "ai-community": [
+      "Article on AI fixing tests by skipping root cause sparks discussion on AI reliability for beginners",
+      "Tutorial on building AI software factory where multiple coding agents process ticket queues",
+      "Security post testing 40 prompt injection attacks on AWS AI SRE, reducing success from 12/40 to 0/40",
+      "Strong focus on agent reliability and security hardening across Dev.to and Lobste.rs",
+      "Trend toward self-hosting and cost optimization as developers scrutinize model running expenses",
+      "Community wrestling with trust and governance questions in critical areas like security and SQL"
+    ],
+    "fin-macro": [
+      "Fed Funds rate holds steady at 4.14% indicating disinflationary resilience in macro backdrop",
+      "10Y Treasury yield edges lower to 4.88% signaling easing financial conditions",
+      "Core PCE moderates to 3.3% YoY and CPI at 3.7% YoY, though still above Fed's 2.0% target",
+      "VIX Volatility Index at 24.61 indicating elevated fear in markets",
+      "FINRA Margin Debt down 6.1% to $1.36T showing retail deleveraging trend",
+      "Risk assets positioned in 'higher-for-longer' environment favoring tactical risk-taking"
+    ],
+    "fin-vnmacro": [
+      "VN-Index declines 0.20% to 1,659.18 extending five-day advance to +1.00% with negative 20-day momentum",
+      "Turnover data unavailable but absence of sharp volume collapse suggests continued buyer participation",
+      "USD/VND stable within SBV band with year-to-date depreciation of -0.57% providing capital retention floor",
+      "Vietnam ETF VNM at $15.94 showing modest performance amid market conditions",
+      "Gold firm at $3,734.2/oz with 1d +1.21% daily close indicating safe-haven demand",
+      "Brent Crude down 3.64% daily to $81.69 showing moderate commodity pressure"
+    ],
+    "fin-vnrates": [
+      "SBV maintains neutral policy stance with refinancing rate fixed at 4.50%",
+      "Overnight interbank rate 5.29% trading 79 basis points above refinancing ceiling indicating sufficient liquidity",
+      "1-week rate aligns exactly with overnight at 5.29% showing market balance",
+      "Liquidity-policy spread tension with overnight rate above refinancing rate constraining further easing",
+      "VND-USD carry spreads widening and seasonal quarter-end demand limiting SBV easing capacity",
+      "Market currently balanced with rates tracking policy framework effectively"
+    ]
+  }
+}

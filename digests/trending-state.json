@@ -208,6 +208,10 @@
       "stars": 15895,
       "lastReported": "2026-08-25"
     },
+    "aquasecurity/trivy": {
+      "stars": 40297,
+      "lastReported": "2026-12-16"
+    },
     "aramisfacchinetti/streaming-json-parser": {
       "stars": 13,
       "lastReported": "2026-09-25"
@@ -301,7 +305,7 @@
       "lastReported": "2026-12-07"
     },
     "BitterSecurity/Decepticon": {
-      "stars": 15549,
+      "stars": 17156,
       "lastReported": "2026-12-16"
     },
     "blader/humanizer": {
@@ -377,7 +381,7 @@
       "lastReported": "2026-12-04"
     },
     "ccch1mneyyy/dsh-Go": {
-      "stars": 56567,
+      "stars": 58111,
       "lastReported": "2026-12-16"
     },
     "checkstyle/checkstyle": {
@@ -493,7 +497,7 @@
       "lastReported": "2026-09-15"
     },
     "danieldaeschle/rusty-teams": {
-      "stars": 1700,
+      "stars": 2223,
       "lastReported": "2026-12-16"
     },
     "danny-avila/LibreChat": {
@@ -545,7 +549,7 @@
       "lastReported": "2026-09-11"
     },
     "DietrichGebert/ponytail": {
-      "stars": 213794,
+      "stars": 214332,
       "lastReported": "2026-12-16"
     },
     "DLS5-Omics/GEMGen": {
@@ -641,8 +645,8 @@
       "lastReported": "2026-10-29"
     },
     "f/prompts.chat": {
-      "stars": 179617,
-      "lastReported": "2026-12-09"
+      "stars": 180136,
+      "lastReported": "2026-12-16"
     },
     "FareedKhan-dev/kimi-k3-in-c": {
       "stars": 10480,
@@ -760,6 +764,10 @@
       "stars": 39569,
       "lastReported": "2026-10-28"
     },
+    "gofiber/fiber": {
+      "stars": 40458,
+      "lastReported": "2026-12-16"
+    },
     "google-deepmind/mujoco": {
       "stars": 16552,
       "lastReported": "2026-11-09"
@@ -817,7 +825,7 @@
       "lastReported": "2026-12-09"
     },
     "heygen-com/hyperframes": {
-      "stars": 106389,
+      "stars": 107771,
       "lastReported": "2026-12-16"
     },
     "higgsfield-ai/higgsfield": {
@@ -837,8 +845,8 @@
       "lastReported": "2026-12-04"
     },
     "HKUDS/DeepTutor": {
-      "stars": 67152,
-      "lastReported": "2026-12-13"
+      "stars": 67777,
+      "lastReported": "2026-12-16"
     },
     "HKUDS/LightRAG": {
       "stars": 40474,
@@ -873,7 +881,7 @@
       "lastReported": "2026-09-16"
     },
     "horizon-rust/horizon": {
-      "stars": 13800,
+      "stars": 14455,
       "lastReported": "2026-12-16"
     },
     "huggingface/transformers": {
@@ -937,8 +945,8 @@
       "lastReported": "2026-09-17"
     },
     "jamwithai/production-agentic-rag-course": {
-      "stars": 9434,
-      "lastReported": "2026-10-04"
+      "stars": 10683,
+      "lastReported": "2026-12-16"
     },
     "jbiaojerry/ebook-treasure-chest": {
       "stars": 22758,
@@ -1209,7 +1217,7 @@
       "lastReported": "2026-11-15"
     },
     "mattpocock/skills": {
-      "stars": 348072,
+      "stars": 348957,
       "lastReported": "2026-12-16"
     },
     "max-sixty/worktrunk": {
@@ -1585,7 +1593,7 @@
       "lastReported": "2026-12-04"
     },
     "Panniantong/Agent-Reach": {
-      "stars": 120597,
+      "stars": 121118,
       "lastReported": "2026-12-16"
     },
     "paperclipai/paperclip": {
@@ -1593,8 +1601,8 @@
       "lastReported": "2026-11-14"
     },
     "paperless-ngx/paperless-ngx": {
-      "stars": 48366,
-      "lastReported": "2026-11-20"
+      "stars": 49362,
+      "lastReported": "2026-12-16"
     },
     "paradedb/paradedb": {
       "stars": 9374,
@@ -1840,6 +1848,10 @@
       "stars": 11157,
       "lastReported": "2026-11-12"
     },
+    "shanraisshan/claude-code-best-practice": {
+      "stars": 70654,
+      "lastReported": "2026-12-16"
+    },
     "shareAI-lab/learn-claude-code": {
       "stars": 80414,
       "lastReported": "2026-11-15"
@@ -1853,8 +1865,8 @@
       "lastReported": "2026-12-13"
     },
     "Shubhamsaboo/awesome-llm-apps": {
-      "stars": 147713,
-      "lastReported": "2026-12-12"
+      "stars": 148237,
+      "lastReported": "2026-12-16"
     },
     "shy3130/tick-stock-panel": {
       "stars": 5170,
@@ -2192,6 +2204,10 @@
       "stars": 94504,
       "lastReported": "2026-10-21"
     },
+    "vllm-project/vllm-ascend": {
+      "stars": 3291,
+      "lastReported": "2026-12-16"
+    },
     "volcengine/OpenViking": {
       "stars": 43252,
       "lastReported": "2026-12-06"
@@ -2283,6 +2299,10 @@
     "yynxxxxx/Codex-X": {
       "stars": 3450,
       "lastReported": "2026-09-20"
+    },
+    "Zaneris/passenger": {
+      "stars": 1658,
+      "lastReported": "2026-12-16"
     },
     "zchoi/Awesome-Embodied-Robotics-and-Agent": {
       "stars": 1875,

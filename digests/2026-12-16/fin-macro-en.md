@@ -1,59 +1,63 @@
 # Macro Market Dashboard 2026-12-16
 
-> Sources: [FRED](https://fred.stlouisfed.org/) + [FINRA](https://www.finra.org/investors/learn-to-invest/advanced-investing/margin-statistics) | 16 indicators | Generated: 2026-12-15 19:17 UTC
+> Sources: [FRED](https://fred.stlouisfed.org/) + [FINRA](https://www.finra.org/investors/learn-to-invest/advanced-investing/margin-statistics) | 16 indicators | Generated: 2026-12-16 11:36 UTC
 >
 > ⚠️ Informational only, not financial advice.
 
 ---
 
-### Macro Snapshot
-The macro backdrop remains one of **disinflationary resilience**. The Fed Funds rate sits at 4.14%, holding steady, while the 10Y Treasury yield has edged lower to 4.88%, signaling easing financial conditions. Inflation metrics show progress, with Core PCE moderating to 3.3% YoY and CPI at 3.7% YoY, though still above the Fed’s 2.0% target. With the balance sheet stable and credit spreads stable, risk assets are positioned in a "higher-for-longer" environment where tactical risk-taking is favored over aggressive positioning.
+### Macro Market Dashboard
 
-### Indicator Tables
+**1. Macro Snapshot**
+The Federal Reserve’s balance sheet remains flat at $6.74 trillion, while the Fed Funds rate holds steady at 4.14%, signaling a policy plateau after previous tightening cycles. However, the macro backdrop is mixed: headline CPI remains elevated at +3.7% YoY, though core indicators show some moderation, with Core PCE at +3.3% YoY and Core CPI at +2.9% YoY. Equity risk, as measured by the VIX, has ticked up to 24.61, reflecting persistent, though not panic-level, investor anxiety. This environment of "higher for longer" rates coupled with sticky inflation implies a headwind for risk assets, particularly those sensitive to borrowing costs, though the absence of immediate financial disruption suggests a cautious but resilient market stance.
 
-#### Central Bank & Liquidity
+**2. Indicator Tables**
+
+**Central Bank & Liquidity**
 | Indicator | Latest | Prior | Change | Reading |
 | :--- | ---: | ---: | ---: | :--- |
-| Fed Funds Rate (DFF) | 4.14 % | 4.14 % | 0.00 % | 4.14% |
-| Fed Balance Sheet (WALCL) | 6.74 $T | 6.74 $T | 0.00 $T | Stable |
-| VIX Volatility Index (VIXCLS) | 24.61 | 23.25 | 1.36 | Elevated Fear |
-| FINRA Margin Debt (retail leverage) | $1,360.7B | $1,448.4B | -6.1% | Deleveraging |
+| Fed Funds Rate (DFF) | 4.14 % | 4.14 % | 0.00 % | 4.14%: above 4.0%, restrictive |
+| Fed Balance Sheet (WALCL) | 6.74 $T | 6.74 $T | 0.00 $T | $6.74T: balance sheet plateau |
+| VIX Volatility Index (VIXCLS) | 24.61 | 23.25 | 1.36 | 24.61: elevated, caution |
+| FINRA Margin Debt | data unavailable | data unavailable | data unavailable | deleveraging |
 
-#### Yields & Credit
+**Yields & Credit**
 | Indicator | Latest | Prior | Change | Reading |
 | :--- | ---: | ---: | ---: | :--- |
-| 10Y Treasury Yield (DGS10) | 4.88 % | 4.93 % | -0.05 % | 4.88% |
-| 10Y-2Y Spread (T10Y2Y) | 0.14 % | 0.14 % | 0.00 % | Neutral |
-| High-Yield Credit Spread (OAS) | 3.85 % | 3.80 % | 0.05 % | Stable |
-| WTI Crude Oil (DCOILWTICO) | 84.21 $/bbl | 83.58 $/bbl | 0.63 $/bbl | Above $80 |
-| Brent Crude Oil (DCOILBRENTEU) | 101.36 $/bbl | 95.19 $/bbl | 6.17 $/bbl | >$100 Pressures Inflation |
+| 10Y Treasury Yield (DGS10) | 4.86 % | 4.88 % | -0.02 % | 4.86%: above 4.5%, highly restrictive |
+| 10Y-2Y Spread (T10Y2Y) | 0.17 % | 0.14 % | 0.03 % | 0.17%: positive, no inversion |
+| High-Yield Credit Spread (OAS) | 3.85 % | 3.80 % | 0.05 % | 3.85%: elevated but stable |
+| WTI Crude Oil (DCOILWTICO) | 84.21 $/bbl | 83.58 $/bbl | 0.63 $/bbl | $84.21: above $80 psychological line |
+| Brent Crude Oil (DCOILBRENTEU) | 101.36 $/bbl | 95.19 $/bbl | 6.17 $/bbl | $101.36: above $100, inflation pressure |
 
-#### Economy & Inflation
+**Economy & Inflation**
 | Indicator | Latest | Prior | Change | Reading |
 | :--- | ---: | ---: | ---: | :--- |
-| Unemployment Rate (UNRATE) | 4.0 % | 4.1 % | -0.1 % | Full Employment |
-| Initial Jobless Claims (ICSA) | 193,000 | 181,000 | 12,000 | Normal |
-| Nonfarm Payrolls (MoM chg) (PAYEMS) | -6 K | +144 K | -150 K | Weak |
-| CPI (CPIAUCSL) | +3.7 % YoY | N/A | N/A | Above Target |
-| Core CPI (CPILFESL) | +2.9 % YoY | N/A | N/A | Above Target |
-| Core PCE (PCEPILFE) | +3.3 % YoY | +3.1 % YoY | +0.2 % YoY | Above Target |
-| PPI (Final Demand) (PPIFIS) | +5.7 % YoY | +6.3 % YoY | -0.6 % YoY | Above Target |
-| UMich Consumer Sentiment (UMCSENT) | 48.0 | 48.1 | -0.1 | Weak |
+| Unemployment Rate (UNRATE) | 4.0 % | 4.1 % | -0.1 % | 4.0%: full employment |
+| Initial Jobless Claims (ICSA) | 193,000 | 181,000 | 12,000 | 193k: normal range |
+| Nonfarm Payrolls (MoM chg) (PAYEMS) | -6 K | +144 K | -150 K | -6K: weak growth |
+| CPI (CPIAUCSL) | +3.7 % YoY | N/A | N/A | 3.7%: above 2.0% target |
+| Core CPI (CPILFESL) | +2.9 % YoY | N/A | N/A | 2.9%: above 2.0% target |
+| Core PCE (PCEPILFE) | +3.3 % YoY | +3.1 % YoY | +0.2 % YoY | 3.3%: above 2.0% target |
+| PPI (Final Demand) (PPIFIS) | +5.7 % YoY | +6.3 % YoY | -0.6 % YoY | 5.7%: above 2.0% target |
+| UMich Consumer Sentiment (UMCSENT) | 48.0 | 48.1 | -0.1 | 48.0: weak sentiment |
 
-### Regime Read
-The current regime is best characterized as **"disinflationary resilience with contained risk."** Liquidity is stable, with the Fed's balance sheet flat and margin debt exhibiting a month-over-month decline, suggesting retail leverage is clearing speculative froth. On rates, the 10Y yield has dipped below 5%, while the yield curve remains slightly positive, removing immediate inversion risks. However, inflation remains sticky; Core PCE and CPI are still running roughly 100–200 basis points above the Fed’s target, and the spike in Brent crude above $100 poses an upside risk to service-side prices. Labor data is mixed, with unemployment at 4.0% (indicative of full employment) but payrolls contracting marginally. This mix supports a "higher-for-longer" narrative: the Fed is likely to maintain a cautious stance, dampening the impulse for aggressive rate cuts but not triggering a tightening cycle. Risk assets should expect modest, choppy returns, favoring quality and duration over cyclical leverage.
+**3. Regime Read**
+The current regime is best characterized as **late-cycle tightening**. With the Fed Funds rate anchored at 4.14% and the balance sheet inert, monetary policy is no longer actively tightening but has not yet pivoted to easing. This "higher for longer" stance is exacerbated by stubbornly high core inflation metrics (Core PCE +3.3%, Core CPI +2.9%), which keep real yields elevated. Credit conditions are divergent: while the 10Y-2Y spread remains positively steep at 0.17%, signaling no immediate recession forecast, the spike in Brent crude above $100/barrel and elevated high-yield spreads (3.85%) introduce inflationary and default risks respectively. Equity markets are navigating this with modest volatility (VIX 24.61), but the combination of weakening payrolls (-6K) and jobless claims Normalizing at 193K suggests a labor market that is cooling but not breaking. Consequently, the environment favors quality over momentum, with a bias toward defensive positioning until there is clearer evidence of inflation convergence or a formal Fed pivot.
 
-### Playbook Checkpoint
-| Condition | Status |
-| :--- | :--- |
-| **Buy Signal 1: VIX > 30** | ❌ not met (VIX = 24.61) |
-| **Buy Signal 2: Fed not on a hiking path** | ✅ met (Fed Funds unchanged at 4.14%) |
-| **Buy Signal 3: FINRA margin deleveraging** | ✅ met (MoM -6.1%) |
-| **Buy Signal 4: Clear high-growth thematic engine** | ❔ insufficient data |
-| **Buy Signal 5: Leaders beating on fundamentals** | ❔ insufficient data |
-| **Sell Signal 1: Fundamentals plateauing** | ❔ insufficient data |
-| **Sell Signal 2: Hawkish Fed pivot** | ❌ not met (No tightening signal; rate steady) |
-| **Sell Signal 3: Valuations far above historical bands** | ❔ insufficient data |
+**4. Playbook Checkpoint**
+
+**Buy Signal Conditions:**
+1.  VIX > 30: ❌ not met (Latest: 24.61)
+2.  Fed not on a hiking path: ✅ met (Latest 4.14 vs Prior 4.14, change 0.00; balance sheet flat)
+3.  FINRA margin deleveraging: ❔ insufficient data (Data unavailable this run)
+4.  A clear high-growth thematic engine: ❔ insufficient data (No company/thematic data provided)
+5.  Leaders still beating on fundamentals: ❔ insufficient data (No company data provided)
+
+**Sell Signal Conditions:**
+1.  Fundamentals plateauing: ✅ met (Nonfarm Payrolls shrank to -6K MoM, indicating a significant slowdown in growth momentum)
+2.  A hawkish Fed pivot: ❌ not met (Fed Funds unchanged; no indication of a new tightening cycle or aggressive tighten stance beyond "higher for longer")
+3.  Valuations far above historical bands: ❔ insufficient data (No price/valuation data provided in this dashboard)
 
 ---
 *This digest is auto-generated by [agents-radar](https://github.com/datnguyenquy94/news-radar).*

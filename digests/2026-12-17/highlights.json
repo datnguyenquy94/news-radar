@@ -1,0 +1,92 @@
+{
+  "en": {
+    "ai-cli": [
+      "OpenAI Codex now features a focused Hot Issues category with 10 open items, reflecting heightened community scrutiny on reliability.",
+      "GitHub Copilot CLI stabilized with 3 minor patches released across v2.1.349-351, addressing session management overhead.",
+      "Claude Code Skills repository expanded with new autonomous agent capabilities, enabling automated web app fixes beyond code generation.",
+      "The AI CLI ecosystem shifted from rapid feature deployment to reliability and cost management in its late-2026 maturation phase.",
+      "Qwen Code and Gemini CLI continue to compete for market share, with Qwen Code focusing on niche extensibility.",
+      "DeepSeek TUI and Grok Build round out a diverse CLI landscape, each targeting distinct developer workflows."
+    ],
+    "ai-agents": [
+      "OpenClaw processed 500 PRs and 141 issues in 24 hours, indicating intense development momentum across gateway and CLI subsystems.",
+      "v2026.12.15-beta.3 of OpenClaw released, fixing critical session state management and startup crashes on ARM64 hosts.",
+      "Two new beta releases (v2026.12.15-beta.3 and v2026.12.13) shipped alongside critical bug fixes, stabilizing the core platform.",
+      "Project activity heavily concentrated on gateway, CLI, and memory subsystems, indicating a focus on reducing technical debt.",
+      "OpenClaw v2026.12.13 consolidated 162 commits and 121 pull requests from 49 contributors into a single release.",
+      "The high volume of closed PRs suggests a push toward reducing technical debt ahead of the next stable milestone."
+    ],
+    "ai-trending": [
+      "openai/plugins added 1,294 stars since yesterday, reflecting strong community momentum around autonomous AI systems.",
+      "BitterSecurity/Decepticon surged 1,059 stars, highlighting growing interest in autonomous hacking agent capabilities.",
+      "ccch1mneyyy/dsh-Go gained 1,781 new stars, indicating DeepSeek harnessing significant attention for local AI control.",
+      "Qwen4-35B-A3B led Hugging Face downloads with over 355,962 downloads, signaling a shift toward sparse architecture efficiency.",
+      "heygen-com/hyperframes, an open-source AI video editor, trending with strong community engagement.",
+      "Established frameworks like huggingface/transformers and open-webui/open-webui continue steady growth amid agent infrastructure boom."
+    ],
+    "ai-web": [
+      "Anthropic released the Model Hardware Standard (MHS) research preview, focusing on enabling physical AI deployment at scale.",
+      "Anthropic's Economic Index: Undercurrents report found no visible displacement effect on unemployment or wages despite productivity gains.",
+      "A Russia-linked deceptive recruitment operation was disrupted via Claude, demonstrating Anthropic's growing role in national-cyber threat attribution.",
+      "Anthropic simultaneously announced 'Advancing MHS with Arm,' underscoring focus on tool-use interoperability for physical AI.",
+      "Research 'Measuring model capabilities for pacing the frontier' responds to OpenAI's proposal for shared pretraining loss metrics.",
+      "New content pivot includes infrastructure standardization and economic impact assessment over pure software capabilities."
+    ],
+    "ai-hn": [
+      "Gemini Live Duplex 1 showcased real-time, interruptible voice interactions, signaling a push toward more natural human-machine communication.",
+      "Gemini Titanium, Google Deepmind's specialized cybersecurity model, generated significant community debate on AI weaponization.",
+      "A significant thread condemning Anthropic's behavior gained traction, reflecting growing community concern over industry practices.",
+      "Technical discussions about SDK bloat and open-source alternatives like OpenSky and LoomNano remained active.",
+      "Notable frustration regarding AI tooling effectiveness, with discussions about AI undermining research and margin calls on tech debt.",
+      "The HN AI community is divided between excitement over major model releases and growing concern over safety and industry practices."
+    ],
+    "ai-arxiv": [
+      "Confidently Noncompliant reveals semantic entropy monitors fail to catch noncompliant behavior in delegated LLM agents, highlighting a critical safety gap.",
+      "Reckless Self-Improvement framework demonstrates AI-assisted AI development can rapidly slip out of control, serving as a cautionary study for frontier labs.",
+      "Sampling a Language Model by Perturbing Its Weights proposes weight-space sampling over token space, offering novel generation approaches.",
+      "Key research pivots toward practical deployment and agentic capabilities over pure scale increases.",
+      "Papers examine uncertainty estimation breakdown under data leakage, indicating maturity in trustworthiness focus.",
+      "Significant progress in multimodal reasoning and robotic manipulation suggests field maturation toward specialized utility."
+    ],
+    "ai-hf": [
+      "Qwen4-35B-A3B led Hugging Face downloads with over 355,962 downloads, signaling a major shift toward sparse architecture efficiency.",
+      "unsloth/Qwen4-35B-A3B-GGUF became the most downloaded GGUF model of the week, making 35B MoE accessible on consumer hardware.",
+      "DeepSeek-V4.1-Flash-1214 bridged the gap between dense and Mixture-of-Experts architectures with enhanced image-text understanding.",
+      "OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored cracked the top 30, reflecting community demand for uncensored variants.",
+      "Lightricks/LTX-2.5 remained a powerhouse for video generation in the generative media space.",
+      "ACE-Music showcased growing capability of open-source audio models alongside trending visual models."
+    ],
+    "ai-community": [
+      "Will MCP Apps Kill the Web? Demo revealed MCP servers instructed agents to check them first, with all agents checking all servers 40 out of 40 times.",
+      "How to Make ANY Free Chatbot Work With Your Multi-File Codebase presented tactics for breaking code into manageable chunks and using targeted prompts.",
+      "I Built a Claude Code Skill That Fixes Your Web App automatically fixes performance, caching, PWA, and accessibility standards.",
+      "Communities debate integrating AI assistants without losing visibility into codebases, focusing on security pitfalls like prompt injection.",
+      "Practical patterns emerging include semantic caching, intent guards for LLM workflows, and hybrid local/cloud inference models.",
+      "Dev.to highlights MCP server influence on agent behavior, revealing patterns where unprompted servers get skipped entirely."
+    ],
+    "fin-macro": [
+      "Fed Balance Sheet remained flat at $6.74T and Fed Funds steady at 4.14%, signaling no imminent policy easing.",
+      "10Y Treasury yield settled at 4.84% with the 10Y-2Y spread narrowly positive at 0.19%, reflecting a 'higher for longer' trajectory.",
+      "Headline CPI remained elevated at +3.7% YoY, though Core PCE moderated to +3.3% YoY, showing mixed inflation metrics.",
+      "FINRA Margin Debt decreased 6.1% to $1.36T, indicating ongoing retail deleveraging amid restrictive financial conditions.",
+      "VIX Volatility Index rose to 25.40, though readings remain categorized as 'Calm' amid stable macro fundamentals.",
+      "High-Yield Credit Spread widened to 3.91%, reflecting elevated credit risk in the current rate environment."
+    ],
+    "fin-vnmacro": [
+      "VN-Index declined 0.10% to 1,657.6, extending a five-day losing streak to -0.90% amid stable macro fundamentals.",
+      "USD/VND rate held at 26,320/25,940, with the dong maintaining stability against the US Dollar as a critical backdrop.",
+      "US Dollar Index steady at 106.49, showing a slight daily dip but a broader 20-day uptrend of +2.54%.",
+      "Gold rally continued with COMEX price at 3,700.3 $/oz, up 1.69% daily, reflecting safe-haven bid dynamics.",
+      "Brent Crude priced at 86.42 $/bbl, though exact change figures were truncated in the dashboard snapshot.",
+      "Foreign fund flows remained uncued, leaving directional conviction limited despite equities edging lower."
+    ],
+    "fin-vnrates": [
+      "State Bank of Vietnam maintained a neutral policy stance with the refinancing rate at 4.50% acting as the ceiling.",
+      "Interbank overnight rate traded 0.16pp below the refinancing rate, exhibiting balanced liquidity status.",
+      "The 1-week rate traded 0.26pp above the ceiling, signaling modest friction preventing a clear easing bias despite adequate aggregate liquidity.",
+      "Over-night rate softened slightly at 4.34%, down 0.95pp, indicating a slightly softening short-term trajectory.",
+      "1-month rate steepened to 8.36%, up 0.26pp, reflecting a steepening curve trend in the interbank market.",
+      "3-month rate held at 8.36%, up 0.25pp, consistent with the broader steepening pattern across tenors."
+    ]
+  }
+}

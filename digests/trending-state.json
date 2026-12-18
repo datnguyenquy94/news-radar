@@ -209,8 +209,8 @@
       "lastReported": "2026-08-25"
     },
     "aquasecurity/trivy": {
-      "stars": 40297,
-      "lastReported": "2026-12-16"
+      "stars": 40874,
+      "lastReported": "2026-12-18"
     },
     "aramisfacchinetti/streaming-json-parser": {
       "stars": 13,
@@ -305,8 +305,8 @@
       "lastReported": "2026-12-07"
     },
     "BitterSecurity/Decepticon": {
-      "stars": 18215,
-      "lastReported": "2026-12-17"
+      "stars": 19355,
+      "lastReported": "2026-12-18"
     },
     "blader/humanizer": {
       "stars": 44445,
@@ -373,16 +373,16 @@
       "lastReported": "2026-12-11"
     },
     "career-ops-hq/career-ops": {
-      "stars": 88728,
-      "lastReported": "2026-12-16"
+      "stars": 89233,
+      "lastReported": "2026-12-18"
     },
     "cathrynlavery/diagram-design": {
       "stars": 78580,
       "lastReported": "2026-12-04"
     },
     "ccch1mneyyy/dsh-Go": {
-      "stars": 59892,
-      "lastReported": "2026-12-17"
+      "stars": 61990,
+      "lastReported": "2026-12-18"
     },
     "checkstyle/checkstyle": {
       "stars": 9445,
@@ -451,6 +451,10 @@
     "Comfy-Org/ComfyUI": {
       "stars": 141643,
       "lastReported": "2026-10-22"
+    },
+    "commaai/openpilot": {
+      "stars": 65456,
+      "lastReported": "2026-12-18"
     },
     "ComposioHQ/awesome-claude-skills": {
       "stars": 76196,
@@ -549,8 +553,8 @@
       "lastReported": "2026-09-11"
     },
     "DietrichGebert/ponytail": {
-      "stars": 214874,
-      "lastReported": "2026-12-17"
+      "stars": 215543,
+      "lastReported": "2026-12-18"
     },
     "DLS5-Omics/GEMGen": {
       "stars": 11,
@@ -665,8 +669,8 @@
       "lastReported": "2026-10-01"
     },
     "firecrawl/firecrawl": {
-      "stars": 220690,
-      "lastReported": "2026-12-16"
+      "stars": 221478,
+      "lastReported": "2026-12-18"
     },
     "firecrawl/pdf-inspector": {
       "stars": 18586,
@@ -765,8 +769,8 @@
       "lastReported": "2026-10-28"
     },
     "gofiber/fiber": {
-      "stars": 40458,
-      "lastReported": "2026-12-16"
+      "stars": 41018,
+      "lastReported": "2026-12-18"
     },
     "google-deepmind/mujoco": {
       "stars": 16552,
@@ -775,6 +779,10 @@
     "google-gemini/gemini-cli": {
       "stars": 108149,
       "lastReported": "2026-10-25"
+    },
+    "google-gemini/gemini-skills": {
+      "stars": 6117,
+      "lastReported": "2026-12-18"
     },
     "google-labs-code/stitch-skills": {
       "stars": 15656,
@@ -857,8 +865,8 @@
       "lastReported": "2026-12-05"
     },
     "HKUDS/Vibe-Trading": {
-      "stars": 39653,
-      "lastReported": "2026-12-05"
+      "stars": 40202,
+      "lastReported": "2026-12-18"
     },
     "Hmbown/Codewhale": {
       "stars": 40906,
@@ -889,8 +897,8 @@
       "lastReported": "2026-12-17"
     },
     "hugohe3/ppt-master": {
-      "stars": 84867,
-      "lastReported": "2026-12-16"
+      "stars": 85370,
+      "lastReported": "2026-12-18"
     },
     "humanlayer/skills": {
       "stars": 2778,
@@ -981,8 +989,8 @@
       "lastReported": "2026-09-14"
     },
     "jingyaogong/minimind": {
-      "stars": 76760,
-      "lastReported": "2026-12-13"
+      "stars": 77362,
+      "lastReported": "2026-12-18"
     },
     "jo-inc/camofox-browser": {
       "stars": 10614,
@@ -1001,8 +1009,8 @@
       "lastReported": "2026-08-25"
     },
     "JuliusBrussee/caveman": {
-      "stars": 126681,
-      "lastReported": "2026-12-14"
+      "stars": 127325,
+      "lastReported": "2026-12-18"
     },
     "julyx10/lap": {
       "stars": 2916,
@@ -1217,8 +1225,8 @@
       "lastReported": "2026-11-15"
     },
     "mattpocock/skills": {
-      "stars": 349895,
-      "lastReported": "2026-12-17"
+      "stars": 351086,
+      "lastReported": "2026-12-18"
     },
     "max-sixty/worktrunk": {
       "stars": 11176,
@@ -1245,8 +1253,8 @@
       "lastReported": "2026-10-23"
     },
     "mem0ai/mem0": {
-      "stars": 70148,
-      "lastReported": "2026-12-07"
+      "stars": 70655,
+      "lastReported": "2026-12-18"
     },
     "MervinPraison/PraisonAI": {
       "stars": 9960,
@@ -1477,8 +1485,8 @@
       "lastReported": "2026-09-30"
     },
     "obra/superpowers": {
-      "stars": 338391,
-      "lastReported": "2026-12-16"
+      "stars": 339907,
+      "lastReported": "2026-12-18"
     },
     "oceanbase/oceanbase": {
       "stars": 10255,
@@ -1513,8 +1521,8 @@
       "lastReported": "2026-12-14"
     },
     "openai/plugins": {
-      "stars": 10363,
-      "lastReported": "2026-12-17"
+      "stars": 11455,
+      "lastReported": "2026-12-18"
     },
     "openai/skills": {
       "stars": 29675,
@@ -1593,8 +1601,8 @@
       "lastReported": "2026-12-04"
     },
     "Panniantong/Agent-Reach": {
-      "stars": 121118,
-      "lastReported": "2026-12-16"
+      "stars": 121764,
+      "lastReported": "2026-12-18"
     },
     "paperclipai/paperclip": {
       "stars": 113742,
@@ -1849,8 +1857,8 @@
       "lastReported": "2026-11-12"
     },
     "shanraisshan/claude-code-best-practice": {
-      "stars": 71567,
-      "lastReported": "2026-12-17"
+      "stars": 72735,
+      "lastReported": "2026-12-18"
     },
     "shareAI-lab/learn-claude-code": {
       "stars": 80414,
@@ -2301,8 +2309,8 @@
       "lastReported": "2026-09-20"
     },
     "Zaneris/passenger": {
-      "stars": 1658,
-      "lastReported": "2026-12-16"
+      "stars": 2196,
+      "lastReported": "2026-12-18"
     },
     "zchoi/Awesome-Embodied-Robotics-and-Agent": {
       "stars": 1875,

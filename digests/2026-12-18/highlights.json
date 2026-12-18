@@ -1,0 +1,84 @@
+{
+  "en": {
+    "ai-cli": [
+      "OpenCode addresses critical stability bugs and platform compatibility",
+      "Google Gemini CLI deep in native migration phase addressing stability bugs",
+      "Qwen Code and Pi focus on developer experience refinements and session management",
+      "Community vocal about safety classifier overreach and MCP server control needs",
+      "Tools shifting from 'magic' automation toward observable, configurable workflows",
+      "Major players focused on orchestration features and quota management"
+    ],
+    "ai-agents": [
+      "OpenClaw v2026.12.14 live with 177 commits from 44 contributors",
+      "211 PRs merged or closed in last 24 hours indicating intense development",
+      "Significant cleanup and refactoring across codebase for stability push",
+      "Critical runtime bugs affecting session state and update processes reported",
+      "Dependency audits removing exclusive agent-DB writer locks improving performance",
+      "Push toward stability and maintenance ahead of next release cycle"
+    ],
+    "ai-trending": [
+      "AI open-source landscape dominated by agentic frameworks and infrastructure",
+      "OpenAI plugins and autonomous agents lead GitHub trending list",
+      "New entrants dsh-Go and Decepticon signal push toward local, mobile-first AI",
+      "Tools bridging gap between LLMs and real-world actions through skill frameworks",
+      "Memory persistence and web navigation prioritized by developers",
+      "Overall momentum suggests focus on LLM-real world integration"
+    ],
+    "ai-web": [
+      "Anthropic publishes 'Progress on provable inference for large language models' introducing FlashProve",
+      "System provides cryptographic proofs of model identity and response integrity",
+      "Addresses fundamental trust challenges in AI proliferation",
+      "OpenAI publishes metadata-only entries PBC Impact Report 2026 and Download Enterprise Signals",
+      "Anthropic advancing technical frontier of provable AI",
+      "OpenAI focuses on enterprise documentation and compliance frameworks"
+    ],
+    "ai-hn": [
+      "Mistral 5 Nano and Flash models release sparks buzz over performance benchmarks",
+      "Community debates growing complexity and 'bloat' of AI SDKs",
+      "Economic implications of AI discussed with reports of AI attack tools targeting tech debt",
+      "Google FTC settlement regarding AI modes in schools generates discussion",
+      "Push to protect open-weight models vs corporate control tension",
+      "Anthropic internal practices criticized by community"
+    ],
+    "ai-arxiv": [
+      "Research focuses on architectural efficiency and verification breakthroughs",
+      "Hyperdimensional Computing for edge deployment breakthroughs emerging",
+      "New benchmarks for cryptanalysis and model compression frameworks introduced",
+      "Test-time training dynamics and memory management for long-horizon agents active",
+      "Domain-specific applications like traffic forecasting and medical diagnostics advancing",
+      "Significant activity in enabling robust manipulation in unstructured environments"
+    ],
+    "ai-hf": [
+      "Qwen4-35B-A3B family dominates trending leaderboard with massive download counts",
+      "DeepSeek-V4.1-Flash-1214 model maintains strong momentum with GGUF quantization variants",
+      "LTX-2.5 model leads multimodal generation space",
+      "Ideogram 4.6-dev continues ascent in image generation trends",
+      "Proliferation of quantized and uncensored variants reflects accessibility focus",
+      "Community prioritizes local inference optimization and model customization"
+    ],
+    "ai-community": [
+      "AI conversation centers on tension between agent autonomy and security",
+      "Tools like MCP servers and agent loops introducing new failure modes like silent retries",
+      "Strong interest in cost-efficient infrastructure with open-source models promising Claude-level performance",
+      "Developers debugging 'invisible' failure points from RAG document conflicts to guardrails",
+      "Community warning about unbounded agent permissions and permission leaks",
+      "Focus on balancing agent capability with systemic access control needs"
+    ],
+    "fin-macro": [
+      "US macro backdrop characterized by 'higher-for-longer' liquidity dynamics",
+      "Federal Reserve holds steady 4.14% Fed Funds Rate with expanding balance sheet",
+      "Headline CPI at +3.7% yet core indicators show gradual easing trend",
+      "10Y yields at 4.90% with flat 10Y2Y spread of 0.18% creating selective risk environment",
+      "WTI Crude below $80 psychological line at $77.73 per barrel",
+      "VN-Index decline of 0.50% extending five-session bearish correction"
+    ],
+    "fin-vnmacro": [
+      "VN-Index declined 0.50% extending five-session decline to -1.40%",
+      "HNX turnover data not provided limiting liquidity assessment",
+      "USD/VND spot rate edged higher to 26,230 providing stable FX backdrop",
+      "Combination of falling equity prices and stable currency suggests net foreign selling",
+      "Retail confidence on back foot ahead of year-end close",
+      "US 10Y Treasury Yield at 4.90% with mixed pressure indicators"
+    ]
+  }
+}

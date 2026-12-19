@@ -1,0 +1,68 @@
+{
+  "en": {
+    "ai-cli": [
+      "Claude Code v2.1.353 GA reported with regression issues following recent releases",
+      "OpenAI Codex stable focus on quota stability amid rate-limit and sandbox crash hot issues",
+      "Gemini CLI stability fixes for subagent turns and sandbox safety following 10 hot issues",
+      "Qwen Code and Gemini CLI represent specialized niches in model agnosticism and hosted harness performance",
+      "DeepSeek TUI and Grok Build round out the heterogeneous CLI tool ecosystem alongside established players",
+      "Community digest covers 10 tools revealing tension between rapid feature iteration and core reliability"
+    ],
+    "ai-agents": [
+      "OpenClaw processed 500 PRs and 148 issues in last 24 hours showing highly active development",
+      "Two new releases published: v2026.12.18-beta.1 and v2026.12.15 stable with session tool call approval",
+      "Merged PRs concentration around session management, model integration, and UI polish improvements",
+      "85 open issues signal ongoing refinement needs despite high merge volume",
+      "Session creators can now approve a guest's tool call once to allow it for the rest of the session",
+      "Migration from 2026.12.14 reported smooth though some memory search regressions exist"
+    ],
+    "ai-trending": [
+      "google-gemini/gemini-skills and shanraisshan/claude-code-best-practice dominate AI agent trends",
+      "trycua/cua and ccch1mneyyy/dsh-Go highlight surge in cross-OS computer-use capabilities",
+      "headroomlabs-ai/headroom leads RAG optimization efforts to reduce token costs for agent workflows",
+      "Shift from 'vibe coding' toward structured agentic engineering evident in top trending projects",
+      "Strong showing in topic search indicates community focus on agent navigation and control",
+      "AI open-source ecosystem dominated by agentic frameworks and SDKs responding to recent model releases"
+    ],
+    "ai-web": [
+      "Anthropic expanding safeguards on AI research, blocking pretraining on upcoming Opus model",
+      "Anthropic publishes provable inference research (FlashProve updates) and AI for scientific discovery paper",
+      "OpenAI update consists of metadata-only index entries suggesting preparatory work ahead of announcements",
+      "Anthropic positions itself as leader in responsible AI scaling ahead of broader industry adoption",
+      "Proactive blocking of AI research capabilities signals shift toward pre-emptive capability capping",
+      "Notable strategic signal from Anthropic regarding new internal safeguards for model training"
+    ],
+    "ai-hn": [
+      "Google's Gemini Helium release dominating leaderboard with discussion on benchmark reliability",
+      "OpenAI GPT-Live-1.2 with full-duplex video sparks debate on breakthrough vs gimmicky feature",
+      "Meta's Muse Glimmer 1.5 discussed for architectural innovations and open vs closed source impact",
+      "Anthropic researcher controversial Twitter post about new internal safeguards under debate",
+      "High-scoring discussions center on powerful new model releases from OpenAI, Google, and Anthropic",
+      "Tension between hype surrounding 'full-duplex' capabilities and skepticism on real-world utility"
+    ],
+    "ai-arxiv": [
+      "ReAdam reformulates Adam optimizer for low-bit quantization reducing memory footprint for large LLM training",
+      "Executable annotations of SAE features finding descriptions collapse at natural prevalence and fail to capture true concepts",
+      "Joint Discrete Diffusion introduced for parallel token generation improving architectural efficiency",
+      "Walsh Amplitudes used for bit-level dependency modeling in visual tokens representing novel approach",
+      "Significant advancements in Robot Data Curation and Safety Verification for autonomous agents",
+      "Push toward efficient inference with papers on prefix caching stability and low-bit quantization reformulations"
+    ],
+    "ai-hf": [
+      "Qwen4-35B-A3B family dominates trending leaderboard with over 10k weekly likes signaling MoE momentum",
+      "DeepSeek-V4.1-Flash-1214 continues ascent with growing GGUF quantization and uncensored variant ecosystem",
+      "LTX-2.5 remains powerhouse for image-to-video generation in open-weight community",
+      "ACE-Music-V1-Flash showcases expanding audio generation model capabilities",
+      "unsloth/Qwen4-35B-A3B-GGUF most downloaded model leveraging optimization framework for high-throughput inference",
+      "MistralAI NemoChonk-Nano-95B-A7B-Preview unique hybrid model combining 95B base with 7B active parameters"
+    ],
+    "ai-community": [
+      "AI development landscape split between operational maturity and architectural experimentation",
+      "Dominant theme move from 'AI as magic text generator' to 'AI as reliable system component'",
+      "Focus on guardrails, auditing, and deterministic behavior driven by real-world agent failures",
+      "Significant activity in multi-model workflows including Cometflow IDE and OpenAI-compatible API compatibility",
+      "New interaction modalities like Thinking Machines Inkling voice and Lovable native apps framed by cost concerns",
+      "Developers intensely focused on token management and integration stability in production systems"
+    ]
+  }
+}

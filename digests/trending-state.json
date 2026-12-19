@@ -45,8 +45,8 @@
       "lastReported": "2026-11-13"
     },
     "affaan-m/ECC": {
-      "stars": 324020,
-      "lastReported": "2026-12-17"
+      "stars": 324760,
+      "lastReported": "2026-12-19"
     },
     "ag-ui-protocol/ag-ui": {
       "stars": 20156,
@@ -381,8 +381,8 @@
       "lastReported": "2026-12-04"
     },
     "ccch1mneyyy/dsh-Go": {
-      "stars": 61990,
-      "lastReported": "2026-12-18"
+      "stars": 63930,
+      "lastReported": "2026-12-19"
     },
     "checkstyle/checkstyle": {
       "stars": 9445,
@@ -553,8 +553,8 @@
       "lastReported": "2026-09-11"
     },
     "DietrichGebert/ponytail": {
-      "stars": 215543,
-      "lastReported": "2026-12-18"
+      "stars": 216126,
+      "lastReported": "2026-12-19"
     },
     "DLS5-Omics/GEMGen": {
       "stars": 11,
@@ -659,6 +659,10 @@
     "fastapi/fastapi": {
       "stars": 103865,
       "lastReported": "2026-10-23"
+    },
+    "fastrepl/anarlog": {
+      "stars": 10645,
+      "lastReported": "2026-12-19"
     },
     "figma/mcp-server-guide": {
       "stars": 2442,
@@ -781,8 +785,8 @@
       "lastReported": "2026-10-25"
     },
     "google-gemini/gemini-skills": {
-      "stars": 6117,
-      "lastReported": "2026-12-18"
+      "stars": 6646,
+      "lastReported": "2026-12-19"
     },
     "google-labs-code/stitch-skills": {
       "stars": 15656,
@@ -813,8 +817,8 @@
       "lastReported": "2026-11-16"
     },
     "Graphify-Labs/graphify": {
-      "stars": 161851,
-      "lastReported": "2026-12-17"
+      "stars": 162512,
+      "lastReported": "2026-12-19"
     },
     "handsomestWei/patent-disclosure-skill": {
       "stars": 6356,
@@ -829,8 +833,8 @@
       "lastReported": "2026-09-24"
     },
     "headroomlabs-ai/headroom": {
-      "stars": 81778,
-      "lastReported": "2026-12-09"
+      "stars": 82291,
+      "lastReported": "2026-12-19"
     },
     "heygen-com/hyperframes": {
       "stars": 108918,
@@ -1120,6 +1124,10 @@
       "stars": 7279,
       "lastReported": "2026-09-25"
     },
+    "Leonxlnx/cinetic": {
+      "stars": 4207,
+      "lastReported": "2026-12-19"
+    },
     "LiberCoders/FeatureBench": {
       "stars": 90,
       "lastReported": "2026-09-01"
@@ -1225,8 +1233,8 @@
       "lastReported": "2026-11-15"
     },
     "mattpocock/skills": {
-      "stars": 351086,
-      "lastReported": "2026-12-18"
+      "stars": 352203,
+      "lastReported": "2026-12-19"
     },
     "max-sixty/worktrunk": {
       "stars": 11176,
@@ -1441,8 +1449,8 @@
       "lastReported": "2026-11-13"
     },
     "NousResearch/hermes-agent": {
-      "stars": 273629,
-      "lastReported": "2026-12-17"
+      "stars": 274329,
+      "lastReported": "2026-12-19"
     },
     "ntdevlabs/tiny11builder": {
       "stars": 20312,
@@ -1468,6 +1476,10 @@
       "stars": 19561,
       "lastReported": "2026-10-25"
     },
+    "NVIDIA/physicsnemo": {
+      "stars": 3867,
+      "lastReported": "2026-12-19"
+    },
     "NVIDIA/SkillEvaluator": {
       "stars": 3880,
       "lastReported": "2026-11-19"
@@ -1485,8 +1497,8 @@
       "lastReported": "2026-09-30"
     },
     "obra/superpowers": {
-      "stars": 339907,
-      "lastReported": "2026-12-18"
+      "stars": 340518,
+      "lastReported": "2026-12-19"
     },
     "oceanbase/oceanbase": {
       "stars": 10255,
@@ -1521,8 +1533,8 @@
       "lastReported": "2026-12-14"
     },
     "openai/plugins": {
-      "stars": 11455,
-      "lastReported": "2026-12-18"
+      "stars": 12071,
+      "lastReported": "2026-12-19"
     },
     "openai/skills": {
       "stars": 29675,
@@ -1653,8 +1665,8 @@
       "lastReported": "2026-09-20"
     },
     "php/php-src": {
-      "stars": 41253,
-      "lastReported": "2026-10-23"
+      "stars": 42002,
+      "lastReported": "2026-12-19"
     },
     "Picovoice/picollm": {
       "stars": 317,
@@ -1841,8 +1853,8 @@
       "lastReported": "2026-11-06"
     },
     "scikit-learn/scikit-learn": {
-      "stars": 68074,
-      "lastReported": "2026-11-07"
+      "stars": 68583,
+      "lastReported": "2026-12-19"
     },
     "ScrapeGraphAI/Scrapegraph-ai": {
       "stars": 31310,
@@ -1857,8 +1869,8 @@
       "lastReported": "2026-11-12"
     },
     "shanraisshan/claude-code-best-practice": {
-      "stars": 72735,
-      "lastReported": "2026-12-18"
+      "stars": 73700,
+      "lastReported": "2026-12-19"
     },
     "shareAI-lab/learn-claude-code": {
       "stars": 80414,
@@ -2121,8 +2133,8 @@
       "lastReported": "2026-09-19"
     },
     "trycua/cua": {
-      "stars": 32631,
-      "lastReported": "2026-11-19"
+      "stars": 36357,
+      "lastReported": "2026-12-19"
     },
     "tt-a1i/archify": {
       "stars": 106075,
@@ -2151,6 +2163,10 @@
     "unclecode/crawl4ai": {
       "stars": 88984,
       "lastReported": "2026-12-14"
+    },
+    "unitycatalog/unitycatalog": {
+      "stars": 4084,
+      "lastReported": "2026-12-19"
     },
     "Universidade-Livre/ciencia-da-computacao": {
       "stars": 21359,

@@ -1,0 +1,84 @@
+{
+  "en": {
+    "ai-cli": [
+      "OpenAI Codex trains hotfix 26.1215.x",
+      "Gemini CLI shifts to infra stabilization",
+      "GitHub Copilot CLI releases hue patch",
+      "Qwen Code activity spikes to 10 issues/10 PRs",
+      "Claude Code hits stability crisis with 0 PRs merged",
+      "Kimi Code CLI added to 10-tool comparison"
+    ],
+    "ai-agents": [
+      "OpenClaw hits 500 PRs in 24h with 161 issues",
+      "v2026.12.18-beta.2 adds Gemini Helium model integration",
+      "v2026.12.16 stable release consolidates 288 commits",
+      "OpenClaw issue ratio 71 closed vs 90 open",
+      "257 open PRs demonstrate healthy contribution pipeline",
+      "Nanobot and PicoClaw featured in 12-project ecosystem"
+    ],
+    "ai-trending": [
+      "antirez/ds4 debuts as new DeepSeek local inference engine",
+      "Gemini skills repo surges +464 stars",
+      "Qwen4-35B-A3B family dominates trending leaderboard",
+      "unsloth Qwen4 GGUF hits 37.6M downloads",
+      "Lightricks/LTX-2.5 leads image-to-video with 16k likes",
+      "ACE-Music/ACE-Music-V1-Flash showcases open music generation"
+    ],
+    "ai-web": [
+      "Anthropic blocks pretraining research on future Opus models",
+      "OpenAI content feed remains static, no new articles",
+      "Anthropic implements tiered research access restrictions",
+      "Shift from blanket prohibitions to nuanced capability control",
+      "Technical block targets first stage of building large LLMs",
+      "Permits continued work on coding and ML for non-LLM apps"
+    ],
+    "ai-hn": [
+      "Anthropic accused of becoming threat to scientific freedom",
+      "Google announces Gemini Helium for efficiency optimization",
+      "Mistral releases 5 Nano and Flash models",
+      "Benchmark analysis warns many widely reported scores are misleading",
+      "Debate on licensing shifts to MITNC-1.0 intensifies",
+      "AI companies prioritizing winning over safety concerns raised"
+    ],
+    "ai-hf": [
+      "Qwen4-35B-A3B family sweeps top trending ranks",
+      "unsloth Qwen4 GGUF amasses 37.6M downloads",
+      "Lightricks/LTX-2.5 leads image-to-video with 16k likes",
+      "ACE-Music/ACE-Music-V1-Flash showcases open music generation",
+      "Several uncensored/abliterated variants crack top 30",
+      "DeepSeek-V4.1-Flash GGUF distributions trend heavily"
+    ],
+    "ai-community": [
+      "Community shifts from experimental demos to hardening infrastructure",
+      "Frustration with AI agent opacity: 'Done' vs actual completion gap",
+      "Focus on security: prompt injection and tamper-evident logging",
+      "Tutorials on QLoRA fine-tuning and GLM 5.4 integration prevalent",
+      "Deterministic guards and reliability emphasized for deployment",
+      "Mature focus on optimization and deployment over pure capability"
+    ],
+    "fin-macro": [
+      "Fed balance sheet expands to $6.75T while rate holds at 4.14%",
+      "Core PCE at 3.3% and CPI at 3.7% above Fed 2.0% target",
+      "Payrolls contracting and unemployment edges down to 4.0%",
+      "VIX volatility drops to 20.38, indicating calm markets",
+      "FINRA margin debt declines 6.1%, showing deleveraging",
+      "10Y Treasury yield rises to 4.99%, highly restrictive reading"
+    ],
+    "fin-vnmacro": [
+      "VN-Index declines 0.30% extending five-day losing streak",
+      "USD/VND edges higher to 26,250 with 1.04% monthly gain",
+      "Foreign net flow data absent, investors await directional cues",
+      "Macro backdrop suggests constrained equity appetite",
+      "Dollar resilience and elevated yields exert downward pressure",
+      "Lackluster local turnover implies investors waiting for cues"
+    ],
+    "fin-vnrates": [
+      "SBV maintains neutral stance with rates steady at 4.50%/3.00%",
+      "System balanced to slightly liquid with overnight rate at 2.16%",
+      "Liquidity overhang keeps short-term rates low limiting stimulus",
+      "Refinancing rate ceiling at 4.50% unchanged for over three years",
+      "Discount rate floor at 3.00% provides stable borrowing cost",
+      "Interbank turnover high overnight but sharp easing across tenors"
+    ]
+  }
+}

@@ -1,5 +1,9 @@
 {
   "repos": {
+    "0x4m4/hexstrike-ai": {
+      "stars": 15828,
+      "lastReported": "2026-12-20"
+    },
     "0xPlaygrounds/rig": {
       "stars": 9408,
       "lastReported": "2026-12-08"
@@ -183,6 +187,10 @@
     "anthropics/skills": {
       "stars": 189892,
       "lastReported": "2026-11-09"
+    },
+    "antirez/ds4": {
+      "stars": 24891,
+      "lastReported": "2026-12-20"
     },
     "antoniaci/blackbird": {
       "stars": 10582,
@@ -369,8 +377,8 @@
       "lastReported": "2026-09-14"
     },
     "can1357/oh-my-pi": {
-      "stars": 40981,
-      "lastReported": "2026-12-11"
+      "stars": 41493,
+      "lastReported": "2026-12-20"
     },
     "career-ops-hq/career-ops": {
       "stars": 89233,
@@ -381,8 +389,8 @@
       "lastReported": "2026-12-04"
     },
     "ccch1mneyyy/dsh-Go": {
-      "stars": 63930,
-      "lastReported": "2026-12-19"
+      "stars": 65870,
+      "lastReported": "2026-12-20"
     },
     "checkstyle/checkstyle": {
       "stars": 9445,
@@ -453,8 +461,8 @@
       "lastReported": "2026-10-22"
     },
     "commaai/openpilot": {
-      "stars": 65456,
-      "lastReported": "2026-12-18"
+      "stars": 66250,
+      "lastReported": "2026-12-20"
     },
     "ComposioHQ/awesome-claude-skills": {
       "stars": 76196,
@@ -553,8 +561,8 @@
       "lastReported": "2026-09-11"
     },
     "DietrichGebert/ponytail": {
-      "stars": 216126,
-      "lastReported": "2026-12-19"
+      "stars": 216739,
+      "lastReported": "2026-12-20"
     },
     "DLS5-Omics/GEMGen": {
       "stars": 11,
@@ -661,8 +669,8 @@
       "lastReported": "2026-10-23"
     },
     "fastrepl/anarlog": {
-      "stars": 10645,
-      "lastReported": "2026-12-19"
+      "stars": 11174,
+      "lastReported": "2026-12-20"
     },
     "figma/mcp-server-guide": {
       "stars": 2442,
@@ -673,8 +681,8 @@
       "lastReported": "2026-10-01"
     },
     "firecrawl/firecrawl": {
-      "stars": 221478,
-      "lastReported": "2026-12-18"
+      "stars": 222046,
+      "lastReported": "2026-12-20"
     },
     "firecrawl/pdf-inspector": {
       "stars": 18586,
@@ -785,8 +793,8 @@
       "lastReported": "2026-10-25"
     },
     "google-gemini/gemini-skills": {
-      "stars": 6646,
-      "lastReported": "2026-12-19"
+      "stars": 7176,
+      "lastReported": "2026-12-20"
     },
     "google-labs-code/stitch-skills": {
       "stars": 15656,
@@ -803,6 +811,10 @@
     "google/ax": {
       "stars": 11590,
       "lastReported": "2026-09-26"
+    },
+    "google/GNM": {
+      "stars": 3114,
+      "lastReported": "2026-12-20"
     },
     "google/googletest": {
       "stars": 39108,
@@ -825,8 +837,8 @@
       "lastReported": "2026-09-01"
     },
     "harry0703/MoneyPrinterTurbo": {
-      "stars": 149281,
-      "lastReported": "2026-12-16"
+      "stars": 149881,
+      "lastReported": "2026-12-20"
     },
     "harry7557558/spirula-studio": {
       "stars": 781,
@@ -848,6 +860,10 @@
       "stars": 70414,
       "lastReported": "2026-12-11"
     },
+    "HiveForensics-AI/knolo-core": {
+      "stars": 510,
+      "lastReported": "2026-12-20"
+    },
     "HKBU-LAGAS/Awesome-Item-ID-Gen-RecSys": {
       "stars": 117,
       "lastReported": "2026-08-26"
@@ -857,8 +873,8 @@
       "lastReported": "2026-12-04"
     },
     "HKUDS/DeepTutor": {
-      "stars": 67777,
-      "lastReported": "2026-12-16"
+      "stars": 68302,
+      "lastReported": "2026-12-20"
     },
     "HKUDS/LightRAG": {
       "stars": 40474,
@@ -869,8 +885,8 @@
       "lastReported": "2026-12-05"
     },
     "HKUDS/Vibe-Trading": {
-      "stars": 40202,
-      "lastReported": "2026-12-18"
+      "stars": 40801,
+      "lastReported": "2026-12-20"
     },
     "Hmbown/Codewhale": {
       "stars": 40906,
@@ -927,6 +943,10 @@
     "Imbad0202/academic-research-skills": {
       "stars": 45642,
       "lastReported": "2026-09-03"
+    },
+    "immich-app/immich": {
+      "stars": 122406,
+      "lastReported": "2026-12-20"
     },
     "infiniflow/ragflow": {
       "stars": 95627,
@@ -1125,8 +1145,8 @@
       "lastReported": "2026-09-25"
     },
     "Leonxlnx/cinetic": {
-      "stars": 4207,
-      "lastReported": "2026-12-19"
+      "stars": 5515,
+      "lastReported": "2026-12-20"
     },
     "LiberCoders/FeatureBench": {
       "stars": 90,
@@ -1233,8 +1253,8 @@
       "lastReported": "2026-11-15"
     },
     "mattpocock/skills": {
-      "stars": 352203,
-      "lastReported": "2026-12-19"
+      "stars": 353182,
+      "lastReported": "2026-12-20"
     },
     "max-sixty/worktrunk": {
       "stars": 11176,
@@ -1281,8 +1301,8 @@
       "lastReported": "2026-11-05"
     },
     "microsoft/AI-For-Beginners": {
-      "stars": 71543,
-      "lastReported": "2026-12-04"
+      "stars": 72059,
+      "lastReported": "2026-12-20"
     },
     "microsoft/BitNet": {
       "stars": 41017,
@@ -1505,8 +1525,8 @@
       "lastReported": "2026-08-26"
     },
     "ollama/ollama": {
-      "stars": 190269,
-      "lastReported": "2026-12-16"
+      "stars": 190784,
+      "lastReported": "2026-12-20"
     },
     "open-compass/opencompass": {
       "stars": 7349,
@@ -1864,6 +1884,10 @@
       "stars": 500,
       "lastReported": "2026-09-29"
     },
+    "seemoo-lab/openhaystack": {
+      "stars": 15012,
+      "lastReported": "2026-12-20"
+    },
     "shadcn/improve": {
       "stars": 11157,
       "lastReported": "2026-11-12"
@@ -1893,8 +1917,8 @@
       "lastReported": "2026-09-26"
     },
     "sickn33/agentic-awesome-skills": {
-      "stars": 48171,
-      "lastReported": "2026-10-21"
+      "stars": 52245,
+      "lastReported": "2026-12-20"
     },
     "Significant-Gravitas/AutoGPT": {
       "stars": 188424,

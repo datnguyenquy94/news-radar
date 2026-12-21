@@ -1,0 +1,52 @@
+{
+  "en": {
+    "ai-cli": [
+      "Claude Code merges 1 PR amid 50 new issues in 24h",
+      "OpenAI Codex posts 10 new issues and 10 PRs in 24h",
+      "GitHub Copilot CLI releases v1.0.130 after 10 issues",
+      "Qwen Code v0.30.9 released with 10 PRs merged",
+      "OpenCode v2.6.6 released following 10 merged PRs",
+      "Gemini CLI shows 10 new issues and 10 merged PRs"
+    ],
+    "ai-agents": [
+      "OpenClaw processes 500 PRs and 177 issues in 24h",
+      "No new releases published; latest stable is 2026.11.5",
+      "178 PRs closed in today's merge wave",
+      "Session stability and update failures reported",
+      "Focus on stabilizing 2026.11.5 baseline",
+      "Triage workflow 'clawsweeper' actively engaged"
+    ],
+    "ai-trending": [
+      "VoiceStudio adds +42,150 stars since late October",
+      "AG-UI protocol protocol gains +3,314 stars",
+      "Qwen4-35B-A3B model leads with 439k downloads",
+      "DeepSeek V4.1 Flash variant hits 121k downloads",
+      "Uncensored GGUF quantizations see massive downloads",
+      "LTX-2.5 video model surpasses 3.4M downloads"
+    ],
+    "ai-hn": [
+      "MITNC-1.0 license bans Claude model training",
+      "Mistral announces 5 Nano and Flash models",
+      "Critical analysis of AI benchmark validity",
+      "Numerical irregularities in ICLR 2027 submissions",
+      "Community divided on open-source ethics",
+      "Continued interest in efficient inference models"
+    ],
+    "ai-hf": [
+      "Qwen4-35B-A3B leads trending with 439k downloads",
+      "DeepSeek-V4.1-Flash-1214 hits 121k downloads",
+      "AtomicChat Qwen4 uncensored GGUF hits 15.9M downloads",
+      "Unsloth Qwen4 quantizations trending high",
+      "Multimodal capabilities expanding notably",
+      "Strong demand for local, efficient inference"
+    ],
+    "ai-community": [
+      "AI chatbot knowledge context balancing discussed",
+      "ReptClip 6.1 adds optional MCP server for codebase interaction",
+      "Google Agent Gateway tested to prevent runaway token spend",
+      "Tension between AI capabilities and security/control",
+      "Focus on sandboxing and prompt injection risks",
+      "Evolving standards for MCP permissions"
+    ]
+  }
+}

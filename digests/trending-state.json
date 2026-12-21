@@ -8,6 +8,10 @@
       "stars": 9408,
       "lastReported": "2026-12-08"
     },
+    "1jehuang/jcode": {
+      "stars": 23160,
+      "lastReported": "2026-12-21"
+    },
     "3b1b/manim": {
       "stars": 92638,
       "lastReported": "2026-09-02"
@@ -49,12 +53,12 @@
       "lastReported": "2026-11-13"
     },
     "affaan-m/ECC": {
-      "stars": 324760,
-      "lastReported": "2026-12-19"
+      "stars": 325837,
+      "lastReported": "2026-12-21"
     },
     "ag-ui-protocol/ag-ui": {
-      "stars": 20156,
-      "lastReported": "2026-11-18"
+      "stars": 23470,
+      "lastReported": "2026-12-21"
     },
     "agent-substrate/substrate": {
       "stars": 3063,
@@ -389,16 +393,16 @@
       "lastReported": "2026-12-04"
     },
     "ccch1mneyyy/dsh-Go": {
-      "stars": 65870,
-      "lastReported": "2026-12-20"
+      "stars": 67615,
+      "lastReported": "2026-12-21"
     },
     "checkstyle/checkstyle": {
       "stars": 9445,
       "lastReported": "2026-09-01"
     },
     "CherryHQ/cherry-studio": {
-      "stars": 54097,
-      "lastReported": "2026-12-04"
+      "stars": 54659,
+      "lastReported": "2026-12-21"
     },
     "chrislgarry/Apollo-11": {
       "stars": 74374,
@@ -537,8 +541,8 @@
       "lastReported": "2026-11-19"
     },
     "debpalash/VoiceStudio": {
-      "stars": 89653,
-      "lastReported": "2026-10-27"
+      "stars": 131803,
+      "lastReported": "2026-12-21"
     },
     "derv82/wifit3": {
       "stars": 988,
@@ -669,8 +673,8 @@
       "lastReported": "2026-10-23"
     },
     "fastrepl/anarlog": {
-      "stars": 11174,
-      "lastReported": "2026-12-20"
+      "stars": 11940,
+      "lastReported": "2026-12-21"
     },
     "figma/mcp-server-guide": {
       "stars": 2442,
@@ -800,6 +804,10 @@
       "stars": 15656,
       "lastReported": "2026-12-03"
     },
+    "google-research/harness2": {
+      "stars": 31129,
+      "lastReported": "2026-12-21"
+    },
     "google-research/paper-orchestra": {
       "stars": 4555,
       "lastReported": "2026-11-19"
@@ -813,8 +821,8 @@
       "lastReported": "2026-09-26"
     },
     "google/GNM": {
-      "stars": 3114,
-      "lastReported": "2026-12-20"
+      "stars": 4640,
+      "lastReported": "2026-12-21"
     },
     "google/googletest": {
       "stars": 39108,
@@ -829,8 +837,8 @@
       "lastReported": "2026-11-16"
     },
     "Graphify-Labs/graphify": {
-      "stars": 162512,
-      "lastReported": "2026-12-19"
+      "stars": 163287,
+      "lastReported": "2026-12-21"
     },
     "handsomestWei/patent-disclosure-skill": {
       "stars": 6356,
@@ -861,8 +869,8 @@
       "lastReported": "2026-12-11"
     },
     "HiveForensics-AI/knolo-core": {
-      "stars": 510,
-      "lastReported": "2026-12-20"
+      "stars": 918,
+      "lastReported": "2026-12-21"
     },
     "HKBU-LAGAS/Awesome-Item-ID-Gen-RecSys": {
       "stars": 117,
@@ -917,8 +925,8 @@
       "lastReported": "2026-12-17"
     },
     "hugohe3/ppt-master": {
-      "stars": 85370,
-      "lastReported": "2026-12-18"
+      "stars": 85883,
+      "lastReported": "2026-12-21"
     },
     "humanlayer/skills": {
       "stars": 2778,
@@ -945,8 +953,8 @@
       "lastReported": "2026-09-03"
     },
     "immich-app/immich": {
-      "stars": 122406,
-      "lastReported": "2026-12-20"
+      "stars": 123110,
+      "lastReported": "2026-12-21"
     },
     "infiniflow/ragflow": {
       "stars": 95627,
@@ -1033,8 +1041,8 @@
       "lastReported": "2026-08-25"
     },
     "JuliusBrussee/caveman": {
-      "stars": 127325,
-      "lastReported": "2026-12-18"
+      "stars": 127897,
+      "lastReported": "2026-12-21"
     },
     "julyx10/lap": {
       "stars": 2916,
@@ -1145,8 +1153,8 @@
       "lastReported": "2026-09-25"
     },
     "Leonxlnx/cinetic": {
-      "stars": 5515,
-      "lastReported": "2026-12-20"
+      "stars": 7276,
+      "lastReported": "2026-12-21"
     },
     "LiberCoders/FeatureBench": {
       "stars": 90,
@@ -1353,8 +1361,8 @@
       "lastReported": "2026-12-10"
     },
     "Mintplex-Labs/anything-llm": {
-      "stars": 68947,
-      "lastReported": "2026-12-06"
+      "stars": 69460,
+      "lastReported": "2026-12-21"
     },
     "Mirrowel/LLM-API-Key-Proxy": {
       "stars": 545,
@@ -1469,8 +1477,8 @@
       "lastReported": "2026-11-13"
     },
     "NousResearch/hermes-agent": {
-      "stars": 274329,
-      "lastReported": "2026-12-19"
+      "stars": 274946,
+      "lastReported": "2026-12-21"
     },
     "ntdevlabs/tiny11builder": {
       "stars": 20312,
@@ -1583,6 +1591,10 @@
     "OpenCut-app/OpenCut": {
       "stars": 91693,
       "lastReported": "2026-10-04"
+    },
+    "openhackai/OpenHack": {
+      "stars": 3154,
+      "lastReported": "2026-12-21"
     },
     "OpenSPG/KAG": {
       "stars": 9178,
@@ -1917,8 +1929,8 @@
       "lastReported": "2026-09-26"
     },
     "sickn33/agentic-awesome-skills": {
-      "stars": 52245,
-      "lastReported": "2026-12-20"
+      "stars": 52944,
+      "lastReported": "2026-12-21"
     },
     "Significant-Gravitas/AutoGPT": {
       "stars": 188424,
@@ -1933,8 +1945,8 @@
       "lastReported": "2026-11-01"
     },
     "SnailSploit/Claude-Red": {
-      "stars": 8587,
-      "lastReported": "2026-10-24"
+      "stars": 13074,
+      "lastReported": "2026-12-21"
     },
     "sngyai/Sequoia-X": {
       "stars": 6229,
@@ -2093,8 +2105,8 @@
       "lastReported": "2026-12-06"
     },
     "thedotmack/claude-mem": {
-      "stars": 123010,
-      "lastReported": "2026-12-16"
+      "stars": 123627,
+      "lastReported": "2026-12-21"
     },
     "thesysdev/openui": {
       "stars": 21121,
@@ -2279,6 +2291,10 @@
     "vxcontrol/pentagi": {
       "stars": 29723,
       "lastReported": "2026-10-15"
+    },
+    "walidboulanouar/freefall": {
+      "stars": 36654,
+      "lastReported": "2026-12-21"
     },
     "we-promise/sure": {
       "stars": 15416,

@@ -1,0 +1,92 @@
+{
+  "en": {
+    "ai-cli": [
+      "Claude Code v2.1.355 released with Opus 5.6/Sonnet 5.6 model defaults",
+      "OpenAI Codex 7 alpha builds published, intense sandbox and quota bug fixes",
+      "Gemini CLI stable status, last release 0.x with no new versions",
+      "Kimi Code CLI listed among 10 active tools in ecosystem overview",
+      "DeepSeek TUI highlighted as infrastructure-focused runner in comparison",
+      "OpenCode noted for stabilizing platform compatibility and quota management"
+    ],
+    "ai-agents": [
+      "OpenClaw processes 500 PRs and 261 issues in 24 hours with intense development velocity",
+      "Two new beta releases: 2026.12.18-beta.3 and stable v2026.12.17 published today",
+      "Beta release introduces model quota fallback resilience without re-executing completed work",
+      "Stable v2026.12.17 includes reliability fixes with 241 commits, 199 PRs, 88 contributors",
+      "High ratio of 238 open issues to 23 closed suggests significant user problem backlog",
+      "Project maintains momentum despite feature development competing with unresolved user issues"
+    ],
+    "ai-trending": [
+      "google/GNM and deepseek-ai/3FS gain over 1,800 stars in a single day",
+      "agentic-awesome-skills adds 738 stars, reflecting strong demand for prompt-engineering patterns",
+      "VoiceStudio adds 1,640 stars, leading local alternative to ElevenLab with 646 language support",
+      "3FS, DeepSeek's distributed file system, signals focus on storage-layer optimizations for AI training",
+      "GitHub trending list dominated by AI agents and infrastructure projects",
+      "Qwen4-35B-A3B variants account for four entries in the top 10 trending models"
+    ],
+    "ai-web": [
+      "Anthropic publishes pilot of speed limit on AI self-improvement with 14-day waiting period",
+      "OpenAI metadata entries include 'Introducing GPT-6 2 Cyber' and 'Next Generation Game Development'",
+      "Anthropic prioritizes 'human-in-the-loop' framework for AI development policy",
+      "OpenAI accelerates frontier model releases and vertical-specific integrations at high frequency",
+      "Policy experimentation vs. aggressive productization underscores divergent strategic balances",
+      "Anthropic's article details operationalization of internal safety coordination pilot"
+    ],
+    "ai-hn": [
+      "Opus 5.6 and Sonnet 5.6 release sparks intense debate over tool use and reasoning capabilities",
+      "DeepSeek's aggressive pricing pressures discussions on regulatory capture and market dynamics",
+      "Community grapples with practical AI workflow implications highlighted by EY study on lost value",
+      "Tension between powerful new capabilities and developer-imposed restrictions is recurring theme",
+      "Kimi K3.2 Flash discussed as notable model release in top Hacker News threads",
+      "Over 1,200 comments on Opus release thread focus on evaluating new tool use features"
+    ],
+    "ai-arxiv": [
+      "Research shifts from capability scaling toward structural robustness and practical deployment",
+      "Agentic systems designed for long-horizon tasks focus on reliable reasoning and memory management",
+      "Efficiency-driven architectures including quantization and distillation for resource-constrained hardware",
+      "New benchmarks target medical decision-making and quantum laboratory automation",
+      "Clinical and scientific applications expand AI frontier into specialized high-stakes domains",
+      "Focus on reliable reasoning over raw performance in code generation and multimodal interaction"
+    ],
+    "ai-hf": [
+      "Qwen4-35B-A3B-GGUF amasses over 40 million downloads despite substantial parameter count",
+      "NemoChonk-Nano-95B-A7B-Preview attracts attention for unconventional 95B/7B hybrid architecture",
+      "Lightricks/LTX-2.5 maintains strong momentum in image-to-video generation",
+      "Mistralai's MoE and hybrid scaling approaches reflect ongoing experimentation in model design",
+      "Top 10 trending models dominated by Qwen4 and NemoChonk families",
+      "Multimodal space sees heating competition from flux-based alternatives to LTX-2.5"
+    ],
+    "ai-community": [
+      "Community wrestles with tension between agent autonomy and developer control in AI development",
+      "Performance optimizations for local LLMs via llama.cpp receive significant attention",
+      "Serious concerns about AI reliability, security, and goal drift in production agents dominate discussions",
+      "Strong push toward practical patterns for agent memory, accessibility, and productivity metrics",
+      "Dev.to article on AI agents producing inaccessible UI writing and accessibility solutions",
+      "Discussion on deleting 59,000 files from Anthropic sparks open source governance concerns"
+    ],
+    "fin-macro": [
+      "Federal Reserve maintains steady policy stance at 4.14% with balance sheet at $6.75T",
+      "VIX collapse to 17.39 signals reduced tail risk and disinflationary market trajectory",
+      "CPI at 3.7% and unemployment near 4.0% create 'higher for longer' rates environment",
+      "Core inflation cooling and improving financial conditions support risk assets despite headwinds",
+      "10Y Treasury yield at 4.98%, 10Y-2Y spread at 0.16% positive without inversion",
+      "High-yield credit spreads tightening at 3.65% amid stable liquidity floor"
+    ],
+    "fin-vnmacro": [
+      "VN-Index declines 1.50%, extending weekly losses to -2.60% and monthly to -4.20%",
+      "Index pulls below 1,620 with USD/VND stable around 26,280 and DXY uptick testing liquidity",
+      "Foreign net flow direction indeterminate but absence of aggressive selling aligns with SBV mandate",
+      "Brent Crude at 88.22 $/bbl, commodity softness supportive of import costs",
+      "Gold at 3,620.0 $/oz resilient in USD terms despite market pressure",
+      "VN30 bellwethers drag index below 1,710 with -1.50% daily decline"
+    ],
+    "fin-vnrates": [
+      "State Bank of Vietnam maintains neutral policy with refinancing rate at 4.50%",
+      "Interbank market highly liquid with overnight rates 2.86–3.59pp below policy ceiling",
+      "Abundant liquidity limits SBV's ability to signal tight stance through curve management",
+      "Overnight rate at 1.64% well below policy ceiling with -1.8% turnover change",
+      "2-week rate at 5.99% shows rapid repricing at quarter-end with +1484.2% turnover surge",
+      "6-month rate at 8.00% shows long-end easing with -91.6% turnover decline"
+    ]
+  }
+}

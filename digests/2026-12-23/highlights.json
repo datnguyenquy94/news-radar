@@ -1,0 +1,60 @@
+{
+  "en": {
+    "ai-cli": [
+      "OpenAI Codex now supports Japanese language integration for broader global accessibility",
+      "GitHub Copilot CLI updated to v2.1.357 with three patch releases for stability",
+      "Claude Code reached 10 hot issues and 10 key PRs in latest activity snapshot",
+      "Gemini CLI maintains momentum with consistent daily updates and improvements",
+      "OpenCode community sees increased PR merge activity for workflow automation",
+      "Kimi Code CLI introduces new session persistence features for cross-platform use"
+    ],
+    "ai-agents": [
+      "OpenClaw published two new beta releases today: v2026.12.21-beta.1 and v2026.12.18",
+      "OpenClaw v2026.12.18 stable release contains 3,088 commits from 2,221 PRs across 210 contributors",
+      "OpenClaw ID upgrade path now allows users to opt into v2 from Control UI while preserving claw addresses",
+      "OpenClaw introduces 'Side Chat' feature for exploring questions alongside main conversation",
+      "OpenClaw recovery kit integration with 1Password enhances security and access management",
+      "Massive influx of 182 merged and closed PRs indicates rapid progress toward production readiness"
+    ],
+    "ai-trending": [
+      "NVIDIA/NOCA leads trending with +2,518 daily stars, marking it as a first-time entrant with massive momentum",
+      "earendil-works/pi shows exceptional growth with +16,416 stars since October, establishing as comprehensive AI agent toolkit",
+      "google/GNM leads with +2,312 daily stars, signaling strong interest in parametric human perception models",
+      "agentic-awesome-skills continues steady growth with +627 daily stars, reflecting demand for reusable AI components",
+      "browser-use and ECC highlight optimization and infrastructure for LLM agents in topic searches",
+      "Qwen4-35B-A3B dominates download charts with over 475K pulls, reflecting demand for efficient MoE architectures"
+    ],
+    "ai-web": [
+      "Anthropic published six substantial research articles spanning theoretical physics and open-source security",
+      "OpenAI output consists solely of metadata-only index entries, signaling shift toward operational rollout",
+      "Anthropic's progression from prototype to production-ready tools suggests a maturing platform strategy",
+      "Anthropic research explores Claude's role in accelerating CAL experiment for dark matter detection",
+      "OpenAI's focus on Financial Services updates and Safety Cases indicates regulatory compliance push",
+      "Anthropic's work on cryptographic verification demonstrates commitment to beneficial deployment"
+    ],
+    "ai-hn": [
+      "Anthropic's Claude Opus 5.6 introduces mandatory data retention by default, sparking safety guardrail debates",
+      "DeepSeek's pricing pressure is forcing industry toward regulatory engagement and business model adaptation",
+      "Community sharply split between enthusiasm for Opus 5.6 capabilities and concern over restrictive guardrails",
+      "Kimi K3.2 Flash demonstrates strong performance per parameter in the LLM efficiency arms race",
+      "Hacker News discussion centers on tension between model utility and user data ownership concerns",
+      "Opus 5.6 and Sonnet 5.6 official announcement highlights significant agent capability improvements"
+    ],
+    "ai-arxiv": [
+      "Nested-MoE introduces method to train single Mixture-of-Experts model adapting to diverse memory budgets",
+      "Basil 1B billion-parameter diffusion-based language model achieves strong performance with low resource costs",
+      "FuseSpec enables efficient self-speculative decoding to improve inference speed and throughput",
+      "Several papers address demographic bias in text-to-image generation and third-party privacy concerns",
+      "PurpAgent integrates security reasoning into coding agents for enhanced reliability and safety",
+      "Online monitors developed for detecting AI scheming highlight maturing focus on AI safety"
+    ],
+    "ai-hf": [
+      "Qwen/Qwen4-35B-A3B leads leaderboard with over 475K downloads, praised for multimodal reasoning across 100+ languages",
+      "deepseek-ai/DeepSeek-V4.1-Flash-1214 top-ranked full-size model with Flash attention for long-context acceleration",
+      "unsloth/Qwen4-35B-A3B-GGUF shatters download records, proving quantized models can achieve mainstream adoption",
+      "meta-models/Muse-Glimmer-1.5-30B-GGUF gains traction for balance of performance and low VRAM requirements",
+      "Unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF pushes quantization boundaries with 95B parameter model",
+      "Hugging Face leaderboard shows clear split between massive open-weight traffic and refined tooling"
+    ]
+  }
+}

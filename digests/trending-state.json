@@ -53,12 +53,16 @@
       "lastReported": "2026-11-13"
     },
     "affaan-m/ECC": {
-      "stars": 327017,
-      "lastReported": "2026-12-23"
+      "stars": 327566,
+      "lastReported": "2026-12-24"
     },
     "ag-ui-protocol/ag-ui": {
       "stars": 23470,
       "lastReported": "2026-12-21"
+    },
+    "ageitgey/face_recognition": {
+      "stars": 56943,
+      "lastReported": "2026-12-24"
     },
     "agent-substrate/substrate": {
       "stars": 3063,
@@ -212,13 +216,17 @@
       "stars": 570,
       "lastReported": "2026-08-26"
     },
+    "apache/kafka": {
+      "stars": 34488,
+      "lastReported": "2026-12-24"
+    },
     "apache/maka": {
       "stars": 2926,
       "lastReported": "2026-08-25"
     },
     "appwrite/appwrite": {
-      "stars": 58302,
-      "lastReported": "2026-11-19"
+      "stars": 59274,
+      "lastReported": "2026-12-24"
     },
     "AprilNEA/OpenLogi": {
       "stars": 15895,
@@ -397,8 +405,8 @@
       "lastReported": "2026-12-04"
     },
     "ccch1mneyyy/dsh-Go": {
-      "stars": 70755,
-      "lastReported": "2026-12-23"
+      "stars": 73014,
+      "lastReported": "2026-12-24"
     },
     "checkstyle/checkstyle": {
       "stars": 9445,
@@ -580,6 +588,10 @@
       "stars": 11,
       "lastReported": "2026-09-03"
     },
+    "dmlc/xgboost": {
+      "stars": 29200,
+      "lastReported": "2026-12-24"
+    },
     "docling-project/docling": {
       "stars": 67173,
       "lastReported": "2026-09-20"
@@ -632,6 +644,10 @@
       "stars": 12388,
       "lastReported": "2026-10-30"
     },
+    "electron/electron": {
+      "stars": 124560,
+      "lastReported": "2026-12-24"
+    },
     "elementalsouls/Claude-BugHunter": {
       "stars": 34461,
       "lastReported": "2026-12-04"
@@ -644,6 +660,10 @@
       "stars": 35668,
       "lastReported": "2026-09-22"
     },
+    "eslint/eslint": {
+      "stars": 27792,
+      "lastReported": "2026-12-24"
+    },
     "etcd-io/etcd": {
       "stars": 52636,
       "lastReported": "2026-11-07"
@@ -651,6 +671,10 @@
     "ethanplusai/sellbird": {
       "stars": 9312,
       "lastReported": "2026-12-09"
+    },
+    "evanw/esbuild": {
+      "stars": 40351,
+      "lastReported": "2026-12-24"
     },
     "Event-AHU/Medical_Image_Analysis": {
       "stars": 240,
@@ -669,8 +693,8 @@
       "lastReported": "2026-10-29"
     },
     "f/prompts.chat": {
-      "stars": 180136,
-      "lastReported": "2026-12-16"
+      "stars": 180731,
+      "lastReported": "2026-12-24"
     },
     "FareedKhan-dev/kimi-k3-in-c": {
       "stars": 10480,
@@ -693,8 +717,8 @@
       "lastReported": "2026-10-01"
     },
     "firecrawl/firecrawl": {
-      "stars": 222830,
-      "lastReported": "2026-12-22"
+      "stars": 223524,
+      "lastReported": "2026-12-24"
     },
     "firecrawl/pdf-inspector": {
       "stars": 18586,
@@ -795,6 +819,14 @@
     "gofiber/fiber": {
       "stars": 41018,
       "lastReported": "2026-12-18"
+    },
+    "gohugoio/hugo": {
+      "stars": 90948,
+      "lastReported": "2026-12-24"
+    },
+    "golang/go": {
+      "stars": 138440,
+      "lastReported": "2026-12-24"
     },
     "google-deepmind/mujoco": {
       "stars": 16552,
@@ -905,8 +937,8 @@
       "lastReported": "2026-12-05"
     },
     "HKUDS/Vibe-Trading": {
-      "stars": 42604,
-      "lastReported": "2026-12-23"
+      "stars": 43211,
+      "lastReported": "2026-12-24"
     },
     "Hmbown/Codewhale": {
       "stars": 40906,
@@ -937,8 +969,8 @@
       "lastReported": "2026-12-17"
     },
     "hugohe3/ppt-master": {
-      "stars": 85883,
-      "lastReported": "2026-12-21"
+      "stars": 86582,
+      "lastReported": "2026-12-24"
     },
     "humanlayer/skills": {
       "stars": 2778,
@@ -1061,8 +1093,8 @@
       "lastReported": "2026-08-25"
     },
     "JuliusBrussee/caveman": {
-      "stars": 127897,
-      "lastReported": "2026-12-21"
+      "stars": 128483,
+      "lastReported": "2026-12-24"
     },
     "julyx10/lap": {
       "stars": 2916,
@@ -1092,6 +1124,10 @@
       "stars": 7230,
       "lastReported": "2026-11-17"
     },
+    "kalil0321/reverse-api-engineer": {
+      "stars": 8893,
+      "lastReported": "2026-12-24"
+    },
     "karpathy/nanochat": {
       "stars": 60027,
       "lastReported": "2026-11-03"
@@ -1107,6 +1143,10 @@
     "keras-team/keras": {
       "stars": 64249,
       "lastReported": "2026-08-25"
+    },
+    "keycloak/keycloak": {
+      "stars": 38649,
+      "lastReported": "2026-12-24"
     },
     "KeygraphHQ/shannon": {
       "stars": 53809,
@@ -1175,6 +1215,10 @@
     "Leonxlnx/cinetic": {
       "stars": 10723,
       "lastReported": "2026-12-23"
+    },
+    "Li-Jinsong/DAEDAL": {
+      "stars": 175,
+      "lastReported": "2026-12-24"
     },
     "LiberCoders/FeatureBench": {
       "stars": 90,
@@ -1404,6 +1448,10 @@
       "stars": 84148,
       "lastReported": "2026-10-19"
     },
+    "mlflow/mlflow": {
+      "stars": 29696,
+      "lastReported": "2026-12-24"
+    },
     "mobile-next/mobile-mcp": {
       "stars": 7454,
       "lastReported": "2026-09-27"
@@ -1411,6 +1459,10 @@
     "modelcontextprotocol/servers": {
       "stars": 90855,
       "lastReported": "2026-10-01"
+    },
+    "mongodb/mongo": {
+      "stars": 28812,
+      "lastReported": "2026-12-24"
     },
     "MoonTechLab/LunaTV": {
       "stars": 9861,
@@ -1423,6 +1475,10 @@
     "mpv-player/mpv": {
       "stars": 37923,
       "lastReported": "2026-11-07"
+    },
+    "mrdoob/three.js": {
+      "stars": 122382,
+      "lastReported": "2026-12-24"
     },
     "msitarzewski/agency-agents": {
       "stars": 162495,
@@ -1453,8 +1509,8 @@
       "lastReported": "2026-09-25"
     },
     "n8n-io/n8n": {
-      "stars": 211245,
-      "lastReported": "2026-11-19"
+      "stars": 215227,
+      "lastReported": "2026-12-24"
     },
     "nab138/iloader": {
       "stars": 2936,
@@ -1481,8 +1537,8 @@
       "lastReported": "2026-11-16"
     },
     "nextlevelbuilder/ui-ux-pro-max-skill": {
-      "stars": 167598,
-      "lastReported": "2026-12-23"
+      "stars": 168809,
+      "lastReported": "2026-12-24"
     },
     "nginx/nginx": {
       "stars": 34107,
@@ -1533,8 +1589,8 @@
       "lastReported": "2026-09-27"
     },
     "NVIDIA/NOCA": {
-      "stars": 9368,
-      "lastReported": "2026-12-23"
+      "stars": 11400,
+      "lastReported": "2026-12-24"
     },
     "NVIDIA/OpenShell": {
       "stars": 19561,
@@ -1581,8 +1637,8 @@
       "lastReported": "2026-09-24"
     },
     "open-webui/open-webui": {
-      "stars": 161295,
-      "lastReported": "2026-12-17"
+      "stars": 161889,
+      "lastReported": "2026-12-24"
     },
     "openai/codex": {
       "stars": 118150,
@@ -1784,6 +1840,10 @@
       "stars": 6914,
       "lastReported": "2026-12-10"
     },
+    "pydantic/pydantic": {
+      "stars": 30269,
+      "lastReported": "2026-12-24"
+    },
     "pytorch/pytorch": {
       "stars": 105793,
       "lastReported": "2026-11-18"
@@ -1897,8 +1957,8 @@
       "lastReported": "2026-12-09"
     },
     "ruvnet/RuView": {
-      "stars": 101221,
-      "lastReported": "2026-10-29"
+      "stars": 110173,
+      "lastReported": "2026-12-24"
     },
     "RyanLiu112/AttnRL": {
       "stars": 14,
@@ -1989,8 +2049,8 @@
       "lastReported": "2026-09-03"
     },
     "solidjs/solid": {
-      "stars": 36682,
-      "lastReported": "2026-11-19"
+      "stars": 37229,
+      "lastReported": "2026-12-24"
     },
     "Sonarr/Sonarr": {
       "stars": 15760,
@@ -2041,8 +2101,8 @@
       "lastReported": "2026-09-19"
     },
     "sveltejs/svelte": {
-      "stars": 89662,
-      "lastReported": "2026-11-18"
+      "stars": 90272,
+      "lastReported": "2026-12-24"
     },
     "swoole/typephp": {
       "stars": 846,
@@ -2305,8 +2365,8 @@
       "lastReported": "2026-12-23"
     },
     "vllm-project/vllm": {
-      "stars": 94504,
-      "lastReported": "2026-10-21"
+      "stars": 99456,
+      "lastReported": "2026-12-24"
     },
     "vllm-project/vllm-ascend": {
       "stars": 3291,
@@ -2337,8 +2397,8 @@
       "lastReported": "2026-10-15"
     },
     "walidboulanouar/freefall": {
-      "stars": 40538,
-      "lastReported": "2026-12-23"
+      "stars": 41889,
+      "lastReported": "2026-12-24"
     },
     "we-promise/sure": {
       "stars": 15416,

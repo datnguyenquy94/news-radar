@@ -1,0 +1,68 @@
+{
+  "en": {
+    "ai-cli": [
+      "Claude Code v2.1.358 released with bugfixes and 10 issues tracked",
+      "OpenAI Codex Alpha series with rapid iteration and 15 new issues daily",
+      "Gemini CLI maintains stable release with 10 PRs merged and 10 new issues",
+      "Qwen Code nightly v0.31.0 with 9 PRs merged and 10 new issues",
+      "OpenCode cli-rs-v0.1.0 preview with 10 notable issues and 10 PRs merged",
+      "GitHub Copilot CLI stable with 23 new issues and no merged PRs"
+    ],
+    "ai-agents": [
+      "OpenClaw had 500 PRs and 239 issues updated in last 24 hours",
+      "Two new releases: v2026.12.19 (main) and v2026.12.21-beta.2 (beta patch)",
+      "v2026.12.19 release centralizes chat-session naming and subagent persistence",
+      "v2026.12.21-beta.2 focuses on upgrade safety and chat retention",
+      "Project in rapid iteration state with 351 open PRs and 200 active issues",
+      "Substantial backlog of refinements awaiting maintainer review"
+    ],
+    "ai-trending": [
+      "vllm leads AI infrastructure with +55 stars today and +4,952 since October",
+      "NVIDIA NOCA bursts onto scene with +2,957 stars as computer-use agent",
+      "Firecrawl establishes itself as key knowledge infrastructure layer",
+      "Trend shift from model development toward deployment and orchestration",
+      "Agent domain sees surge of new entrants beyond traditional models",
+      "Inference efficiency prioritized amid deployment cost pressures"
+    ],
+    "ai-web": [
+      "Anthropic releases two research articles on mathematical formalization",
+      "Anthropic article covers quantum topology in Lean with cobordism hypothesis",
+      "OpenAI activity characterized by three metadata-only entries today",
+      "Anthropic prioritizes sustainable infrastructure over rapid market presence",
+      "OpenAI focused on ecosystem saturation despite content absence",
+      "Disparity indicates different strategic focuses between labs"
+    ],
+    "ai-hn": [
+      "Hacker News divided between model capability excitement and safety guardrail frustration",
+      "Top stories include OpenAI policy changes affecting Codex and Claude",
+      "Inferrax highlighted as efficient local LLM engine alternative",
+      "Debate ongoing around Anthropic's internal culture and alignment practices",
+      "Tension between adoption eagerness and platform stability concerns",
+      "Censorship concerns alongside security guardrail discussions"
+    ],
+    "ai-arxiv": [
+      "DESA framework proposed for model merging of RL experts",
+      "ResearchTree methodology measures LLM research horizon reconstruction",
+      "The Goodhart mirage paper exposes benchmark gaming distortions",
+      "LLM serving on chiplet GPUs characterized and optimized",
+      "Papers cover model merging, research metrics, and benchmark analysis",
+      "New methodology provides granular capability metrics beyond benchmarks"
+    ],
+    "ai-hf": [
+      "Qwen4-35B-A3B leads with 11,509 likes and 496,288 downloads",
+      "Muse-Glimmer-1.5-30B family spreads across GGUF and NVFP4 formats",
+      "Lightricks/LTX-2.5 top performer with 17,000 likes for diffusion",
+      "MistralAI NemoChonk series demonstrates hybrid multimodal growth",
+      "Nano-95B-A7B-Preview surpasses 2,500 likes despite extreme parameter count",
+      "Strong community demand for portable, low-bit LLM deployment"
+    ],
+    "ai-community": [
+      "Dev.to 'agent challenge' culture pushes AI coding assistant boundaries",
+      "Critical failure point identified at turn 30: agents contradict themselves",
+      "Prompt injection vulnerabilities discussed in open-source agents",
+      "Human oversight necessity emphasized in security scanning",
+      "Technical deep-dives into MoE offloading and video redaction tooling",
+      "Sentiment of eager adoption tempered by demand for better control"
+    ]
+  }
+}

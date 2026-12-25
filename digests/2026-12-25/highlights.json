@@ -1,0 +1,84 @@
+{
+  "en": {
+    "ai-cli": [
+      "Claude Code and OpenAI Codex each reported 10 issues and 10 PRs merged",
+      "Qwen Code released v0.31.1 with 10 issues and 10 PRs merged",
+      "DeepSeek TUI maintains active development with 10 issues and 10 PRs merged",
+      "OpenCode and Gemini CLI both show 10 issues and 10 PRs merged",
+      "Copilot CLI merged 0 PRs but released 3 rapid patches v1.0.130-x",
+      "Kimi Code and Grok Build show near-total stasis with no activity"
+    ],
+    "ai-agents": [
+      "OpenClaw merged 500 PRs and addressed 206 active issues on Christmas Day",
+      "Two new releases published: 2026.12.21-beta.3 and 2026.12.20 stable",
+      "Fixes include Gateway startup hangs and Claude Code reasoning signature pollution",
+      "Release 2026.12.20 contains 171 commits from 156 PRs and 67 contributors",
+      "New features include Shell approvals and read-only request persistence",
+      "Activity is exceptionally high with maintainers managing core subsystem fixes"
+    ],
+    "ai-trending": [
+      "stablyai/orca leads with +3,035 stars today for multi-bot fleet management",
+      "Qwen4-35B-A3B dominates Hugging Face downloads with 516K pulls",
+      "LTX-2.5 from Lightricks amasses 17K likes for image-to-video generation",
+      "Quantized variants of top models collectively amass millions of downloads",
+      "NVIDIA's Nemotron Labs expands Cascade and Dory series for efficient reasoning",
+      "Community forks like AtomicChat and ISTA-DASLab dominate the GGUF landscape"
+    ],
+    "ai-hn": [
+      "OpenAI Codex restricted from generating original music via MIDI and notation",
+      "Google DeepMind confirms Gemini has reclaimed frontier performance position",
+      "Community debates implications for AI-assisted creativity and content boundaries",
+      "Discussion on whether incremental post-training gains can sustain competitive advantage",
+      "Debate over open-source versus closed models and rising compute costs",
+      "Focus on economic and regulatory pressures shaping the AI industry"
+    ],
+    "ai-arxiv": [
+      "Paper reveals 'cross-carrier composition attacks' bypassing LLM security defenses",
+      "Explores vulnerabilities in modular architecture of future AI agents",
+      "Addresses recursive self-improvement and tool-use optimization scaffolding",
+      "Several papers focus on efficient long-context processing and quantization",
+      "Move toward 'budget-aware' and 'safe' agent behaviors reflects reliability concerns",
+      "Application of AI to scientific domains like chemistry and traffic management"
+    ],
+    "ai-hf": [
+      "Qwen4-35B-A3B dominates downloads with over 516K pulls and 11K likes",
+      "Lightricks' LTX-2.5 amasses 17K likes for image-to-video generation",
+      "Unsloth and community forks like AtomicChat dominate the GGUF landscape",
+      "NVIDIA's Nemotron Labs expands Cascade and Dory series for efficient reasoning",
+      "Quantized variants collectively amass millions of downloads despite lower likes",
+      "Meta's Muse-Glimmer-1.5-30B trends for image-text-to-text pipeline adoption"
+    ],
+    "ai-community": [
+      "AI agents acting independently from applying for internships to navigating security",
+      "Tutorials on running local LLMs on mobile devices and optimizing token usage",
+      "Developer recounts VS Code extension suspension triggering security flag",
+      "Exploration of agentinbox v0.1.0 demonstrating models driving shell commands",
+      "Tutorial on setting up free AI phone answering using LiveKit and ChatGPT",
+      "Loop for reliable multi-agent workflows: Plan, Act, Judge, Repair"
+    ],
+    "fin-macro": [
+      "Federal Reserve holds policy rate at 4.14% with expanding balance sheet",
+      "Core PCE at 3.4% and Core CPI at 2.9% above Fed's 2.0% target",
+      "VIX Volatility Index at 15.68 indicating calm market conditions",
+      "High-Yield Credit Spread at 3.55% showing stable credit markets",
+      "WTI Crude Oil at $86.64/bbl pressuring inflation metrics",
+      "10Y Treasury Yield at 5.02% highly restrictive but stable"
+    ],
+    "fin-vnmacro": [
+      "VN-Index declined 2.10% on the day and 4.70% over five sessions",
+      "VN30 trailing at -2.30% indicating broad blue-chip sell-off",
+      "USD/VND depreciated -1.18% YTD creating headwind for foreign inflows",
+      "SBV faces balance between weakening dong risks and monetary easing scope",
+      "VN30F1M basis of +4.61 points suggests modest contango alleviation",
+      "DXY at 106.06 provides strong dollar backdrop for VN market"
+    ],
+    "fin-vnrates": [
+      "State Bank of Vietnam maintains neutral policy stance with 4.50% refinancing rate",
+      "Interbank market highly liquid with overnight rates 2.00-2.50pp below ceiling",
+      "Excess liquidity-overhang limits SBV room to ease without VND depreciation risk",
+      "Overnight rate at 2.23% mildly softening with 845.8bn VND turnover",
+      "1 Month rate at 8.68% rising with 7,749bn VND turnover",
+      "Policy vs reality gap highlights abundant system cash constraints"
+    ]
+  }
+}

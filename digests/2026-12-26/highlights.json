@@ -1,0 +1,20 @@
+{
+  "en": {
+    "ai-cli": [
+      "OpenAI Codex has 10 active hot issues with no new official releases",
+      "Gemini CLI merged 10 PRs for cleanup and BOM fixes",
+      "GitHub Copilot CLI at v1.0.130-11 with noteworthy issues remaining",
+      "DeepSeek TUI added to the 2026 toolset alongside Claude Code",
+      "Qwen Code and Kimi Code CLI are part of the evolving ecosystem",
+      "OpenCode maintains stability while other tools face regression crises"
+    ],
+    "ai-agents": [
+      "OpenClaw v2026.12.24-beta.1 rolled back upgrades to preserve chats",
+      "46 critical session-context bugs and plugin regressions remain open",
+      "Release v2026.12.21 contains 3,361 commits across 1,894 PRs",
+      "Projects include NanoBot, Hermes Agent, PicoClaw, and ZeroClaw",
+      "OpenClaw balances new features with foundational stability fixes",
+      "GitHub overview shows 3,361 commits and 1,894 PRs"
+    ]
+  }
+}

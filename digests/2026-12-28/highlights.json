@@ -1,0 +1,60 @@
+{
+  "en": {
+    "ai-cli": [
+      "OpenAI Codex launches 10 Alpha releases from rust-v0.181.0-alpha.27 to .32",
+      "Qwen Code iterates rapidly on release cycles and platform-specific usability",
+      "Claude Code fixes 1 Key PR (#86626: Shell Completions) for session stability",
+      "GitHub Copilot CLI continues evolving session continuity and platform parity",
+      "Gemini CLI stability and security fixes reflected in 10 Key PRs",
+      "DeepSeek TUI gains traction for Windows and Linux usability improvements"
+    ],
+    "ai-agents": [
+      "OpenClaw processes 160 new issues and merges 179 PRs in a single day",
+      "v2026.12.22 release adds long chat stability with preserved first message",
+      "Codex resilience improvements allow chats to continue after thread loss",
+      "Migration notes highlight improved session continuity and Claude CLI thread management",
+      "IronClaw and PicoClaw see active refactoring and bug squashing",
+      "High contributor engagement drives rapid architectural stabilization"
+    ],
+    "ai-trending": [
+      "google/or-tools sees +649 daily stars, reinforcing ops research importance",
+      "qdrant/qdrant reaches 36,205 stars as essential RAG vector database",
+      "txtai Python downloads surge +506, boosting LLM application infrastructure",
+      "Emerging focus on AI agents with 'eyes and hands' for web navigation",
+      "Specialized models like TinyASR and neutts-mini-1 show diversification growth",
+      "Integration of search and scraping into agent workflows becomes standard"
+    ],
+    "ai-hn": [
+      "US AI compute capacity projected to quintuple by 2028",
+      "Open-source models catching up to frontier capabilities in ~11 months",
+      "Anthropic internal culture debates surround dangerous capability probes",
+      "Community polarized between open model accessibility and safety concerns",
+      "Nvidia's EUV capacity consumption sparks resource allocation anxiety",
+      "Philosophical debates emerge on when AI should be permitted to cause harm"
+    ],
+    "ai-hf": [
+      "Qwen/Qwen4-35B-A3B leads trending with massive multimodal download counts",
+      "unsloth/Qwen4-35B-A3B-GGUF becomes most downloaded model this week",
+      "LTX-2.5 leads multimodal space with over 3.7M downloads for video generation",
+      "TinyASR and neutts-mini-1 show niche but significant growth trends",
+      "NVIDIA Nemotron-Labs-Cascade trending for enterprise LLM investment",
+      "Muse-Glimmer-1.5-30B family continues strong performance on leaderboard"
+    ],
+    "ai-community": [
+      "Developers frustrated with 'black box' agents failing at basic logic",
+      "Strong push toward 'human-in-the-loop' patterns and rigorous testing",
+      "Authors detail pitfalls of AI generating technical tutorials requiring rewrites",
+      "AI audit records revised with 400+ community comments for compliance",
+      "ML testing demonstrated fragile, missing 11 of 16 injected bugs",
+      "Local AI infrastructure experimentation on modest hardware increases"
+    ],
+    "fin-macro": [
+      "Fed Funds rate holds at 4.14% amid ample liquidity conditions",
+      "Core PCE at 3.4% YoY and CPI at 3.7% YoY above Fed's 2.0% target",
+      "Yield curve mildly positive at 0.19% with stable credit spreads",
+      "VIX volatility retreats to 15.68, indicating calm risk asset backdrop",
+      "WTI Crude at $86.64/bbl and Brent at $93.05/bbl pressuring inflation",
+      "Equity deleveraging evident with FINRA Margin Debt down 6.1% MoM"
+    ]
+  }
+}

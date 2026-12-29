@@ -1,8 +1,8 @@
 {
   "repos": {
     "0x0funky/agent-sprite-forge": {
-      "stars": 9456,
-      "lastReported": "2026-12-28"
+      "stars": 11469,
+      "lastReported": "2026-12-29"
     },
     "0x4m4/hexstrike-ai": {
       "stars": 15828,
@@ -57,8 +57,8 @@
       "lastReported": "2026-11-13"
     },
     "affaan-m/ECC": {
-      "stars": 330563,
-      "lastReported": "2026-12-28"
+      "stars": 331241,
+      "lastReported": "2026-12-29"
     },
     "ag-ui-protocol/ag-ui": {
       "stars": 23470,
@@ -345,8 +345,8 @@
       "lastReported": "2026-12-07"
     },
     "BitterSecurity/Decepticon": {
-      "stars": 19355,
-      "lastReported": "2026-12-18"
+      "stars": 28772,
+      "lastReported": "2026-12-29"
     },
     "blader/humanizer": {
       "stars": 44445,
@@ -421,8 +421,8 @@
       "lastReported": "2026-12-04"
     },
     "ccch1mneyyy/dsh-Go": {
-      "stars": 82225,
-      "lastReported": "2026-12-28"
+      "stars": 83822,
+      "lastReported": "2026-12-29"
     },
     "ccch1mneyyy/dsh-TUI": {
       "stars": 9727,
@@ -901,8 +901,8 @@
       "lastReported": "2026-08-28"
     },
     "google/or-tools": {
-      "stars": 16112,
-      "lastReported": "2026-12-28"
+      "stars": 16702,
+      "lastReported": "2026-12-29"
     },
     "google/skills": {
       "stars": 27531,
@@ -913,8 +913,8 @@
       "lastReported": "2026-11-16"
     },
     "Graphify-Labs/graphify": {
-      "stars": 165325,
-      "lastReported": "2026-12-27"
+      "stars": 166105,
+      "lastReported": "2026-12-29"
     },
     "hacksider/Deep-Live-Cam": {
       "stars": 102074,
@@ -969,12 +969,12 @@
       "lastReported": "2026-12-27"
     },
     "HKUDS/LightRAG": {
-      "stars": 40474,
-      "lastReported": "2026-11-02"
+      "stars": 41358,
+      "lastReported": "2026-12-29"
     },
     "HKUDS/nanobot": {
-      "stars": 50556,
-      "lastReported": "2026-12-05"
+      "stars": 51062,
+      "lastReported": "2026-12-29"
     },
     "HKUDS/Vibe-Trading": {
       "stars": 44369,
@@ -1045,8 +1045,8 @@
       "lastReported": "2026-12-21"
     },
     "infiniflow/ragflow": {
-      "stars": 95627,
-      "lastReported": "2026-12-17"
+      "stars": 96326,
+      "lastReported": "2026-12-29"
     },
     "InfinityLoop1308/PipePipe": {
       "stars": 6656,
@@ -1317,8 +1317,8 @@
       "lastReported": "2026-10-25"
     },
     "lusor-ai/lusor": {
-      "stars": 1962,
-      "lastReported": "2026-12-28"
+      "stars": 2827,
+      "lastReported": "2026-12-29"
     },
     "lyogavin/airllm": {
       "stars": 38433,
@@ -1605,8 +1605,8 @@
       "lastReported": "2026-11-13"
     },
     "NousResearch/hermes-agent": {
-      "stars": 276282,
-      "lastReported": "2026-12-26"
+      "stars": 277059,
+      "lastReported": "2026-12-29"
     },
     "ntdevlabs/tiny11builder": {
       "stars": 20312,
@@ -1653,8 +1653,8 @@
       "lastReported": "2026-10-27"
     },
     "NVIDIA/warp": {
-      "stars": 8208,
-      "lastReported": "2026-12-28"
+      "stars": 8829,
+      "lastReported": "2026-12-29"
     },
     "nvm-sh/nvm": {
       "stars": 96052,
@@ -1685,8 +1685,8 @@
       "lastReported": "2026-09-24"
     },
     "open-webui/open-webui": {
-      "stars": 161889,
-      "lastReported": "2026-12-24"
+      "stars": 162392,
+      "lastReported": "2026-12-29"
     },
     "openai/codex": {
       "stars": 118150,
@@ -1737,8 +1737,8 @@
       "lastReported": "2026-10-04"
     },
     "opendatalab/MinerU": {
-      "stars": 87481,
-      "lastReported": "2026-12-28"
+      "stars": 88633,
+      "lastReported": "2026-12-29"
     },
     "openhackai/OpenHack": {
       "stars": 5174,
@@ -1793,12 +1793,12 @@
       "lastReported": "2026-12-04"
     },
     "Panniantong/Agent-Reach": {
-      "stars": 127312,
-      "lastReported": "2026-12-28"
+      "stars": 129138,
+      "lastReported": "2026-12-29"
     },
     "paperclipai/paperclip": {
-      "stars": 124426,
-      "lastReported": "2026-12-26"
+      "stars": 125084,
+      "lastReported": "2026-12-29"
     },
     "paperless-ngx/paperless-ngx": {
       "stars": 49362,
@@ -2061,8 +2061,8 @@
       "lastReported": "2026-12-20"
     },
     "sergebulaev/linkedin-skills": {
-      "stars": 8270,
-      "lastReported": "2026-12-28"
+      "stars": 9137,
+      "lastReported": "2026-12-29"
     },
     "shadcn/improve": {
       "stars": 11157,
@@ -2201,8 +2201,8 @@
       "lastReported": "2026-08-29"
     },
     "TauricResearch/TradingAgents": {
-      "stars": 127103,
-      "lastReported": "2026-12-23"
+      "stars": 127728,
+      "lastReported": "2026-12-29"
     },
     "tech-leads-club/agent-skills": {
       "stars": 5752,
@@ -2284,13 +2284,17 @@
       "stars": 844,
       "lastReported": "2026-08-27"
     },
+    "thisnick/agent-wechat": {
+      "stars": 4265,
+      "lastReported": "2026-12-29"
+    },
     "THU-MAIC/OpenMAIC": {
       "stars": 42265,
       "lastReported": "2026-11-01"
     },
     "Thysrael/Horizon": {
-      "stars": 21544,
-      "lastReported": "2026-12-28"
+      "stars": 23002,
+      "lastReported": "2026-12-29"
     },
     "tile-ai/tilelang": {
       "stars": 8155,
@@ -2465,8 +2469,8 @@
       "lastReported": "2026-10-15"
     },
     "walidboulanouar/freefall": {
-      "stars": 45608,
-      "lastReported": "2026-12-28"
+      "stars": 46479,
+      "lastReported": "2026-12-29"
     },
     "we-promise/sure": {
       "stars": 15416,
@@ -2537,8 +2541,8 @@
       "lastReported": "2026-09-13"
     },
     "yushui2022/Moltskin-Browser": {
-      "stars": 1353,
-      "lastReported": "2026-12-28"
+      "stars": 1868,
+      "lastReported": "2026-12-29"
     },
     "yynxxxxx/Codex-X": {
       "stars": 3450,

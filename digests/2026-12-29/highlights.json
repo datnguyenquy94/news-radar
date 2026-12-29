@@ -1,0 +1,60 @@
+{
+  "en": {
+    "ai-cli": [
+      "Claude Code and OpenAI Codex dominate issue volume with 10 each, reflecting established user bases.",
+      "OpenAI Codex released 2 alpha versions (rust-v0.181.0) while GitHub Copilot CLI issued v1.0.130 patches.",
+      "Gemini CLI maintains 10 issues and 10 PRs merged, indicating steady activity without major version updates.",
+      "Kimi Code and Grok Build show minimal activity, suggesting stabilization or lower market penetration.",
+      "Major players face 'safe-by-default' regressions and platform stability bugs across Windows and macOS.",
+      "Overall trend shifts from rapid feature deployment to reliability, configuration governance, and cross-platform parity."
+    ],
+    "ai-agents": [
+      "OpenClaw surge with 171 issues and 500 PRs in last 24 hours, indicating release sprint mode.",
+      "Four new releases published today, including stable v2026.12.23 and beta v2026.12.24-beta.3.",
+      "Merge rate of approximately 41% (205 of 500 PRs) as team actively closes the gap on issue volume.",
+      "Critical bugs regarding session state and plugin stability drawing significant attention despite high activity.",
+      "Overall health appears stable with fast iteration cycle toward end of cycle.",
+      "New releases consolidate November's features with critical reliability fixes across stable and beta tiers."
+    ],
+    "ai-trending": [
+      "Agent-Reach and Horizon lead massive daily star surges of +2,232 and +1,853 respectively.",
+      "LightRAG and Graphify-Labs/graphify signal sustained momentum in retrieval-augmented generation.",
+      "Decepticon highlights growing interest in autonomous security agents among trending projects.",
+      "Clear bifurcation exists between agents interacting with the world and those optimizing technical workflows.",
+      "AI agent ecosystem dominates GitHub trending with explosive adoption across categories.",
+      "Projects like agent-wechat show niche but growing interest in specific platform integration."
+    ],
+    "ai-hn": [
+      "Community polarized between celebrating open-source progress and warning of security risks from closed models.",
+      "Anthropic engineer confirms putting a trojan in Claude Desktop, raising security concerns.",
+      "Analysis of ECI gap shows open models catching up rapidly behind closed giants like Claude.",
+      "Nvidia's AI chips consume 6-9% of world EUV capacity, up from 1% in 2023, sparking geopolitical discussion.",
+      "Significant polarization around AI safety, corporate ethics, and geopolitics of model openness.",
+      "Several threads surpassing 1,000 comments reflect deep unease about AI safety and corporate ethics."
+    ],
+    "ai-arxiv": [
+      "Dominant theme is optimization of inference and training under resource constraints with FlashAttention trade-offs.",
+      "Layer-selective FlashAttention under fixed time budget highlights need for per-layer optimization strategies.",
+      "SeisAct model unifies diverse seismic measurements, combining waveform features with low-level data.",
+      "Strong focus on reliability and evaluation of agent systems with work on measuring error rates in RAG.",
+      "Cross-disciplinary applications expanding from geological modeling to medical multimodality.",
+      "Quantum-inspired language processing indicates AI's broadening scientific impact beyond traditional domains."
+    ],
+    "ai-hf": [
+      "Lightricks/LTX-2.5 dominates weekly likes chart with 17,835, signaling text-to-video generation momentum.",
+      "Qwen/Qwen4-35B-A3B leads in total downloads (582,664), reflecting strong enterprise adoption.",
+      "Unsloth/Qwen4-35B-A3B-GGUF accumulates nearly 48 million downloads, highlighting efficient local inference shift.",
+      "LoyalAI/loyal-6gb trending for efficient on-device conversational abilities and built-in tool-use support.",
+      "Mistralai/NemoChonk-Nano-95B-A7B-Preview blends 95B total parameters with 7B active for versatile capabilities.",
+      "NVIDIA's Nemotron-Labs-Cascade-3-30B-A3B trending with 1.3k likes as benchmark for multi-stage reasoning."
+    ],
+    "ai-community": [
+      "Developers building robust 'human-in-the-loop' systems to manage agent reliability in production.",
+      "Strong debate on security implications of AI-generated code and limitations of current detection tools.",
+      "Significant discussion around sandboxing agents at scale using Kubernetes for isolation.",
+      "Optimizing prompt caching strategies to balance cost and performance in agent deployments.",
+      "Focus on open-source infrastructure for agent security and scalability across environments.",
+      "Community engagement shifting from hype to practical implementation and risk assessment priorities."
+    ]
+  }
+}

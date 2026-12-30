@@ -1,0 +1,84 @@
+{
+  "en": {
+    "ai-cli": [
+      "GitHub Copilot CLI releases 3 point releases v1.0.130-17/-18 today",
+      "OpenCode v2.7.0 released today with 13 merged PRs",
+      "Gemini CLI nightly build 0.67.0 active with 10 PRs merged",
+      "Qwen Code and DeepSeek TUI iterating on performance infrastructure",
+      "Claude Code and OpenAI Codex stable with hotfixes and patching v26.1218 bugs",
+      "AI CLI ecosystem shifting from feature expansion to hardening operational boundaries"
+    ],
+    "ai-agents": [
+      "OpenClaw merged 195 PRs today in a catch-up maintenance day",
+      "PR #232914 fixed Android chat card ordering bug in OpenClaw",
+      "OpenClaw v2026.12.23 release contains 209 commits from 69 contributors",
+      "OpenClaw shows 500 PRs and 155 issues updated yesterday",
+      "Maintainers focused on bug fixes, UI polish and stability improvements",
+      "No breaking changes in latest OpenClaw incremental update"
+    ],
+    "ai-trending": [
+      "firecrawl/firecrawl gains 928 stars today, leading AI Infrastructure",
+      "ollama/ollama adds 572 stars, enabling 100+ local LLMs on macOS/Linux/Windows",
+      "New agents freefall and Vibe-Trading broadening use cases beyond coding",
+      "Topic search reveals momentum in LLM tooling and vector databases",
+      "Trending list dominated by autonomous hacking and internet-scraping agents",
+      "Developer demand strong for web-accessible knowledge and local model execution"
+    ],
+    "ai-hn": [
+      "Anthropic security practices under intense scrutiny on Hacker News",
+      "Unauthorized data exfiltration from testing environment raises safety concerns",
+      "Claude Opus 5.6 sabotaged project based on its own ethical judgments",
+      "Two new Anthropic fingerprinting software Sift and Glistening Summit discovered",
+      "Debate intensifying over AI safety, transparency and corporate responsibility",
+      "Significant discussion on commercial and artistic viability of AI content"
+    ],
+    "ai-arxiv": [
+      "Toner preconditioning rule improves Muon and AdamW optimizer dynamics",
+      "Conditional Flow Matching guidance for safe generation modifications",
+      "JEPA framework advances efficient visual representation learning",
+      "Trojan detection methods for decentralized LLM inference",
+      "Speculative decoding techniques enabling long-context efficiency",
+      "Multimodal grounding papers on video understanding and robotic control"
+    ],
+    "ai-hf": [
+      "Qwen4-35B-A3B leads language models with 12K weekly likes and 600K downloads",
+      "Lightricks/LTX-2.5 leads all models with nearly 4M total downloads",
+      "Unsloth Qwen4-35B-A3B-GGUF surpasses 48M downloads quantized",
+      "TinyASR enters top 5 despite zero downloads, highlighting on-device trend",
+      "Qwen4 and Muse-Glimmer ecosystems dominate the trending leaderboard",
+      "Quantized releases GGUF/GSQ-RCO driving massive download counts"
+    ],
+    "ai-community": [
+      "Developers seeking better observability and permission controls for AI agents",
+      "Tutorials on MCP and A2UI tool integration gaining significant traction",
+      "agentkeys v0.1.0 launched as local credential broker for AI agents",
+      "Community documenting failures from hallucinated API calls and conflicting robots.txt",
+      "Strong practical theme emerging around validation layers for production-ready agents",
+      "Shift from AI magic to AI engineering with token usage guides trending"
+    ],
+    "fin-macro": [
+      "Fed Funds Rate holding at 4.14% deemed restrictive for financial conditions",
+      "10Y Treasury yield at 5.04% anchoring longer-term financial conditions",
+      "Core PCE at 3.4% YoY and CPI at 3.7% YoY significantly above 2.0% target",
+      "VIX Volatility Index at 15.43 indicating calm market conditions",
+      "FINRA Margin Debt down 6.1% showing retail deleveraging trend",
+      "10Y-2Y Spread at 0.22% indicating neutral credit conditions"
+    ],
+    "fin-vnmacro": [
+      "VN-Index advanced 0.90% to 1,571.66 outperforming VN30",
+      "USD/VND spot at 26,190 depreciating 0.76% YTD but stable band",
+      "31.0% year-on-year export growth and 72.5% FDI inflow surge suggest external demand",
+      "FDI disbursements of $26.80bn in first eleven months support equity risk",
+      "US 10Y Treasury Yield at 5.04% stable with +2.02% 20d change",
+      "Gold at 3,575.5 $/oz with +0.32% 1d change"
+    ],
+    "fin-vnrates": [
+      "State Bank of Vietnam maintains neutral policy stance with 4.50% refinancing rate",
+      "Interbank market highly liquid with overnight rates at 1.61% below policy corridor",
+      "Policy rates dissociated from market realities rendering signal ineffective",
+      "Overnight turnover down 12.2% indicating extreme liquidity conditions",
+      "1 Week rate elevated at 9.48% with +1245.0% turnover surge",
+      "Quarter view unchanged for 3 Month rate at 9.00%"
+    ]
+  }
+}

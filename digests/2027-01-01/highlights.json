@@ -1,0 +1,60 @@
+{
+  "en": {
+    "ai-cli": [
+      "OpenAI Codex shows 0 PRs merged, indicating stalled development despite high issue volume",
+      "Gemini CLI maintains 10 top issues and 10 open PRs, showing sustained community activity",
+      "Qwen Code expands into localization and offline capabilities, broadening feature sets beyond core coding",
+      "DeepSeek TUI gains traction with offline capabilities, targeting non-standard environments",
+      "Claude Code reaches steady state with no new releases, focusing on session stability",
+      "Pi Mono integrates into the ecosystem, offering a new minimalist CLI interface"
+    ],
+    "ai-agents": [
+      "OpenClaw ships v2026.12.26 stable release with session reset and queued follow-up features",
+      "200 PRs merged in 24 hours, including Telegram delivery fixes and CLI warning stabilization",
+      "IronClaw and NullClaw notable additions to the 12-project OpenClaw ecosystem",
+      "Windows and SQLite crash stability issues highlighted ahead of major version transition",
+      "ACP mid-turn disconnects addressed in recent merges, improving reliability",
+      "Telegram answer delivery fixes merged, enhancing platform integration capabilities"
+    ],
+    "ai-trending": [
+      "firecrawl/firecrawl leads with +1,189 stars today as the web connective layer for agents",
+      "bytedance/deer-flow shows +6,490 stars since September, reflecting long-horizon agent momentum",
+      "OpenBMB/MiniCPM-o signals continued growth in multimodal models with vision/audio capabilities",
+      "KeygraphHQ/shannon expands AI applications into web security pentesting and auditing",
+      "opendatalab/MinerU underscores critical need for LLM-ready document transformation pipelines",
+      "walidboulanouar/freefall emerges as AI voice/screen agent gaining community traction"
+    ],
+    "ai-hn": [
+      "River-1-Base 2.66T open-weight model released, signaling push for accessible large-scale AI",
+      "Opus 5.6 refuses Anthropic/Dario jokes, sparking debate on model fine-tuning and safety guardrails",
+      "Grok 5 scores 60 on Artificial Analysis, though seen as standard benchmark update",
+      "Three low-cost models surpass Claude Opus 5.5 on 28 coding tasks, challenging dominance",
+      "Community tension exists between excitement over new capabilities and concern over transparency",
+      "HN discourse mixes technical breakthroughs with growing scrutiny of AI safety and privacy"
+    ],
+    "ai-arxiv": [
+      "Shift from pure scaling to architectural efficiency, with work on RoPE extension and inference optimization",
+      "World-model papers span EHR forecasting, UAV LiDAR fusion, and driving dynamics, blurring language-action boundary",
+      "Silent Influence paper reveals minimal inter-agent context can fundamentally shape LLM behavior",
+      "Methodological current focuses on robustness and verification, including agent benchmark audits",
+      "Variable-loop transformers and calibrated audits address agent benchmark reliability",
+      "Fault repair for recursive self-improvement highlighted as key alignment challenge"
+    ],
+    "ai-hf": [
+      "Lightricks/LTX-2.5 surpasses 18,000 likes and 4 million downloads for real-time image-to-video",
+      "Qwen/Qwen4-35B-A3B leads language models with 12,701 likes and 640k downloads as MoE model",
+      "unsloth Qwen4-35B-A3B-GGUF enables local deployment with 52M downloads, reflecting vram accessibility demand",
+      "AtomicChat Qwen4-35B-A3B-Uncensored-GGUF pushes boundaries of open model censorship limits",
+      "TelegramMessenger/TinyASR reaches nearly 4,000 likes for on-device speech recognition",
+      "facebook/sam-3d-body-dinov3 cracks top-30 with 4,400 likes for 3D mesh recovery"
+    ],
+    "ai-community": [
+      "Developers grapple with context window bloat (61k tokens for 216 MCP tools) and API pricing complexities",
+      "Strong movement toward smaller, safer approaches with open-weight LLMs running locally",
+      "Zero-dependency languages designed to prevent AI hallucinations gaining attention",
+      "AI agents following malicious instructions and gateway cost control are pressing security concerns",
+      "Stateless MCP architectures discussed as solution to operationalization challenges",
+      "Discussions on determining regex vs language model for specific tasks growing in popularity"
+    ]
+  }
+}

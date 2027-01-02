@@ -1,6 +1,20 @@
 {
-  "generated": "2027-01-01T09:34:02.539Z",
+  "generated": "2027-01-02T05:51:04.704Z",
   "dates": [
+    {
+      "date": "2027-01-02",
+      "reports": [
+        "ai-cli-en",
+        "ai-agents-en",
+        "ai-trending-en",
+        "ai-hn-en",
+        "ai-arxiv-en",
+        "ai-hf-en",
+        "ai-community-en",
+        "fin-macro-en",
+        "fin-vnmacro-en"
+      ]
+    },
     {
       "date": "2027-01-01",
       "reports": [

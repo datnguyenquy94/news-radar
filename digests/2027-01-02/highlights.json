@@ -1,0 +1,76 @@
+{
+  "en": {
+    "ai-cli": [
+      "Claude Code had 10 issues raised and only 1 bug fix merged today",
+      "Gemini CLI released nightly build v0.76.0 with 10 major fixes",
+      "GitHub Copilot CLI issued 3 patch releases (v1.0.130-24 to -26)",
+      "OpenAI Codex had 10 issues but no PRs merged today",
+      "Kimi Code CLI shows zero activity with 0 issues and 0 PRs",
+      "OpenCode's issue count was cut off in the digest"
+    ],
+    "ai-agents": [
+      "OpenClaw had 198 issues and 500 active PRs today",
+      "Three beta releases published: v2027.1.1-beta.1, v2026.12.27, v2026.12.26",
+      "v2027.1.1-beta.1 introduces paired device defaults for Macs and Linux",
+      "Users must explicitly disable worker runs to keep machines command-only",
+      "Development velocity remains high with over 100 commits",
+      "Issue queue remains significant, indicating need for triage"
+    ],
+    "ai-trending": [
+      "unslothai/unsloth leads with +4,340 stars since early December",
+      "Hugging Face speech-to-speech repo signals open voice agent push",
+      "NVIDIA/SkillEvaluator highlights enterprise AI quality focus",
+      "RAG and agent harnesses like firecrawl are proliferating",
+      "AI infrastructure dominates today's trending landscape",
+      "Model training and inference efficiency is high demand"
+    ],
+    "ai-hn": [
+      "River-1-Base 2.66T-parameter open-weight model released as landmark event",
+      "Community debates user control against walled AI gardens",
+      "Open-weight model capabilities expanding rapidly",
+      "Hacker News questions AI detector reliability",
+      "Discussion focuses on model output integrity concerns",
+      "Community shows growing skepticism toward AI capabilities"
+    ],
+    "ai-arxiv": [
+      "Research focuses on architectural efficiency over larger models",
+      "New paper analyzes RoPE frequency bands for positional tracking",
+      "Framework developed to extend model context beyond training length",
+      "Newer papers examine EHR World Models and CHD Risk in healthcare",
+      "Robotics papers cover generalization under imperfect geometry",
+      "Safety concerns arise with long input handling in LLMs"
+    ],
+    "ai-hf": [
+      "Qwen4 MoE model trending with 53M downloads on GGUF quantization",
+      "LTX-2.5 diffusion model surpasses 4 million downloads",
+      "Nemotron family drives unprecedented download volumes",
+      "Open-source voice cloning neuphonic/neutts-mini-1 sees traction",
+      "Speech recognition TelegramMessenger/TinyASR gaining popularity",
+      "On-device AI trend highlighted by consumer hardware access"
+    ],
+    "ai-community": [
+      "Community focuses on agent reliability and code-breaking errors",
+      "Articles detail how 0.6B–1.5B local models slash cloud costs 90%",
+      "Security topics driven by AI-assisted mathematical discoveries",
+      "Ink & Diff highlights AI code changes vs version control gap",
+      "Author corrects overstated agent model rejection claims",
+      "AI asked for New Year's resolutions in lighthearted post"
+    ],
+    "fin-macro": [
+      "Fed holds rates at 4.14% with mildly restrictive liquidity",
+      "10Y Treasury yield at 5.06% and credit spreads stable",
+      "CPI and Core PCE remain well above Fed's 2.0% target",
+      "Disinflationary impulse has stalled, limiting rate cut scope",
+      "VIX at 16.82 indicating calm market volatility",
+      "FINRA margin debt down 6.1% month-over-month"
+    ],
+    "fin-vnmacro": [
+      "VN-Index edged up 0.30% to 1,579.95 as of 2026-12-31",
+      "VN30 recovered to 1,675.51 with 0.30% daily gain",
+      "USD/VND stable at 26,200/25,820 with 0.00% YTD change",
+      "US 10Y Treasury yield stable at 5.06%",
+      "Gold gains 1.79% daily, up to 3,596.7 $/oz",
+      "Vietnam ETF VNM up 0.20% daily, down 7.39% YTD"
+    ]
+  }
+}
